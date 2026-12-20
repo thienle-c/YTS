@@ -1,3 +1,5 @@
+> Cập nhật 20/12/2026 · HARD GATE 1 đã duyệt với ngoại lệ Meta. Chỉ triển khai B2 tới HARD GATE 2. Phần dưới là kế hoạch trước quyết định này.
+
 # Kế hoạch A/B · Pig War · 20/12/2026
 
 **Chỉ chuẩn bị.** [Stage 0](FACT_CHECK.md) đang BLOCKED. Chưa dựng tập, chưa gọi dịch vụ ảnh hoặc giọng. Repo đã có sẵn tại [stickman-video-director](../../stickman-video-director), main và origin/main cục bộ cùng ở 2fea0b1373d4ce147a77c8c77cf8f292985e5f65. Không clone đè, không sửa hai skill.

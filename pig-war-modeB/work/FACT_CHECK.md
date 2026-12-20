@@ -1,8 +1,8 @@
 # Pig War · Tập 6 · Kiểm chứng trước sản xuất
 
-Ngày 20/12/2026 · [Kịch bản gốc](../script.txt) · [Phương án thử B2 và B6](MODE_B_PLAN.md)
+Ngày 20/12/2026 · [Kịch bản đã duyệt](../script.txt) · [Phương án thử B2 và B6](MODE_B_PLAN.md)
 
-**Stage 0 BLOCKED · Chưa mở HARD GATE 1.** Bản gốc được giữ nguyên theo yêu cầu. Chưa gọi TTS hay API ảnh. Cần sửa các câu 2, 3, 6–10 theo phạm vi chứng cứ, kiểm tra lại bản cuối và hoàn tất đối chiếu quy định Meta. Chỉ sau đó mới xin duyệt chung hai tệp. Mọi thay đổi về nội dung hoặc hình lịch sử cần được đối chiếu lại.
+**Stage 0 PASS theo quyết định người dùng · HARD GATE 1 đã duyệt cho B2.** Người dùng duyệt bản 10 dòng hiện hành và chấp nhận ngoại lệ truy cập Meta ngày 20/12/2026. Đây là quyết định sản xuất, không chứng nhận đã kiểm tra toàn văn Meta. Chỉ dựng B2 đến HARD GATE 2.
 
 ## Bảng kiểm chứng
 
@@ -18,7 +18,7 @@ Số đầu dòng chỉ dòng trong script.txt. Liên kết nguồn và vị tr�
 | 2 · Hai nước cùng tuyên bố chủ quyền | Xác nhận | [N1] | Hiệp ước Oregon 1846 không phân biệt rõ hai luồng biển. |
 | 2 · San Juan Island | Xác nhận | [N1], [N6] | Đảo trong quần đảo San Juan, không tô thành lãnh thổ đã phân định năm 1859. |
 | 2 · Washington | Cần định danh theo thời kỳ | [N1], [N6] | Dùng “Washington Territory”, không dùng tên tiểu bang hay Washington, D.C. |
-| 2 · Canada | Cần sửa nhãn lịch sử | [N1], [N6] | Đối diện là Vancouver Island. Dùng tên đảo trên bản đồ năm 1859. |
+| 2 · Canada | Định vị theo địa lý hiện nay | [N1], [N6] | Đối diện là Vancouver Island. Dùng tên đảo trên bản đồ năm 1859. |
 | 3 · Một buổi sáng | Xác nhận | [N3] | Sáng 15/6/1859. |
 | 3 · Nông dân Mỹ | Xác nhận | [N2], [N3] | Lyman Cutlar, người định cư trồng khoai. Dùng cách viết của NPS. |
 | 3 · Lợn thuộc phía Anh | Xác nhận | [N2], [N3] | Chủ sở hữu là Hudson’s Bay Company, không phải chính phủ Anh. Không vẽ logo. |
@@ -29,17 +29,17 @@ Số đầu dòng chỉ dòng trong script.txt. Liên kết nguồn và vị tr�
 | 5 · U.S. Army lên đảo | Xác nhận | [N1], [N4], [N3] | Đại đội D, Trung đoàn Bộ binh số 9. Dùng “late July” vì N3 ghi 26/7, N1 và N4 ghi 27/7. |
 | 6 · Royal Navy | Xác nhận | [N4] | Hải quân Hoàng gia Anh. |
 | 6 · Chiến hạm tới đối đầu | Xác nhận | [N1], [N4] | HMS Tribune tới Griffin Bay, sau đó thêm tàu. Không dựng trận hải chiến. |
-| 6 · Hơn 2.000 lính Anh | Có căn cứ về tổng nhân lực trên tàu | [N5, tr. 17][N5], [N1] | Hồ sơ NPS ghi 2.140 người trên năm tàu vào 31/8. Không đồng nhất tất cả với bộ binh hay quân đổ bộ. Dùng “British warships carried more than two thousand men.” |
-| 6 · Hàm ý Anh đưa cả lực lượng lên đảo | Không được chứng minh | [N1], [N2], [N5] | Royal Marines lập English Camp ngày 21/3/1860. Trong cảnh đối đầu 1859 giữ lực lượng Anh ngoài khơi. |
-| 7 · Nhiều tháng | Xác nhận cho cuộc đối đầu | [N2] | NPS tính từ 27/7 đến 31/10/1859. Không suy ra pháo luôn vào tư thế bắn. |
-| 7 · Pháo chĩa vào nhau suốt nhiều tháng | Chưa đủ căn cứ | [N1], [N2], [N4] | Mỹ có pháo trên bờ, tàu Anh diễn tập bắn vào đá. Hai bên không bắn nhau. Bỏ mô tả ngắm liên tục. Không thêm số pháo vì N1 và N5 mô tả khác nhau. |
+| 6 · Năm chiến hạm chở hơn 2.000 người | Có căn cứ về tổng nhân lực trên tàu | [N5, tr. 17][N5], [N1] | Hồ sơ NPS ghi 2.140 người trên năm tàu vào 31/8. Không đồng nhất tất cả với bộ binh hay quân đổ bộ. Dùng “British warships carried more than two thousand men.” |
+| 6 · Giới hạn minh họa đổ bộ | Không được chứng minh | [N1], [N2], [N5] | Royal Marines lập English Camp ngày 21/3/1860. Trong cảnh đối đầu 1859 giữ lực lượng Anh ngoài khơi. |
+| 7 · Nhiều tuần | Xác nhận cho cuộc đối đầu | [N2] | NPS tính từ 27/7 đến 31/10/1859. Không suy ra pháo luôn vào tư thế bắn. |
+| 7 · Nguy cơ chiến tranh | Xác nhận | [N1], [N2], [N4] | Hai phía đối đầu, không bắn nhau. |
 | 8 · Đô đốc Anh | Xác nhận | [N1], [N7] | Robert Lambert Baynes, cấp Rear Admiral trong sự kiện. Không dùng chân dung người khác. |
 | 8 · Từ chối gây chiến vì con lợn | Xác nhận về quyết định | [N1], [N4], [N7] | Kể gián tiếp, tránh câu thoại nguyên văn. Không quy toàn bộ công lao hòa giải cho một người. |
-| 8 · Hai bên đồng ý chia sẻ đảo | Cần nói rõ | [N1] | Tháng 11/1859 chấp thuận cùng đồn trú tạm thời, không chia đôi chủ quyền. |
+| 8 · Hai bên đồng ý chia sẻ đảo | Cùng đồn trú | [N1] | Tháng 11/1859 chấp thuận cùng đồn trú tạm thời, không chia đôi chủ quyền. |
 | 8 · Giải quyết hòa bình | Xác nhận | [N1] | Trọng tài phân xử ngày 21/10/1872, có lợi cho Hoa Kỳ. Không kết thúc tranh chấp ngay năm 1859. |
-| 9 · Không một người nào bị thương | Quá rộng | [N2] | Giới hạn vào thương vong do đối đầu. Dùng “Neither side fired on the other.” Không khẳng định không có tai nạn trong toàn bộ thời kỳ. |
+| 9 · Không người nào bị thương | Giới hạn phạm vi | [N2] | Chỉ xét thương vong trong đối đầu quân sự 1859, không bao gồm tai nạn trong các năm đồn trú. |
 | 10 · Pig War | Xác nhận | [N2] | Tên gọi hài hước có sau sự kiện. Không đưa lên văn bản mệnh lệnh năm 1859. |
-| 10 · Chỉ con lợn là thương vong | Xác nhận trong phạm vi vụ đối đầu | [N1], [N2] | Chốt “The only casualty of the standoff was the pig.” Không lấy cái chết của động vật làm trò cười. |
+| 10 · Chỉ con lợn là thương vong | Xác nhận trong phạm vi vụ đối đầu | [N1], [N2] | Hiểu trong phạm vi khủng hoảng quân sự. Không lấy cái chết của động vật làm trò cười. |
 | Hình · Cờ Mỹ trước 4/7/1859 | Xác nhận 32 sao | [F1], [F2] | Nếu dùng cho mốc 15/6, vẽ 32 sao. Không giả định có cờ tại vườn. |
 | Hình · Cờ Mỹ từ 4/7/1859 | Xác nhận 33 sao | [F1], [F2] | Áp dụng cho lính Mỹ tháng 7–10. Không dùng 50 sao. |
 | Hình · 13 sọc Mỹ | Xác nhận | [F1], [F3] | Bảy đỏ, sáu trắng xen kẽ. Trên cùng và dưới cùng đỏ, ô xanh ở góc trên sát cán, sao trắng. |
@@ -67,27 +67,7 @@ Giả định sản xuất tại Việt Nam, phát hành trực tuyến. Đây l
 | Tài sản | Bản lời do người dùng cung cấp. Không nhập ảnh bảo tàng, bản đồ, ảnh NPS hay phim mẫu của repo vào video. Cờ và tranh tự vẽ. U3 chỉ tham khảo. Giấy phép MIT của mã [repo](../../stickman-video-director/LICENSE) không tự chứng minh quyền tái dùng hình mẫu, giọng, phông hay nhạc. Ghi nguồn, quyền, điều kiện thương mại và ghi công cho từng tài sản trước khi dùng. |
 | Người và chủ đề | Theo [N1], [N3], [N7], các nhân vật đều thuộc sự kiện thế kỷ XIX. Không nêu hay mô phỏng người đang sống. Không có vận động chính trị hoặc tôn giáo đương đại. Không chế giễu quốc tịch hay dân tộc. |
 | YouTube | Đã đối chiếu [cộng đồng](https://support.google.com/youtube/answer/9288567?hl=en), [bạo lực và động vật](https://support.google.com/youtube/answer/2802008?hl=en), [thù ghét](https://support.google.com/youtube/answer/2801939?hl=en), [bản quyền](https://support.google.com/youtube/answer/2797466?hl=en). Giữ bối cảnh lịch sử trong lời, tránh cảnh gây đau đớn, kích động, hình gây sốc và biểu tượng thù ghét, kể cả thumbnail. Không dựa vào ngoại lệ giáo dục. |
-| Facebook | **Chưa xác minh đầy đủ.** Đã xem tài liệu Meta về [ngữ cảnh lịch sử](https://about.fb.com/news/2016/10/input-from-community-and-partners-on-our-community-standards/), [thù ghét](https://about.fb.com/news/2018/04/community-standards-examples/) và [nội dung gốc](https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/). Không tải được toàn văn hiện hành về [bạo lực](https://transparency.meta.com/policies/community-standards/violent-graphic-content/), [thù ghét](https://transparency.meta.com/policies/community-standards/hateful-conduct/) và [sở hữu trí tuệ](https://transparency.meta.com/policies/community-standards/intellectual-property/). Cần kiểm lại trước khi đánh dấu PASS. Áp dụng cùng giới hạn hình ảnh như YouTube. |
-
-## Bản đề xuất để xem xét riêng
-
-Chưa thay script.txt. Bản này giữ con số theo hồ sơ N5 và phân biệt người trên tàu với bộ binh đổ bộ.
-
-> In eighteen fifty-nine, the United States and Britain nearly went to war over a pig.
->
-> Both claimed San Juan Island, between Washington Territory and Vancouver Island.
->
-> One morning, an American farmer found a pig rooting in his potato patch. He shot it.
->
-> The pig belonged to the British Hudson’s Bay Company. British officials threatened to arrest him.
->
-> Settlers asked for protection. The U.S. Army sent soldiers. British warships carried more than two thousand men.
->
-> American cannons stood on shore. British warships waited offshore. But neither side fired on the other.
->
-> A British admiral refused to escalate. Both countries agreed to station troops on the island until arbitration settled the dispute in eighteen seventy-two.
->
-> The only casualty of the standoff? The pig.
+| Facebook | **Chưa xác minh đầy đủ.** Đã xem tài liệu Meta về [ngữ cảnh lịch sử](https://about.fb.com/news/2016/10/input-from-community-and-partners-on-our-community-standards/), [thù ghét](https://about.fb.com/news/2018/04/community-standards-examples/) và [nội dung gốc](https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/). Không tải được toàn văn hiện hành về [bạo lực](https://transparency.meta.com/policies/community-standards/violent-graphic-content/), [thù ghét](https://transparency.meta.com/policies/community-standards/hateful-conduct/) và [sở hữu trí tuệ](https://transparency.meta.com/policies/community-standards/intellectual-property/). Người dùng miễn điều kiện truy cập cho lần dựng này. Áp dụng cùng giới hạn hình ảnh như YouTube. |
 
 ## Mục lục nguồn
 
