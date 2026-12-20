@@ -10,7 +10,7 @@ The look: flat 2D bean-head cartoon characters (canvas-drawn "cards" with plum o
 ## Rules
 - Stories, characters and shots are always original. Never recreate another creator's video shot for shot. Offer an original take on the same idea instead.
 - No real, named living people as characters, and no brand mascots or logos.
-- No captions unless requested — **when captions are requested (default for YouTube Shorts)**, use `captions.py` (Karaoke style from `words.json`, bold `Fredoka`/`Impact`/`Arial Black`, 1.4× size `100px`, 2–3 words per chunk in the lower-middle safe zone `MarginV=400`, active word highlighted `#FFD700` with thick black outline). Diegetic text (a carved message, a sign) must read correctly (not mirrored).
+- Captions are on by default for YouTube Shorts unless declined. Use the episode-aware finish command in §4.8. Default to PyCaps for episode 5 and episodes 7 onward. Keep classic ASS for episodes 1–4 and 6. Never re-export completed episodes without a request. Keep diegetic lettering legible and unmirrored.
 - Never edit or re-time the voice. The picture is timed to it, and every visual reaction lands 0-3 frames before its word.
 - **Audio levels:** the music bed sits at 50 % of the voice level (−6 dB, gated RMS). SFX sit at 50 % or slightly less, with peaks capped so no hit pokes out over the narration. Always mix with `mix.py`, never by hand. Use no ducking or compression that would change this ratio; only one linear gain plus a peak limiter goes on the whole mix.
 - Keep the user informed with a task list. Send a stills contact sheet before the long render.
@@ -106,6 +106,8 @@ Then run `bash <skill>/kit/tools/setup.sh ~/shorts/<slug>` (on Windows, use Git 
 - Check `work/phrases.json`: pauses should fall at sentence ends. Total frames = `frames30` (`round((speech_duration + 1.0) × 30)`).
 
 ### 4.2 Shot plan (`work/PLAN.md` before code)
+- Plan one visual lead per shot. Mark the stressed word and its target frame F = round(30 × word start in seconds). Land contact, reveal or reaction on F without shifting narration. Give supporting actors smaller moves and keep ambient details subtle.
+- Build tension with shorter gaps between action beats (try 15–24 frames where narration allows). Preserve the existing cut rules and let the punchline breathe for 9–15 frames. Keep the camera drifting and the character breathing or blinking during the hold.
 Make one row per shot (**12–15 shots** for a 35–45 s Short): frames, words, setting, light, camera move, characters/poses/expressions, effects and SFX cue.
 - Frame 0 is already the hook image. The final shot extends through the `+1.0 s` (30-frame) outro pad to finish the payoff action cleanly.
 - Usually one shot per phrase. Merge tiny phrases into the next shot.
@@ -138,10 +140,14 @@ Keep the engine sections: toon materials, ink contract, `add`/`tbox`, sky, light
 - A detached part (e.g. a lifted helmet) is its own card, aligned with `headCenter(seed)`: y = DECK + (partY − hc) × 0.00225.
 
 ### 4.5 Motion: smooth and alive (`web/motion.js`)
+- At 30 fps, reuse the existing helpers in `story.js`. Feed `ramp(f, start, end)` to `M.easeOut` for entrances (9–15 frames), `M.easeIn` for exits (6–9), or `M.smooth` for repositioning. Reserve linear timing for steady loops and stride phase. Move limbs along arcs, using `spline` for longer paths.
+- Allow about 3 frames of anticipation before the main movement. For a raised hand, dip the shoulder then swing from the elbow. Brace before recoil. Lower the hips before a sprint. Delay the wrist, hat or accessories by 1–2 frames after the main stop. Stagger grouped actors by 2 frames per group, keeping the lead on F. Use `M.anticip` or a keyed counter-move once. Use `M.back` for light pops, or `M.spring` with elapsed seconds for settling. Avoid stacking full overshoots.
+- Squash and stretch around the planted foot. Preserve projected area with `sx = 1 / sy` on the original pose every frame. Compression at height 0.92 gives width 1.087 (about 1.08), extension at height 1.06 gives width 0.943 (about 0.94). Compress over 3 frames, extend at takeoff, return to neutral at the apex, compress to 0.94 height over 2 landing frames and recover over 5. Use a parabolic jump path. Keep rigid props undistorted.
+- Let the main expression read for 9–15 frames. Keep `idle` breathing, natural `blinkAt` and very gentle camera drift active through the hold. Check impact and follow-through at F−3, F, F+2 and F+7, then watch at normal and half speed for foot sliding, clipping or an accidental freeze.
 - **Cameras (mandatory continuous motion)**: `camFromKeys(keys, f, {kicks})`. **Every shot MUST have continuous camera movement** (push-in, pan, or subtle drift — nothing static for 4+ frames). Use smootherstep glides (18-45 f), `easeOut` for reveals and whips, and `path` via-points (Catmull-Rom) for curved moves. Use 3-5° rolls on drama and **7-frame flip-shakes (`kicks`) on every action/impact**.
 - **Continuity**: prefer continuous moves (pull back from a close-up into the wide, rack focus, crane through the deck, push into an object). Hard cut only on place or time jumps, with a flash.
 - **Characters never freeze**: apply `idle(f, seed)` to every card, `blinkAt` blinks, and head bobs on stressed words.
-- **Actions**: anticipation → `back` overshoot → `spring` settle. A stamp is a 2-frame dip + dust puff + kick. Laughs are an alternating tilt + bob.
+- **Actions**: a stamp keeps its 2-frame dip, dust puff and single kick. Laughs alternate tilt and bob.
 - **Secondary motion**: banner cloth waves, ambient dust/leaves particles (`W_.particles`), `fxSpeedlines`/`fxExclaim`/`fxSweat`/`fxDust` cards, flowing water. Something always moves.
 - **Walks**: `walk()` gives distance + step phase. Feet planted, bob 3-7 %.
 - **Lens (stronger close-up DOF)**: stronger DOF on close-ups and mediums (`cInf 12–16 px`), focus on the eyes to separate character from background. Wides are sharp. Racks take ~14 f.
@@ -163,9 +169,25 @@ Rewrite the cue table for the story; the synths stay. `audio.py` writes only ste
 - Lock picture timing before making sound. Any timing change means re-running audio.py and mix.py.
 
 ### 4.8 Render + Captions + Finish
-- Run `python captions.py words.json --out work/captions.ass` to generate Karaoke Shorts captions (bold `Fredoka`/`Impact`/`Arial Black`, `100px`, 2–3 words per chunk in lower-middle safe zone `MarginV=400`, active word highlighted `#FFD700` with thick black outline).
+- Once HARD GATE 2 is approved, render clean frames. Keep `words.json` with `w/s/e` in seconds and `work/phrases.json` with `frames30`. Use `mix.py` in the main environment to produce mono `mix_raw.wav`. The finish step handles the caption layer exactly once.
 - Run `node render.mjs frames "0-<N-1>"` with Bash `run_in_background`, watched by a Monitor loop that reports progress and catches errors or process exit. `RESUME=1` continues after an interruption. Don't run heavy Python at the same time on small machines.
-- Run `bash finish.sh "Title"`. It applies one linear gain to about −14 LUFS plus a −1 dBFS peak limiter, burns in `work/captions.ass` if present, encodes H.264 CRF 17 + AAC, runs freeze/black and loudness QA, and writes `out/qa_sheet.jpg`. Look at the sheet. Frozen spans ≥0.4 s or black frames need a fix.
+#### Caption engine and final QA
+- Always pass `--episode N` for captioned Shorts. `--caption-engine pycaps|classic` is an optional override. Omission selects PyCaps for 5 and ≥7, classic for 1–4 and 6. Run inside the project directory. The central runner also works for projects created before this upgrade. In PowerShell use the isolated interpreter directly.
+
+```powershell
+$py = 'E:\Videos\YTS\.venv\Scripts\python.exe'
+$finish = 'E:\Videos\YTS\Stickman Skill\kit\tools\finish_video.py'
+& $py $finish 'liechtenstein-81' --episode 5
+# Alternative for episode 7, run only inside that project's directory
+& $py $finish 'sergeant-stubby' --episode 7 --caption-engine pycaps
+# Manual fallback for that episode if Chrome or PyCaps is unavailable
+& $py $finish 'sergeant-stubby' --episode 7 --caption-engine classic
+```
+
+- New kit projects can also use `bash finish.sh "Title" --episode 7` from Git Bash. The original one-argument shell invocation keeps its legacy optional ASS behavior. For a caption-free export use that legacy route in a project without `work/captions.ass`.
+- PyCaps requires Franco Zanardi's `pycaps` 0.3.0 (Git commit e2d36edfa08e3307d65b15bb20f17399dc2c9b40), Playwright, local Chrome, Pillow and imageio-ffmpeg in the dedicated venv. Avoid the unrelated PyPI namesake. No transcription or network service. If the venv itself is unavailable, run `python finish_video.py "Title" --episode 7 --caption-engine classic` with Python 3.10+ and FFmpeg with libass on PATH. Classic uses `captions.py` to generate `work/captions.ass`. Both paths share its grouping logic. PyCaps ignores existing ASS.
+- Keep 1080×1920 at 30 fps, typically 2–3 words per group, Impact 100 px with black outline and white text. Highlight only the current word in `#FFD700`. PyCaps fixes word slots around y=1450, ≥60 px side margins, fitting long groups to width. Pop once from 96% through up to 110% to 100% in at most six frame intervals. Short words under three frames get at most 104%. Classic keeps MarginV=400.
+- Both engines measure the same stereo premaster, apply one gain toward −14 LUFS and an oversampled −1.5 dBFS limiter, then encode directly from `mix.wav` once to AAC 192 kb/s stereo at 48 kHz alongside H.264 CRF 17. Never reprocess audio from an exported MP4. Inspect `work/qa.log` and `out/qa_sheet.jpg` for sync, safe zone and outro. Fix missing frames, black spans, freezes ≥0.4 s or loudness outside −14 ±1 LUFS before delivery.
 - Deliver the MP4 with SendUserFile and a few lines on what each shot shows. Offer captions, tweaks, or the next idea from the list.
 
 ## Engine gotchas (kept in the kit; keep them if rebuilding)
@@ -181,5 +203,5 @@ Rewrite the cue table for the story; the synths stay. `audio.py` writes only ste
 - `main.js`: renderer, toon materials, world, cards (1200x2000 CanvasTexture planes, origin at soles), passes colour (RT samples 4) → normal/depth → ink+grade (saturation, gain/lift, vignette, flash) → DOF to screen. It exposes `window.renderFrame(f)` and `window.ready`.
 - `story.js` exports SHOTS, `shotAt`, `camAt`, `dofAt`, LIGHTS/`lightFor`, `worldAt`, `actorsAt(f, T)`, `fxAt(f, T)`. All are pure functions of the frame.
 - `render.mjs`: Playwright → `renderFrame(f)` → `toDataURL('image/jpeg', .95)` → `frames/f0000.jpg`.
-- `mix.py`: gated-RMS level lock (music and SFX at 50 % of the voice). `finish.sh`: linear loudness gain, limiter, encode, QA.
+- `mix.py` locks music and SFX at 50% of voice level. `finish_video.py` handles episode selection, mastering, caption rendering, encoding and QA. `finish.sh` delegates episode-aware runs and retains legacy behavior.
 - Characters: the Pen API from mromidev/claude-animated-shorts `templates/bridge/toon.ts`, extended in the same module scope by the cast file.
