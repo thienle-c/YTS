@@ -1,0 +1,184 @@
+{
+  "speech_duration": 48.112,
+  "outro_pad": 1.0,
+  "duration": 49.112,
+  "frames30": 1473,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      1.451
+    ],
+    [
+      1.637,
+      3.797
+    ],
+    [
+      4.331,
+      7.291
+    ],
+    [
+      7.918,
+      10.612
+    ],
+    [
+      11.146,
+      13.561
+    ],
+    [
+      13.712,
+      18.054
+    ],
+    [
+      18.507,
+      22.802
+    ],
+    [
+      23.522,
+      25.809
+    ],
+    [
+      26.204,
+      28.468
+    ],
+    [
+      28.921,
+      30.825
+    ],
+    [
+      31.011,
+      32.381
+    ],
+    [
+      32.52,
+      35.144
+    ],
+    [
+      35.771,
+      37.385
+    ],
+    [
+      37.919,
+      39.556
+    ],
+    [
+      39.741,
+      41.785
+    ],
+    [
+      42.412,
+      45.628
+    ],
+    [
+      46.162,
+      48.112
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "In thirteen twenty five,",
+      "s": 0.0,
+      "e": 1.451
+    },
+    {
+      "text": "two Italian cities went to war...",
+      "s": 1.637,
+      "e": 3.797
+    },
+    {
+      "text": "and two thousand soldiers died over a wooden bucket.",
+      "s": 4.331,
+      "e": 7.291
+    },
+    {
+      "text": "Bologna and Modena had hated each other for centuries.",
+      "s": 7.918,
+      "e": 10.612
+    },
+    {
+      "text": "One night,",
+      "s": 11.146,
+      "e": 11.622
+    },
+    {
+      "text": "soldiers from Modena snuck into Bologna,",
+      "s": 11.657,
+      "e": 13.561
+    },
+    {
+      "text": "stole a wooden bucket from the town well,",
+      "s": 13.712,
+      "e": 15.604
+    },
+    {
+      "text": "and paraded it home like a golden trophy.",
+      "s": 15.639,
+      "e": 18.054
+    },
+    {
+      "text": "Furious,",
+      "s": 18.507,
+      "e": 19.099
+    },
+    {
+      "text": "Bologna marched an army of thirty two thousand men to get their bucket back.",
+      "s": 19.18,
+      "e": 22.802
+    },
+    {
+      "text": "Modena only had seven thousand soldiers.",
+      "s": 23.522,
+      "e": 25.809
+    },
+    {
+      "text": "Everyone expected Modena to be crushed in minutes.",
+      "s": 26.204,
+      "e": 28.468
+    },
+    {
+      "text": "Instead,",
+      "s": 28.921,
+      "e": 29.408
+    },
+    {
+      "text": "Modena ambushed them,",
+      "s": 29.49,
+      "e": 30.825
+    },
+    {
+      "text": "shattered the massive army,",
+      "s": 31.011,
+      "e": 32.381
+    },
+    {
+      "text": "and chased them all the way back to their city gates.",
+      "s": 32.52,
+      "e": 35.144
+    },
+    {
+      "text": "And here is the crazy twist.",
+      "s": 35.771,
+      "e": 37.385
+    },
+    {
+      "text": "Modena didn't just win the battle — they kept the bucket just to rub it in.",
+      "s": 37.919,
+      "e": 41.785
+    },
+    {
+      "text": "Seven hundred years later,",
+      "s": 42.412,
+      "e": 43.573
+    },
+    {
+      "text": "Modena still refuses to give it back.",
+      "s": 43.677,
+      "e": 45.628
+    },
+    {
+      "text": "It is sitting in a museum there right now.",
+      "s": 46.162,
+      "e": 48.112
+    }
+  ]
+}

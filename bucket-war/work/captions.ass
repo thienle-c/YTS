@@ -1,0 +1,155 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Impact,100,&H00FFFFFF&,&H0000D7FF&,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,60,60,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.21,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}In{\rDefault} thirteen twenty
+Dialogue: 0,0:00:00.21,0:00:00.65,Default,,0,0,0,,In {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thirteen{\rDefault} twenty
+Dialogue: 0,0:00:00.65,0:00:00.94,Default,,0,0,0,,In thirteen {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}twenty{\rDefault}
+Dialogue: 0,0:00:00.94,0:00:01.53,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}five,{\rDefault}
+Dialogue: 0,0:00:01.64,0:00:01.95,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}two{\rDefault} Italian cities
+Dialogue: 0,0:00:01.95,0:00:02.54,Default,,0,0,0,,two {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Italian{\rDefault} cities
+Dialogue: 0,0:00:02.54,0:00:02.96,Default,,0,0,0,,two Italian {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}cities{\rDefault}
+Dialogue: 0,0:00:02.96,0:00:03.18,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}went{\rDefault} to war...
+Dialogue: 0,0:00:03.18,0:00:03.29,Default,,0,0,0,,went {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} war...
+Dialogue: 0,0:00:03.29,0:00:03.88,Default,,0,0,0,,went to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}war...{\rDefault}
+Dialogue: 0,0:00:04.33,0:00:04.55,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\rDefault} two thousand
+Dialogue: 0,0:00:04.55,0:00:04.78,Default,,0,0,0,,and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}two{\rDefault} thousand
+Dialogue: 0,0:00:04.78,0:00:05.25,Default,,0,0,0,,and two {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\rDefault}
+Dialogue: 0,0:00:05.25,0:00:05.78,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers{\rDefault} died over
+Dialogue: 0,0:00:05.78,0:00:06.21,Default,,0,0,0,,soldiers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}died{\rDefault} over
+Dialogue: 0,0:00:06.21,0:00:06.43,Default,,0,0,0,,soldiers died {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}over{\rDefault}
+Dialogue: 0,0:00:06.43,0:00:06.51,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\rDefault} wooden bucket.
+Dialogue: 0,0:00:06.51,0:00:06.82,Default,,0,0,0,,a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}wooden{\rDefault} bucket.
+Dialogue: 0,0:00:06.82,0:00:07.37,Default,,0,0,0,,a wooden {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bucket.{\rDefault}
+Dialogue: 0,0:00:07.92,0:00:08.48,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Bologna{\rDefault} and Modena
+Dialogue: 0,0:00:08.48,0:00:08.62,Default,,0,0,0,,Bologna {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\rDefault} Modena
+Dialogue: 0,0:00:08.62,0:00:08.99,Default,,0,0,0,,Bologna and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault}
+Dialogue: 0,0:00:08.99,0:00:09.15,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}had{\rDefault} hated each
+Dialogue: 0,0:00:09.15,0:00:09.44,Default,,0,0,0,,had {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hated{\rDefault} each
+Dialogue: 0,0:00:09.44,0:00:09.62,Default,,0,0,0,,had hated {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}each{\rDefault}
+Dialogue: 0,0:00:09.62,0:00:09.82,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}other{\rDefault} for
+Dialogue: 0,0:00:09.82,0:00:09.97,Default,,0,0,0,,other {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}for{\rDefault}
+Dialogue: 0,0:00:09.97,0:00:10.69,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}centuries.{\rDefault}
+Dialogue: 0,0:00:11.15,0:00:11.39,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}One{\rDefault} night,
+Dialogue: 0,0:00:11.39,0:00:11.66,Default,,0,0,0,,One {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}night,{\rDefault}
+Dialogue: 0,0:00:11.66,0:00:12.06,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers{\rDefault} from
+Dialogue: 0,0:00:12.06,0:00:12.23,Default,,0,0,0,,soldiers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}from{\rDefault}
+Dialogue: 0,0:00:12.23,0:00:12.60,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} snuck into
+Dialogue: 0,0:00:12.60,0:00:12.88,Default,,0,0,0,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}snuck{\rDefault} into
+Dialogue: 0,0:00:12.88,0:00:13.06,Default,,0,0,0,,Modena snuck {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}into{\rDefault}
+Dialogue: 0,0:00:13.06,0:00:13.64,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Bologna,{\rDefault}
+Dialogue: 0,0:00:13.71,0:00:14.07,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}stole{\rDefault} a wooden
+Dialogue: 0,0:00:14.07,0:00:14.15,Default,,0,0,0,,stole {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\rDefault} wooden
+Dialogue: 0,0:00:14.15,0:00:14.47,Default,,0,0,0,,stole a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}wooden{\rDefault}
+Dialogue: 0,0:00:14.47,0:00:14.76,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bucket{\rDefault} from the
+Dialogue: 0,0:00:14.76,0:00:14.91,Default,,0,0,0,,bucket {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}from{\rDefault} the
+Dialogue: 0,0:00:14.91,0:00:15.02,Default,,0,0,0,,bucket from {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault}
+Dialogue: 0,0:00:15.02,0:00:15.32,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}town{\rDefault} well,
+Dialogue: 0,0:00:15.32,0:00:15.64,Default,,0,0,0,,town {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}well,{\rDefault}
+Dialogue: 0,0:00:15.64,0:00:15.81,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\rDefault} paraded it
+Dialogue: 0,0:00:15.81,0:00:16.23,Default,,0,0,0,,and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}paraded{\rDefault} it
+Dialogue: 0,0:00:16.23,0:00:16.35,Default,,0,0,0,,and paraded {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}it{\rDefault}
+Dialogue: 0,0:00:16.35,0:00:16.64,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}home{\rDefault} like a
+Dialogue: 0,0:00:16.64,0:00:16.84,Default,,0,0,0,,home {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}like{\rDefault} a
+Dialogue: 0,0:00:16.84,0:00:16.95,Default,,0,0,0,,home like {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\rDefault}
+Dialogue: 0,0:00:16.99,0:00:17.47,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}golden{\rDefault} trophy.
+Dialogue: 0,0:00:17.47,0:00:18.13,Default,,0,0,0,,golden {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}trophy.{\rDefault}
+Dialogue: 0,0:00:18.51,0:00:19.18,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Furious,{\rDefault}
+Dialogue: 0,0:00:19.18,0:00:19.67,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Bologna{\rDefault} marched an
+Dialogue: 0,0:00:19.67,0:00:19.99,Default,,0,0,0,,Bologna {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}marched{\rDefault} an
+Dialogue: 0,0:00:19.99,0:00:20.11,Default,,0,0,0,,Bologna marched {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}an{\rDefault}
+Dialogue: 0,0:00:20.11,0:00:20.38,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}army{\rDefault} of thirty
+Dialogue: 0,0:00:20.38,0:00:20.49,Default,,0,0,0,,army {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}of{\rDefault} thirty
+Dialogue: 0,0:00:20.49,0:00:20.80,Default,,0,0,0,,army of {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thirty{\rDefault}
+Dialogue: 0,0:00:20.80,0:00:21.01,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}two{\rDefault} thousand men
+Dialogue: 0,0:00:21.01,0:00:21.42,Default,,0,0,0,,two {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\rDefault} men
+Dialogue: 0,0:00:21.42,0:00:21.64,Default,,0,0,0,,two thousand {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}men{\rDefault}
+Dialogue: 0,0:00:21.64,0:00:21.76,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} get their
+Dialogue: 0,0:00:21.76,0:00:21.93,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}get{\rDefault} their
+Dialogue: 0,0:00:21.93,0:00:22.13,Default,,0,0,0,,to get {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}their{\rDefault}
+Dialogue: 0,0:00:22.13,0:00:22.42,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bucket{\rDefault} back.
+Dialogue: 0,0:00:22.42,0:00:22.88,Default,,0,0,0,,bucket {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}back.{\rDefault}
+Dialogue: 0,0:00:23.52,0:00:23.93,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} only had
+Dialogue: 0,0:00:23.93,0:00:24.21,Default,,0,0,0,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}only{\rDefault} had
+Dialogue: 0,0:00:24.21,0:00:24.43,Default,,0,0,0,,Modena only {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}had{\rDefault}
+Dialogue: 0,0:00:24.43,0:00:24.76,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}seven{\rDefault} thousand
+Dialogue: 0,0:00:24.76,0:00:25.19,Default,,0,0,0,,seven {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\rDefault}
+Dialogue: 0,0:00:25.19,0:00:25.89,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers.{\rDefault}
+Dialogue: 0,0:00:26.20,0:00:26.56,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Everyone{\rDefault} expected
+Dialogue: 0,0:00:26.56,0:00:26.95,Default,,0,0,0,,Everyone {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}expected{\rDefault}
+Dialogue: 0,0:00:26.95,0:00:27.26,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} to be
+Dialogue: 0,0:00:27.26,0:00:27.35,Default,,0,0,0,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} be
+Dialogue: 0,0:00:27.35,0:00:27.47,Default,,0,0,0,,Modena to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}be{\rDefault}
+Dialogue: 0,0:00:27.47,0:00:27.81,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}crushed{\rDefault} in
+Dialogue: 0,0:00:27.81,0:00:27.96,Default,,0,0,0,,crushed {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in{\rDefault}
+Dialogue: 0,0:00:27.96,0:00:28.55,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}minutes.{\rDefault}
+Dialogue: 0,0:00:28.92,0:00:29.49,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Instead,{\rDefault}
+Dialogue: 0,0:00:29.49,0:00:29.94,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} ambushed
+Dialogue: 0,0:00:29.94,0:00:30.49,Default,,0,0,0,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}ambushed{\rDefault}
+Dialogue: 0,0:00:30.49,0:00:30.90,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them,{\rDefault}
+Dialogue: 0,0:00:31.01,0:00:31.42,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}shattered{\rDefault} the
+Dialogue: 0,0:00:31.42,0:00:31.57,Default,,0,0,0,,shattered {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault}
+Dialogue: 0,0:00:31.57,0:00:31.95,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}massive{\rDefault} army,
+Dialogue: 0,0:00:31.95,0:00:32.46,Default,,0,0,0,,massive {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}army,{\rDefault}
+Dialogue: 0,0:00:32.52,0:00:32.73,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\rDefault} chased them
+Dialogue: 0,0:00:32.73,0:00:33.05,Default,,0,0,0,,and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}chased{\rDefault} them
+Dialogue: 0,0:00:33.05,0:00:33.26,Default,,0,0,0,,and chased {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them{\rDefault}
+Dialogue: 0,0:00:33.26,0:00:33.54,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}all{\rDefault} the way
+Dialogue: 0,0:00:33.54,0:00:33.66,Default,,0,0,0,,all {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault} way
+Dialogue: 0,0:00:33.66,0:00:33.86,Default,,0,0,0,,all the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}way{\rDefault}
+Dialogue: 0,0:00:33.87,0:00:34.10,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}back{\rDefault} to their
+Dialogue: 0,0:00:34.10,0:00:34.22,Default,,0,0,0,,back {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} their
+Dialogue: 0,0:00:34.22,0:00:34.41,Default,,0,0,0,,back to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}their{\rDefault}
+Dialogue: 0,0:00:34.41,0:00:34.66,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}city{\rDefault} gates.
+Dialogue: 0,0:00:34.66,0:00:35.22,Default,,0,0,0,,city {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}gates.{\rDefault}
+Dialogue: 0,0:00:35.77,0:00:36.02,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}And{\rDefault} here is
+Dialogue: 0,0:00:36.02,0:00:36.29,Default,,0,0,0,,And {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}here{\rDefault} is
+Dialogue: 0,0:00:36.29,0:00:36.42,Default,,0,0,0,,And here {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}is{\rDefault}
+Dialogue: 0,0:00:36.42,0:00:36.52,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault} crazy twist.
+Dialogue: 0,0:00:36.52,0:00:36.88,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}crazy{\rDefault} twist.
+Dialogue: 0,0:00:36.88,0:00:37.46,Default,,0,0,0,,the crazy {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}twist.{\rDefault}
+Dialogue: 0,0:00:37.92,0:00:38.28,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} didn't just
+Dialogue: 0,0:00:38.28,0:00:38.52,Default,,0,0,0,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}didn't{\rDefault} just
+Dialogue: 0,0:00:38.52,0:00:38.71,Default,,0,0,0,,Modena didn't {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}just{\rDefault}
+Dialogue: 0,0:00:38.71,0:00:38.93,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}win{\rDefault} the battle
+Dialogue: 0,0:00:38.93,0:00:39.04,Default,,0,0,0,,win {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault} battle
+Dialogue: 0,0:00:39.04,0:00:39.46,Default,,0,0,0,,win the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}battle{\rDefault}
+Dialogue: 0,0:00:39.46,0:00:39.74,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}—{\rDefault} they kept
+Dialogue: 0,0:00:39.74,0:00:39.94,Default,,0,0,0,,— {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}they{\rDefault} kept
+Dialogue: 0,0:00:39.94,0:00:40.21,Default,,0,0,0,,— they {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}kept{\rDefault}
+Dialogue: 0,0:00:40.21,0:00:40.32,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\rDefault} bucket just
+Dialogue: 0,0:00:40.32,0:00:40.72,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bucket{\rDefault} just
+Dialogue: 0,0:00:40.72,0:00:40.97,Default,,0,0,0,,the bucket {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}just{\rDefault}
+Dialogue: 0,0:00:40.97,0:00:41.09,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} rub it
+Dialogue: 0,0:00:41.09,0:00:41.27,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}rub{\rDefault} it
+Dialogue: 0,0:00:41.27,0:00:41.38,Default,,0,0,0,,to rub {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}it{\rDefault}
+Dialogue: 0,0:00:41.38,0:00:41.86,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in.{\rDefault}
+Dialogue: 0,0:00:42.41,0:00:42.71,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Seven{\rDefault} hundred
+Dialogue: 0,0:00:42.71,0:00:43.04,Default,,0,0,710,,Seven {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hundred{\rDefault}
+Dialogue: 0,0:00:43.04,0:00:43.28,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}years{\rDefault} later,
+Dialogue: 0,0:00:43.28,0:00:43.65,Default,,0,0,710,,years {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}later,{\rDefault}
+Dialogue: 0,0:00:43.68,0:00:44.02,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Modena{\rDefault} still
+Dialogue: 0,0:00:44.02,0:00:44.34,Default,,0,0,710,,Modena {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}still{\rDefault}
+Dialogue: 0,0:00:44.34,0:00:44.84,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}refuses{\rDefault} to give
+Dialogue: 0,0:00:44.84,0:00:44.94,Default,,0,0,710,,refuses {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\rDefault} give
+Dialogue: 0,0:00:44.94,0:00:45.10,Default,,0,0,710,,refuses to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}give{\rDefault}
+Dialogue: 0,0:00:45.10,0:00:45.21,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}it{\rDefault} back.
+Dialogue: 0,0:00:45.21,0:00:45.71,Default,,0,0,710,,it {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}back.{\rDefault}
+Dialogue: 0,0:00:46.16,0:00:46.31,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}It{\rDefault} is sitting
+Dialogue: 0,0:00:46.31,0:00:46.42,Default,,0,0,710,,It {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}is{\rDefault} sitting
+Dialogue: 0,0:00:46.42,0:00:46.68,Default,,0,0,710,,It is {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}sitting{\rDefault}
+Dialogue: 0,0:00:46.68,0:00:46.76,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in{\rDefault} a museum
+Dialogue: 0,0:00:46.76,0:00:46.82,Default,,0,0,710,,in {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\rDefault} museum
+Dialogue: 0,0:00:46.82,0:00:47.21,Default,,0,0,710,,in a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}museum{\rDefault}
+Dialogue: 0,0:00:47.21,0:00:47.43,Default,,0,0,710,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}there{\rDefault} right now.
+Dialogue: 0,0:00:47.43,0:00:47.64,Default,,0,0,710,,there {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}right{\rDefault} now.
+Dialogue: 0,0:00:47.64,0:00:48.19,Default,,0,0,710,,there right {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}now.{\rDefault}

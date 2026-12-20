@@ -1,0 +1,122 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Impact,100,&H00FFFFFF&,&H0000D7FF&,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,60,60,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.53,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Napoleon{\c&H00FFFFFF&} Bonaparte
+Dialogue: 0,0:00:00.53,0:00:01.01,Default,,0,0,0,,Napoleon {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Bonaparte{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.01,0:00:01.39,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}conquered{\c&H00FFFFFF&} half of
+Dialogue: 0,0:00:01.39,0:00:01.62,Default,,0,0,0,,conquered {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}half{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:01.62,0:00:01.73,Default,,0,0,0,,conquered half {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}of{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.73,0:00:02.27,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Europe...{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.44,0:00:02.66,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}then{\c&H00FFFFFF&} lost a
+Dialogue: 0,0:00:02.66,0:00:02.95,Default,,0,0,0,,then {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}lost{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:02.95,0:00:03.03,Default,,0,0,0,,then lost {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.03,0:00:03.34,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}battle{\c&H00FFFFFF&} to bunnies.
+Dialogue: 0,0:00:03.34,0:00:03.48,Default,,0,0,0,,battle {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} bunnies.
+Dialogue: 0,0:00:03.48,0:00:04.07,Default,,0,0,0,,battle to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bunnies.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.53,0:00:04.72,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}In{\c&H00FFFFFF&} eighteen oh
+Dialogue: 0,0:00:04.72,0:00:05.16,Default,,0,0,0,,In {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}eighteen{\c&H00FFFFFF&} oh
+Dialogue: 0,0:00:05.16,0:00:05.32,Default,,0,0,0,,In eighteen {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}oh{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.32,0:00:05.67,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}seven,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.67,0:00:05.78,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}he{\c&H00FFFFFF&} planned a
+Dialogue: 0,0:00:05.78,0:00:06.08,Default,,0,0,0,,he {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}planned{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:06.08,0:00:06.16,Default,,0,0,0,,he planned {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.15,0:00:06.60,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}grand{\c&H00FFFFFF&} rabbit hunt
+Dialogue: 0,0:00:06.60,0:00:06.90,Default,,0,0,0,,grand {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}rabbit{\c&H00FFFFFF&} hunt
+Dialogue: 0,0:00:06.90,0:00:07.10,Default,,0,0,0,,grand rabbit {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hunt{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.10,0:00:07.22,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} celebrate a
+Dialogue: 0,0:00:07.22,0:00:07.67,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}celebrate{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:07.67,0:00:07.76,Default,,0,0,0,,to celebrate {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.76,0:00:08.00,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}peace{\c&H00FFFFFF&} treaty.
+Dialogue: 0,0:00:08.00,0:00:08.52,Default,,0,0,0,,peace {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}treaty.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.89,0:00:09.13,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}His{\c&H00FFFFFF&} chief of
+Dialogue: 0,0:00:09.13,0:00:09.42,Default,,0,0,0,,His {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}chief{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:09.42,0:00:09.52,Default,,0,0,0,,His chief {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}of{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.52,0:00:09.86,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}staff{\c&H00FFFFFF&} gathered three
+Dialogue: 0,0:00:09.86,0:00:10.24,Default,,0,0,0,,staff {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}gathered{\c&H00FFFFFF&} three
+Dialogue: 0,0:00:10.24,0:00:10.52,Default,,0,0,0,,staff gathered {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}three{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.52,0:00:10.98,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\c&H00FFFFFF&} rabbits in
+Dialogue: 0,0:00:10.98,0:00:11.37,Default,,0,0,0,,thousand {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}rabbits{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:11.37,0:00:11.53,Default,,0,0,0,,thousand rabbits {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.53,0:00:12.25,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}cages.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.50,0:00:12.99,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Napoleon{\c&H00FFFFFF&} expected them
+Dialogue: 0,0:00:12.99,0:00:13.43,Default,,0,0,0,,Napoleon {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}expected{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:13.43,0:00:13.62,Default,,0,0,0,,Napoleon expected {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:13.76,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} run away
+Dialogue: 0,0:00:13.76,0:00:13.94,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}run{\c&H00FFFFFF&} away
+Dialogue: 0,0:00:13.94,0:00:14.26,Default,,0,0,0,,to run {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}away{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.26,0:00:14.42,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in{\c&H00FFFFFF&} terror.
+Dialogue: 0,0:00:14.42,0:00:14.95,Default,,0,0,0,,in {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}terror.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.32,0:00:15.52,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}When{\c&H00FFFFFF&} the cages
+Dialogue: 0,0:00:15.52,0:00:15.63,Default,,0,0,0,,When {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} cages
+Dialogue: 0,0:00:15.63,0:00:16.02,Default,,0,0,0,,When the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}cages{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.02,0:00:16.53,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}opened{\c&H00FFFFFF&} —
+Dialogue: 0,0:00:16.53,0:00:16.67,Default,,0,0,0,,opened {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}—{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.12,0:00:17.30,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} rabbits did
+Dialogue: 0,0:00:17.30,0:00:17.68,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}rabbits{\c&H00FFFFFF&} did
+Dialogue: 0,0:00:17.68,0:00:17.86,Default,,0,0,0,,the rabbits {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}did{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.86,0:00:18.05,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}not{\c&H00FFFFFF&} run.
+Dialogue: 0,0:00:18.05,0:00:18.53,Default,,0,0,0,,not {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}run.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.67,0:00:18.89,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}They{\c&H00FFFFFF&} charged straight
+Dialogue: 0,0:00:18.89,0:00:19.31,Default,,0,0,0,,They {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}charged{\c&H00FFFFFF&} straight
+Dialogue: 0,0:00:19.31,0:00:19.68,Default,,0,0,0,,They charged {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}straight{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.68,0:00:19.77,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}at{\c&H00FFFFFF&} the Emperor
+Dialogue: 0,0:00:19.77,0:00:19.89,Default,,0,0,0,,at {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} Emperor
+Dialogue: 0,0:00:19.89,0:00:20.26,Default,,0,0,0,,at the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Emperor{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.26,0:00:20.43,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}like{\c&H00FFFFFF&} a furry
+Dialogue: 0,0:00:20.43,0:00:20.54,Default,,0,0,0,,like {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&} furry
+Dialogue: 0,0:00:20.54,0:00:20.84,Default,,0,0,0,,like a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}furry{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.84,0:00:21.18,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}tidal{\c&H00FFFFFF&} wave!
+Dialogue: 0,0:00:21.18,0:00:21.66,Default,,0,0,0,,tidal {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}wave!{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.98,0:00:22.43,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Napoleon{\c&H00FFFFFF&} laughed at
+Dialogue: 0,0:00:22.43,0:00:22.76,Default,,0,0,0,,Napoleon {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}laughed{\c&H00FFFFFF&} at
+Dialogue: 0,0:00:22.76,0:00:22.87,Default,,0,0,0,,Napoleon laughed {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}at{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.87,0:00:23.39,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}first,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.46,0:00:23.73,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}then{\c&H00FFFFFF&} started swatting
+Dialogue: 0,0:00:23.73,0:00:24.16,Default,,0,0,0,,then {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}started{\c&H00FFFFFF&} swatting
+Dialogue: 0,0:00:24.16,0:00:24.64,Default,,0,0,0,,then started {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}swatting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.64,0:00:24.81,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them{\c&H00FFFFFF&} with his
+Dialogue: 0,0:00:24.81,0:00:24.97,Default,,0,0,0,,them {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}with{\c&H00FFFFFF&} his
+Dialogue: 0,0:00:24.97,0:00:25.12,Default,,0,0,0,,them with {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}his{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.12,0:00:25.45,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}riding{\c&H00FFFFFF&} whip.
+Dialogue: 0,0:00:25.45,0:00:25.89,Default,,0,0,0,,riding {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}whip.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.53,0:00:26.68,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}You{\c&H00FFFFFF&} see,
+Dialogue: 0,0:00:26.68,0:00:27.11,Default,,0,0,0,,You {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}see,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.32,0:00:27.49,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}his{\c&H00FFFFFF&} assistant bought
+Dialogue: 0,0:00:27.49,0:00:27.97,Default,,0,0,0,,his {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}assistant{\c&H00FFFFFF&} bought
+Dialogue: 0,0:00:27.97,0:00:28.36,Default,,0,0,0,,his assistant {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bought{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.36,0:00:28.87,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}tame{\c&H00FFFFFF&} farm rabbits,
+Dialogue: 0,0:00:28.87,0:00:29.23,Default,,0,0,0,,tame {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}farm{\c&H00FFFFFF&} rabbits,
+Dialogue: 0,0:00:29.23,0:00:29.77,Default,,0,0,0,,tame farm {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}rabbits,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.83,0:00:30.02,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}not{\c&H00FFFFFF&} wild ones.
+Dialogue: 0,0:00:30.02,0:00:30.34,Default,,0,0,0,,not {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}wild{\c&H00FFFFFF&} ones.
+Dialogue: 0,0:00:30.34,0:00:30.80,Default,,0,0,0,,not wild {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}ones.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.17,0:00:31.32,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}To{\c&H00FFFFFF&} them,
+Dialogue: 0,0:00:31.32,0:00:31.52,Default,,0,0,0,,To {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.52,0:00:32.06,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Napoleon{\c&H00FFFFFF&} was not
+Dialogue: 0,0:00:32.06,0:00:32.29,Default,,0,0,0,,Napoleon {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}was{\c&H00FFFFFF&} not
+Dialogue: 0,0:00:32.29,0:00:32.60,Default,,0,0,0,,Napoleon was {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}not{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.60,0:00:32.70,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&} conqueror.
+Dialogue: 0,0:00:32.70,0:00:33.35,Default,,0,0,0,,a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}conqueror.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.56,0:00:33.70,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}He{\c&H00FFFFFF&} was just
+Dialogue: 0,0:00:33.70,0:00:33.87,Default,,0,0,0,,He {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}was{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:33.87,0:00:34.08,Default,,0,0,0,,He was {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}just{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.08,0:00:34.18,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} guy holding
+Dialogue: 0,0:00:34.18,0:00:34.39,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}guy{\c&H00FFFFFF&} holding
+Dialogue: 0,0:00:34.39,0:00:34.71,Default,,0,0,0,,the guy {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}holding{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.71,0:00:35.19,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}dinner.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.50,0:00:35.98,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Napoleon{\c&H00FFFFFF&} actually retreated
+Dialogue: 0,0:00:35.98,0:00:36.34,Default,,0,0,0,,Napoleon {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}actually{\c&H00FFFFFF&} retreated
+Dialogue: 0,0:00:36.34,0:00:36.79,Default,,0,0,0,,Napoleon actually {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}retreated{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.79,0:00:36.93,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} his carriage.
+Dialogue: 0,0:00:36.93,0:00:37.06,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}his{\c&H00FFFFFF&} carriage.
+Dialogue: 0,0:00:37.06,0:00:37.65,Default,,0,0,0,,to his {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}carriage.{\c&H00FFFFFF&}

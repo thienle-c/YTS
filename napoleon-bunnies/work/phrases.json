@@ -1,0 +1,169 @@
+{
+  "speech_duration": 37.709,
+  "outro_pad": 1.0,
+  "duration": 38.709,
+  "frames30": 1161,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      2.194
+    ],
+    [
+      2.438,
+      3.994
+    ],
+    [
+      4.528,
+      8.441
+    ],
+    [
+      8.893,
+      12.167
+    ],
+    [
+      12.504,
+      14.873
+    ],
+    [
+      15.325,
+      16.382
+    ],
+    [
+      16.533,
+      16.591
+    ],
+    [
+      17.125,
+      18.448
+    ],
+    [
+      18.669,
+      21.583
+    ],
+    [
+      21.978,
+      23.313
+    ],
+    [
+      23.464,
+      25.809
+    ],
+    [
+      26.529,
+      27.028
+    ],
+    [
+      27.318,
+      29.687
+    ],
+    [
+      29.826,
+      30.72
+    ],
+    [
+      31.173,
+      33.274
+    ],
+    [
+      33.564,
+      35.109
+    ],
+    [
+      35.503,
+      37.57
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "Napoleon Bonaparte conquered half of Europe...",
+      "s": 0.0,
+      "e": 2.194
+    },
+    {
+      "text": "then lost a battle to bunnies.",
+      "s": 2.438,
+      "e": 3.994
+    },
+    {
+      "text": "In eighteen oh seven,",
+      "s": 4.528,
+      "e": 5.631
+    },
+    {
+      "text": "he planned a grand rabbit hunt to celebrate a peace treaty.",
+      "s": 5.666,
+      "e": 8.441
+    },
+    {
+      "text": "His chief of staff gathered three thousand rabbits in cages.",
+      "s": 8.893,
+      "e": 12.167
+    },
+    {
+      "text": "Napoleon expected them to run away in terror.",
+      "s": 12.504,
+      "e": 14.873
+    },
+    {
+      "text": "When the cages opened —",
+      "s": 15.325,
+      "e": 16.591
+    },
+    {
+      "text": "the rabbits did not run.",
+      "s": 17.125,
+      "e": 18.448
+    },
+    {
+      "text": "They charged straight at the Emperor like a furry tidal wave!",
+      "s": 18.669,
+      "e": 21.583
+    },
+    {
+      "text": "Napoleon laughed at first,",
+      "s": 21.978,
+      "e": 23.313
+    },
+    {
+      "text": "then started swatting them with his riding whip.",
+      "s": 23.464,
+      "e": 25.809
+    },
+    {
+      "text": "You see,",
+      "s": 26.529,
+      "e": 27.028
+    },
+    {
+      "text": "his assistant bought tame farm rabbits,",
+      "s": 27.318,
+      "e": 29.687
+    },
+    {
+      "text": "not wild ones.",
+      "s": 29.826,
+      "e": 30.72
+    },
+    {
+      "text": "To them,",
+      "s": 31.173,
+      "e": 31.498
+    },
+    {
+      "text": "Napoleon was not a conqueror.",
+      "s": 31.521,
+      "e": 33.274
+    },
+    {
+      "text": "He was just the guy holding dinner.",
+      "s": 33.564,
+      "e": 35.109
+    },
+    {
+      "text": "Napoleon actually retreated to his carriage.",
+      "s": 35.503,
+      "e": 37.57
+    }
+  ]
+}

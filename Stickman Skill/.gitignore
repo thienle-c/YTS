@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+node_modules/
+frames/
+stills/
+out/
+work/
+voice.mp3
+words.json
+*.wav
+*.mp4
+

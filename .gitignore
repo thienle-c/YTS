@@ -1,0 +1,20 @@
+# 1. Loại bỏ hoàn toàn repo/công của người khác (không commit lên repo của bạn)
+stickman-video-director/
+animation-engine/
+# 2. Bảo mật: chặn tuyệt đối API key
+.env
+*.env
+.env.*
+
+# 3. Chặn file media nặng và thư mục tự sinh (chỉ giữ text, code, ảnh QA)
+**/frames/
+**/out/*.mp4
+**/out/*.mov
+**/*.mp3
+**/*.wav
+**/*.aac
+node_modules/
+__pycache__/
+.venv/
+venv/
+*.log

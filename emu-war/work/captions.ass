@@ -1,0 +1,156 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Impact,100,&H00FFFFFF&,&H0000D7FF&,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,60,60,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.16,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}In{\c&H00FFFFFF&} nineteen thirty
+Dialogue: 0,0:00:00.16,0:00:00.55,Default,,0,0,0,,In {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}nineteen{\c&H00FFFFFF&} thirty
+Dialogue: 0,0:00:00.55,0:00:00.81,Default,,0,0,0,,In nineteen {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thirty{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.81,0:00:01.07,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}two,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.07,0:00:01.21,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} Australian military
+Dialogue: 0,0:00:01.21,0:00:01.73,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Australian{\c&H00FFFFFF&} military
+Dialogue: 0,0:00:01.73,0:00:02.19,Default,,0,0,0,,the Australian {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}military{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.19,0:00:02.42,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}went{\c&H00FFFFFF&} to war...
+Dialogue: 0,0:00:02.42,0:00:02.57,Default,,0,0,0,,went {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} war...
+Dialogue: 0,0:00:02.57,0:00:03.04,Default,,0,0,0,,went to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}war...{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.04,0:00:03.50,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}against{\c&H00FFFFFF&} birds.
+Dialogue: 0,0:00:03.50,0:00:04.16,Default,,0,0,0,,against {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}birds.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.23,0:00:04.40,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}And{\c&H00FFFFFF&} somehow,
+Dialogue: 0,0:00:04.40,0:00:04.82,Default,,0,0,0,,And {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}somehow,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.82,0:00:04.95,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} birds won.
+Dialogue: 0,0:00:04.95,0:00:05.30,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}birds{\c&H00FFFFFF&} won.
+Dialogue: 0,0:00:05.30,0:00:05.82,Default,,0,0,0,,the birds {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}won.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.03,0:00:06.47,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Twenty{\c&H00FFFFFF&} thousand giant
+Dialogue: 0,0:00:06.47,0:00:06.97,Default,,0,0,0,,Twenty {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\c&H00FFFFFF&} giant
+Dialogue: 0,0:00:06.97,0:00:07.34,Default,,0,0,0,,Twenty thousand {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}giant{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.34,0:00:07.84,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}emus{\c&H00FFFFFF&} were trampling
+Dialogue: 0,0:00:07.84,0:00:08.02,Default,,0,0,0,,emus {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}were{\c&H00FFFFFF&} trampling
+Dialogue: 0,0:00:08.02,0:00:08.45,Default,,0,0,0,,emus were {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}trampling{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.45,0:00:08.68,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}wheat{\c&H00FFFFFF&} farms across
+Dialogue: 0,0:00:08.68,0:00:09.03,Default,,0,0,0,,wheat {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}farms{\c&H00FFFFFF&} across
+Dialogue: 0,0:00:09.03,0:00:09.37,Default,,0,0,0,,wheat farms {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}across{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.37,0:00:09.73,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Western{\c&H00FFFFFF&} Australia.
+Dialogue: 0,0:00:09.73,0:00:10.44,Default,,0,0,0,,Western {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Australia.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.69,0:00:11.26,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Furious{\c&H00FFFFFF&} farmers begged
+Dialogue: 0,0:00:11.26,0:00:11.72,Default,,0,0,0,,Furious {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}farmers{\c&H00FFFFFF&} begged
+Dialogue: 0,0:00:11.72,0:00:11.99,Default,,0,0,0,,Furious farmers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}begged{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.99,0:00:12.11,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} government for
+Dialogue: 0,0:00:12.11,0:00:12.50,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}government{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:12.50,0:00:12.69,Default,,0,0,0,,the government {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}for{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.69,0:00:13.11,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}help,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.17,0:00:13.33,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}so{\c&H00FFFFFF&} the Defense
+Dialogue: 0,0:00:13.33,0:00:13.44,Default,,0,0,0,,so {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} Defense
+Dialogue: 0,0:00:13.44,0:00:13.82,Default,,0,0,0,,so the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Defense{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.82,0:00:14.22,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Minister{\c&H00FFFFFF&} sent soldiers
+Dialogue: 0,0:00:14.22,0:00:14.47,Default,,0,0,0,,Minister {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}sent{\c&H00FFFFFF&} soldiers
+Dialogue: 0,0:00:14.47,0:00:14.95,Default,,0,0,0,,Minister sent {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.95,0:00:15.29,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}armed{\c&H00FFFFFF&} with machine
+Dialogue: 0,0:00:15.29,0:00:15.46,Default,,0,0,0,,armed {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}with{\c&H00FFFFFF&} machine
+Dialogue: 0,0:00:15.46,0:00:15.84,Default,,0,0,0,,armed with {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}machine{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.84,0:00:16.39,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}guns.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.85,0:00:17.06,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}They{\c&H00FFFFFF&} expected an
+Dialogue: 0,0:00:17.06,0:00:17.50,Default,,0,0,0,,They {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}expected{\c&H00FFFFFF&} an
+Dialogue: 0,0:00:17.50,0:00:17.61,Default,,0,0,0,,They expected {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}an{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.61,0:00:17.92,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}easy{\c&H00FFFFFF&} victory by
+Dialogue: 0,0:00:17.92,0:00:18.31,Default,,0,0,0,,easy {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}victory{\c&H00FFFFFF&} by
+Dialogue: 0,0:00:18.31,0:00:18.48,Default,,0,0,0,,easy victory {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}by{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.48,0:00:19.21,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}lunchtime.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.42,0:00:20.10,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Instead,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.17,0:00:20.33,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} emus proved
+Dialogue: 0,0:00:20.33,0:00:20.84,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}emus{\c&H00FFFFFF&} proved
+Dialogue: 0,0:00:20.84,0:00:21.13,Default,,0,0,0,,the emus {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}proved{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.13,0:00:21.22,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}to{\c&H00FFFFFF&} be tactical
+Dialogue: 0,0:00:21.22,0:00:21.36,Default,,0,0,0,,to {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}be{\c&H00FFFFFF&} tactical
+Dialogue: 0,0:00:21.36,0:00:21.83,Default,,0,0,0,,to be {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}tactical{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.83,0:00:22.55,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}geniuses.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.65,0:00:22.81,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The{\c&H00FFFFFF&} moment the
+Dialogue: 0,0:00:22.81,0:00:23.07,Default,,0,0,0,,The {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}moment{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:23.07,0:00:23.19,Default,,0,0,0,,The moment {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.19,0:00:23.60,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers{\c&H00FFFFFF&} opened fire,
+Dialogue: 0,0:00:23.60,0:00:23.88,Default,,0,0,0,,soldiers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}opened{\c&H00FFFFFF&} fire,
+Dialogue: 0,0:00:23.88,0:00:24.40,Default,,0,0,0,,soldiers opened {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}fire,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.48,0:00:24.61,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} flock split
+Dialogue: 0,0:00:24.61,0:00:24.98,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}flock{\c&H00FFFFFF&} split
+Dialogue: 0,0:00:24.98,0:00:25.29,Default,,0,0,0,,the flock {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}split{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.29,0:00:25.50,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}into{\c&H00FFFFFF&} tiny groups
+Dialogue: 0,0:00:25.50,0:00:25.80,Default,,0,0,0,,into {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}tiny{\c&H00FFFFFF&} groups
+Dialogue: 0,0:00:25.80,0:00:26.11,Default,,0,0,0,,into tiny {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}groups{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.11,0:00:26.25,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\c&H00FFFFFF&} sprinted in
+Dialogue: 0,0:00:26.25,0:00:26.69,Default,,0,0,0,,and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}sprinted{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:26.69,0:00:26.86,Default,,0,0,0,,and sprinted {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}in{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.89,0:00:27.19,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}every{\c&H00FFFFFF&} direction at
+Dialogue: 0,0:00:27.19,0:00:27.63,Default,,0,0,0,,every {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}direction{\c&H00FFFFFF&} at
+Dialogue: 0,0:00:27.63,0:00:27.77,Default,,0,0,0,,every direction {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}at{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.77,0:00:28.10,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thirty{\c&H00FFFFFF&} miles per
+Dialogue: 0,0:00:28.10,0:00:28.44,Default,,0,0,0,,thirty {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}miles{\c&H00FFFFFF&} per
+Dialogue: 0,0:00:28.44,0:00:28.61,Default,,0,0,0,,thirty miles {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}per{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.61,0:00:29.12,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hour.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.37,0:00:29.52,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The{\c&H00FFFFFF&} machine guns
+Dialogue: 0,0:00:29.52,0:00:29.88,Default,,0,0,0,,The {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}machine{\c&H00FFFFFF&} guns
+Dialogue: 0,0:00:29.88,0:00:30.18,Default,,0,0,0,,The machine {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}guns{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.19,0:00:30.80,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}jammed.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.17,0:00:31.30,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}A{\c&H00FFFFFF&} truck crashed
+Dialogue: 0,0:00:31.30,0:00:31.60,Default,,0,0,0,,A {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}truck{\c&H00FFFFFF&} crashed
+Dialogue: 0,0:00:31.60,0:00:31.99,Default,,0,0,0,,A truck {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}crashed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.99,0:00:32.21,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}into{\c&H00FFFFFF&} a fence
+Dialogue: 0,0:00:32.21,0:00:32.29,Default,,0,0,0,,into {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&} fence
+Dialogue: 0,0:00:32.29,0:00:32.58,Default,,0,0,0,,into a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}fence{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.58,0:00:32.82,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}while{\c&H00FFFFFF&} chasing one
+Dialogue: 0,0:00:32.82,0:00:33.22,Default,,0,0,0,,while {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}chasing{\c&H00FFFFFF&} one
+Dialogue: 0,0:00:33.22,0:00:33.43,Default,,0,0,0,,while chasing {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}one{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.43,0:00:33.98,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bird.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.62,0:00:34.78,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}You{\c&H00FFFFFF&} see,
+Dialogue: 0,0:00:34.78,0:00:35.25,Default,,0,0,0,,You {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}see,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.35,0:00:35.81,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}emus{\c&H00FFFFFF&} have thick
+Dialogue: 0,0:00:35.81,0:00:36.03,Default,,0,0,0,,emus {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}have{\c&H00FFFFFF&} thick
+Dialogue: 0,0:00:36.03,0:00:36.30,Default,,0,0,0,,emus have {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thick{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.30,0:00:36.84,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}feathers{\c&H00FFFFFF&} and can
+Dialogue: 0,0:00:36.84,0:00:37.01,Default,,0,0,0,,feathers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\c&H00FFFFFF&} can
+Dialogue: 0,0:00:37.01,0:00:37.18,Default,,0,0,0,,feathers and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}can{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.18,0:00:37.63,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}survive{\c&H00FFFFFF&} multiple hits
+Dialogue: 0,0:00:37.63,0:00:38.03,Default,,0,0,0,,survive {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}multiple{\c&H00FFFFFF&} hits
+Dialogue: 0,0:00:38.03,0:00:38.28,Default,,0,0,0,,survive multiple {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hits{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.28,0:00:38.59,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}without{\c&H00FFFFFF&} even slowing
+Dialogue: 0,0:00:38.59,0:00:38.82,Default,,0,0,0,,without {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}even{\c&H00FFFFFF&} slowing
+Dialogue: 0,0:00:38.82,0:00:39.24,Default,,0,0,0,,without even {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}slowing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.24,0:00:39.86,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}down.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.23,0:00:40.54,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}After{\c&H00FFFFFF&} burning through
+Dialogue: 0,0:00:40.54,0:00:40.86,Default,,0,0,0,,After {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}burning{\c&H00FFFFFF&} through
+Dialogue: 0,0:00:40.86,0:00:41.18,Default,,0,0,0,,After burning {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}through{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.18,0:00:41.51,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}nearly{\c&H00FFFFFF&} ten thousand
+Dialogue: 0,0:00:41.51,0:00:41.75,Default,,0,0,0,,nearly {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}ten{\c&H00FFFFFF&} thousand
+Dialogue: 0,0:00:41.75,0:00:42.17,Default,,0,0,0,,nearly ten {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}thousand{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.17,0:00:42.52,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bullets,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.52,0:00:42.66,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} army barely
+Dialogue: 0,0:00:42.66,0:00:42.97,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}army{\c&H00FFFFFF&} barely
+Dialogue: 0,0:00:42.97,0:00:43.31,Default,,0,0,0,,the army {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}barely{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.31,0:00:43.50,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}made{\c&H00FFFFFF&} a dent.
+Dialogue: 0,0:00:43.50,0:00:43.58,Default,,0,0,0,,made {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&} dent.
+Dialogue: 0,0:00:43.58,0:00:44.01,Default,,0,0,0,,made a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}dent.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:44.33,0:00:44.49,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}In{\c&H00FFFFFF&} the end,
+Dialogue: 0,0:00:44.49,0:00:44.63,Default,,0,0,0,,In {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} end,
+Dialogue: 0,0:00:44.63,0:00:44.86,Default,,0,0,0,,In the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}end,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:44.86,0:00:45.00,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&} soldiers packed
+Dialogue: 0,0:00:45.00,0:00:45.47,Default,,0,0,0,,the {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}soldiers{\c&H00FFFFFF&} packed
+Dialogue: 0,0:00:45.47,0:00:45.77,Default,,0,0,0,,the soldiers {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}packed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.77,0:00:46.06,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}up{\c&H00FFFFFF&} and retreated.
+Dialogue: 0,0:00:46.06,0:00:46.26,Default,,0,0,0,,up {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and{\c&H00FFFFFF&} retreated.
+Dialogue: 0,0:00:46.26,0:00:46.92,Default,,0,0,0,,up and {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}retreated.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.13,0:00:47.34,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The{\c&H00FFFFFF&} emus still
+Dialogue: 0,0:00:47.34,0:00:47.85,Default,,0,0,0,,The {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}emus{\c&H00FFFFFF&} still
+Dialogue: 0,0:00:47.85,0:00:48.16,Default,,0,0,0,,The emus {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}still{\c&H00FFFFFF&}
+Dialogue: 0,0:00:48.16,0:00:48.48,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}hold{\c&H00FFFFFF&} a one-zero
+Dialogue: 0,0:00:48.48,0:00:48.61,Default,,0,0,0,,hold {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a{\c&H00FFFFFF&} one-zero
+Dialogue: 0,0:00:48.61,0:00:49.27,Default,,0,0,0,,hold a {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}one-zero{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.30,0:00:49.59,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}record{\c&H00FFFFFF&} against the
+Dialogue: 0,0:00:49.59,0:00:49.89,Default,,0,0,0,,record {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}against{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:49.89,0:00:49.99,Default,,0,0,0,,record against {\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.99,0:00:50.68,Default,,0,0,0,,{\c&H0000D7FF&\fscx108\fscy108\t(0,65,\fscx100\fscy100)}military.{\c&H00FFFFFF&}

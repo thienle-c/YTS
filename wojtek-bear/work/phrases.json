@@ -1,0 +1,207 @@
+{
+  "speech_duration": 48.112,
+  "outro_pad": 1.0,
+  "duration": 49.112,
+  "frames30": 1473,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      3.692
+    ],
+    [
+      3.982,
+      4.83
+    ],
+    [
+      5.828,
+      9.741
+    ],
+    [
+      10.031,
+      11.273
+    ],
+    [
+      11.993,
+      13.619
+    ],
+    [
+      13.804,
+      16.347
+    ],
+    [
+      16.974,
+      19.226
+    ],
+    [
+      19.412,
+      21.107
+    ],
+    [
+      21.444,
+      23.592
+    ],
+    [
+      24.439,
+      28.909
+    ],
+    [
+      29.246,
+      30.383
+    ],
+    [
+      30.534,
+      30.639
+    ],
+    [
+      30.929,
+      31.846
+    ],
+    [
+      33.007,
+      37.767
+    ],
+    [
+      38.104,
+      39.102
+    ],
+    [
+      39.253,
+      41.192
+    ],
+    [
+      41.343,
+      44.06
+    ],
+    [
+      44.396,
+      45.848
+    ],
+    [
+      46.068,
+      48.112
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "In World War Two,",
+      "s": 0.0,
+      "e": 0.801
+    },
+    {
+      "text": "the Polish army officially enlisted a giant brown bear...",
+      "s": 0.824,
+      "e": 3.692
+    },
+    {
+      "text": "as a soldier.",
+      "s": 3.982,
+      "e": 4.83
+    },
+    {
+      "text": "In nineteen forty two,",
+      "s": 5.828,
+      "e": 6.885
+    },
+    {
+      "text": "Polish troops found an orphaned bear cub in Iran",
+      "s": 6.931,
+      "e": 9.741
+    },
+    {
+      "text": "and named him Wojtek.",
+      "s": 10.031,
+      "e": 11.273
+    },
+    {
+      "text": "He grew up marching with the men,",
+      "s": 11.993,
+      "e": 13.619
+    },
+    {
+      "text": "wrestling them for fun,",
+      "s": 13.804,
+      "e": 15.058
+    },
+    {
+      "text": "and even drinking beer.",
+      "s": 15.116,
+      "e": 16.347
+    },
+    {
+      "text": "When the army had to board a British ship to Italy,",
+      "s": 16.974,
+      "e": 19.226
+    },
+    {
+      "text": "the captain said no pets allowed.",
+      "s": 19.412,
+      "e": 21.107
+    },
+    {
+      "text": "So the soldiers pulled the ultimate loophole.",
+      "s": 21.444,
+      "e": 23.592
+    },
+    {
+      "text": "They gave Wojtek his own paybook,",
+      "s": 24.439,
+      "e": 26.157
+    },
+    {
+      "text": "a serial number,",
+      "s": 26.227,
+      "e": 27.121
+    },
+    {
+      "text": "and the official rank of Private.",
+      "s": 27.237,
+      "e": 28.909
+    },
+    {
+      "text": "He was no longer a pet —",
+      "s": 29.246,
+      "e": 30.639
+    },
+    {
+      "text": "he was a soldier.",
+      "s": 30.929,
+      "e": 31.846
+    },
+    {
+      "text": "During the fierce Battle of Monte Cassino,",
+      "s": 33.007,
+      "e": 34.934
+    },
+    {
+      "text": "Wojtek saw the men carrying heavy artillery shells.",
+      "s": 34.969,
+      "e": 37.767
+    },
+    {
+      "text": "He walked right up,",
+      "s": 38.104,
+      "e": 39.102
+    },
+    {
+      "text": "grabbed the hundred-pound crates himself,",
+      "s": 39.253,
+      "e": 41.192
+    },
+    {
+      "text": "and hauled them to the cannons without dropping a single one.",
+      "s": 41.343,
+      "e": 44.06
+    },
+    {
+      "text": "He was even promoted to Corporal.",
+      "s": 44.396,
+      "e": 45.848
+    },
+    {
+      "text": "Imagine getting outranked by a bear.",
+      "s": 46.068,
+      "e": 48.112
+    }
+  ]
+}

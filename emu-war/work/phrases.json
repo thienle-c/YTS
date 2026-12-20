@@ -1,0 +1,197 @@
+{
+  "speech_duration": 50.759,
+  "outro_pad": 1.0,
+  "duration": 51.759,
+  "frames30": 1553,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      4.075
+    ],
+    [
+      4.226,
+      5.736
+    ],
+    [
+      6.026,
+      10.357
+    ],
+    [
+      10.693,
+      13.027
+    ],
+    [
+      13.166,
+      16.313
+    ],
+    [
+      16.847,
+      19.134
+    ],
+    [
+      19.424,
+      20.016
+    ],
+    [
+      20.167,
+      22.466
+    ],
+    [
+      22.652,
+      24.324
+    ],
+    [
+      24.475,
+      29.037
+    ],
+    [
+      29.374,
+      30.721
+    ],
+    [
+      31.174,
+      33.902
+    ],
+    [
+      34.622,
+      35.167
+    ],
+    [
+      35.353,
+      36.688
+    ],
+    [
+      36.839,
+      39.777
+    ],
+    [
+      40.23,
+      43.933
+    ],
+    [
+      44.328,
+      45.872
+    ],
+    [
+      46.058,
+      46.836
+    ],
+    [
+      47.126,
+      50.597
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "In nineteen thirty two,",
+      "s": 0.0,
+      "e": 1.045
+    },
+    {
+      "text": "the Australian military went to war...",
+      "s": 1.068,
+      "e": 2.984
+    },
+    {
+      "text": "against birds.",
+      "s": 3.042,
+      "e": 4.075
+    },
+    {
+      "text": "And somehow,",
+      "s": 4.226,
+      "e": 4.784
+    },
+    {
+      "text": "the birds won.",
+      "s": 4.818,
+      "e": 5.736
+    },
+    {
+      "text": "Twenty thousand giant emus were trampling wheat farms across Western Australia.",
+      "s": 6.026,
+      "e": 10.357
+    },
+    {
+      "text": "Furious farmers begged the government for help,",
+      "s": 10.693,
+      "e": 13.027
+    },
+    {
+      "text": "so the Defense Minister sent soldiers armed with machine guns.",
+      "s": 13.166,
+      "e": 16.313
+    },
+    {
+      "text": "They expected an easy victory by lunchtime.",
+      "s": 16.847,
+      "e": 19.134
+    },
+    {
+      "text": "Instead,",
+      "s": 19.424,
+      "e": 20.016
+    },
+    {
+      "text": "the emus proved to be tactical geniuses.",
+      "s": 20.167,
+      "e": 22.466
+    },
+    {
+      "text": "The moment the soldiers opened fire,",
+      "s": 22.652,
+      "e": 24.324
+    },
+    {
+      "text": "the flock split into tiny groups and sprinted in every direction at thirty miles per hour.",
+      "s": 24.475,
+      "e": 29.037
+    },
+    {
+      "text": "The machine guns jammed.",
+      "s": 29.374,
+      "e": 30.721
+    },
+    {
+      "text": "A truck crashed into a fence while chasing one bird.",
+      "s": 31.174,
+      "e": 33.902
+    },
+    {
+      "text": "You see,",
+      "s": 34.622,
+      "e": 35.167
+    },
+    {
+      "text": "emus have thick feathers and can survive multiple hits without even slowing down.",
+      "s": 35.353,
+      "e": 39.777
+    },
+    {
+      "text": "After burning through nearly ten thousand bullets,",
+      "s": 40.23,
+      "e": 42.494
+    },
+    {
+      "text": "the army barely made a dent.",
+      "s": 42.517,
+      "e": 43.933
+    },
+    {
+      "text": "In the end,",
+      "s": 44.328,
+      "e": 44.827
+    },
+    {
+      "text": "the soldiers packed up and retreated.",
+      "s": 44.862,
+      "e": 46.836
+    },
+    {
+      "text": "The emus still hold a one-zero record against the military.",
+      "s": 47.126,
+      "e": 50.597
+    }
+  ]
+}
