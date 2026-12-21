@@ -1,0 +1,7 @@
+versions/**/out/
+versions/**/runtime/
+versions/**/frames/
+versions/**/stills/
+versions/**/render.json
+versions/**/metrics.csv
+versions/**/metrics.json

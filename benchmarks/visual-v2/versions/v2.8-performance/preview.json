@@ -1,0 +1,259 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rows": [
+    {
+      "label": "legacy",
+      "f": 30,
+      "ms": 458.6164000000001,
+      "calls": 162,
+      "textures": 15,
+      "active": 1,
+      "redraw": 1,
+      "hash": "66379ada6d0a2556e4b4af73ad1c965ab6c2a62fa3ae1205c3699355deb3abcd"
+    },
+    {
+      "label": "lod2000-389",
+      "f": 389,
+      "ms": 688.3514,
+      "calls": 346,
+      "textures": 47,
+      "active": 30,
+      "redraw": 30,
+      "hash": "e42c05fb15fabaa046a56b704f9d763ca9ebbeba62f13e314747d12b3ebe1921"
+    },
+    {
+      "label": "lod2000-390",
+      "f": 390,
+      "ms": 312.72360000000026,
+      "calls": 348,
+      "textures": 47,
+      "active": 30,
+      "redraw": 21,
+      "hash": "200d55c808e0e003ff4e5eb7a65d9d39f247940b37c30c154862aa664c3f6cad"
+    },
+    {
+      "label": "lod2000-391",
+      "f": 391,
+      "ms": 305.58780000000024,
+      "calls": 350,
+      "textures": 47,
+      "active": 30,
+      "redraw": 21,
+      "hash": "7c6bcaba07e0940c1e3a36b0ef6640470592e85e04c46b4767f40b3be954770d"
+    },
+    {
+      "label": "lod1000-389",
+      "f": 389,
+      "ms": 196.4458999999997,
+      "calls": 346,
+      "textures": 77,
+      "active": 30,
+      "redraw": 30,
+      "hash": "d62114bd7279c040f97463ca8cac4e484d856981b47368d5d8c088389fb2d554"
+    },
+    {
+      "label": "lod1000-390",
+      "f": 390,
+      "ms": 113.33660000000009,
+      "calls": 348,
+      "textures": 77,
+      "active": 30,
+      "redraw": 21,
+      "hash": "617daaf65d1c328f31600e5f5f9936f2cb16710539df5d28fea92055b7afac2f"
+    },
+    {
+      "label": "lod1000-391",
+      "f": 391,
+      "ms": 111.18920000000026,
+      "calls": 350,
+      "textures": 77,
+      "active": 30,
+      "redraw": 21,
+      "hash": "46df376615af4f88faea670d27fe7a687a8b89a3bd819543758084bc10110470"
+    },
+    {
+      "label": "lod500-389",
+      "f": 389,
+      "ms": 82.43690000000015,
+      "calls": 346,
+      "textures": 107,
+      "active": 30,
+      "redraw": 30,
+      "hash": "bcac6da9f8bbb00f9d0b74af484027f16f1162251630a81c297c06716186a8a2"
+    },
+    {
+      "label": "lod500-390",
+      "f": 390,
+      "ms": 57.80339999999978,
+      "calls": 348,
+      "textures": 107,
+      "active": 30,
+      "redraw": 21,
+      "hash": "81b7b95fc6ced34d235e66676670c7331e7c62a5dbead3a69a88659a1bee3fb8"
+    },
+    {
+      "label": "lod500-391",
+      "f": 391,
+      "ms": 58.33230000000003,
+      "calls": 350,
+      "textures": 107,
+      "active": 30,
+      "redraw": 21,
+      "hash": "09202a12f201ba45fbab39afe9950cebf57737aba0b4a06e45d0847b5e2a6afe"
+    },
+    {
+      "label": "lod250-389",
+      "f": 389,
+      "ms": 58.396600000000035,
+      "calls": 346,
+      "textures": 137,
+      "active": 30,
+      "redraw": 30,
+      "hash": "f93276a57a7ad3690b327107171d9ea8683fe0225f9b1205f86e24f82102489e"
+    },
+    {
+      "label": "lod250-390",
+      "f": 390,
+      "ms": 46.78830000000016,
+      "calls": 348,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "6269684c3c72c3586f1e05d3c8357dc5357f0bfd695fa62d12713b4c33e85335"
+    },
+    {
+      "label": "lod250-391",
+      "f": 391,
+      "ms": 51.0028999999995,
+      "calls": 350,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "c256f519938870566247237975720713557752b2220238e0ef48cee082abe2b8"
+    },
+    {
+      "label": "Preview389",
+      "f": 389,
+      "ms": 55.90700000000015,
+      "calls": 346,
+      "textures": 137,
+      "active": 30,
+      "redraw": 24,
+      "hash": "879d8af1f17394d85af3c0ae961e3642008225d13b67f730137ad24ed30e6dca"
+    },
+    {
+      "label": "Preview390",
+      "f": 390,
+      "ms": 51.75889999999981,
+      "calls": 348,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "5c65d1adaf57abbc8655e16c4c00e467e6d468b72417c20f7af793507654ddfa"
+    },
+    {
+      "label": "Preview391",
+      "f": 391,
+      "ms": 51.86650000000009,
+      "calls": 350,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "215465631d3c723afb92b56989a2d61fd72004cbbc24fab2d6f7fa42f82f2af6"
+    },
+    {
+      "label": "Balanced389",
+      "f": 389,
+      "ms": 70.79079999999976,
+      "calls": 346,
+      "textures": 137,
+      "active": 30,
+      "redraw": 22,
+      "hash": "eac8c86fffdba6868b12a324f74257851a9176fbd4501732a5e5aa8f286e9bd9"
+    },
+    {
+      "label": "Balanced390",
+      "f": 390,
+      "ms": 61.50380000000041,
+      "calls": 348,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "0d8e829841987aa04ceebc0a503a2003fc81c323ea0249b83d4cffeea19c69f5"
+    },
+    {
+      "label": "Balanced391",
+      "f": 391,
+      "ms": 62.86750000000029,
+      "calls": 350,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "73c847c609fa0903bfb769b4b9062bc2ffec890084028f62fb947c4ee30215b4"
+    },
+    {
+      "label": "Quality389",
+      "f": 389,
+      "ms": 150.10159999999996,
+      "calls": 346,
+      "textures": 137,
+      "active": 30,
+      "redraw": 30,
+      "hash": "105a9147abee3acc491c12a1b24ccdd2da1a8e59976e99fef5ce1240796458bd"
+    },
+    {
+      "label": "Quality390",
+      "f": 390,
+      "ms": 146.85589999999956,
+      "calls": 348,
+      "textures": 137,
+      "active": 30,
+      "redraw": 30,
+      "hash": "441ddd29c1932a90cef957c7e0e0c98801016fd6eaaaa8e6f6f7802c24254e5a"
+    },
+    {
+      "label": "Quality391",
+      "f": 391,
+      "ms": 154.79419999999936,
+      "calls": 350,
+      "textures": 137,
+      "active": 30,
+      "redraw": 30,
+      "hash": "6ab0236efeaf06a4bf300debdf8938824da23c8467a8b4895a9a3ab4432e3c5c"
+    },
+    {
+      "label": "f30",
+      "f": 30,
+      "ms": 52.3741,
+      "calls": 182,
+      "textures": 137,
+      "active": 1,
+      "redraw": 1,
+      "hash": "0492b8b0880a4cc9d7295fec269a32834c4cce8029176736275bf927d87cde0a"
+    },
+    {
+      "label": "f390",
+      "f": 390,
+      "ms": 64.23950000000059,
+      "calls": 348,
+      "textures": 137,
+      "active": 30,
+      "redraw": 21,
+      "hash": "0d8e829841987aa04ceebc0a503a2003fc81c323ea0249b83d4cffeea19c69f5"
+    },
+    {
+      "label": "f570",
+      "f": 570,
+      "ms": 39.84680000000026,
+      "calls": 260,
+      "textures": 137,
+      "active": 3,
+      "redraw": 3,
+      "hash": "459f27729588076d5cf32994c8a26951180eb67410afccf0c41d62a1b46ce096"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ]
+}

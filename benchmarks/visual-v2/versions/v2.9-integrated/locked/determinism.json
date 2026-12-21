@@ -1,0 +1,512 @@
+{
+  "30": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "4ecf17cba543a97b2ebcadf290154217d23f98238e07787dbe5067b88e326543",
+      "4ecf17cba543a97b2ebcadf290154217d23f98238e07787dbe5067b88e326543",
+      "4ecf17cba543a97b2ebcadf290154217d23f98238e07787dbe5067b88e326543"
+    ],
+    "rgba": [
+      "16b5e3848c193ae2d0f3143ba7be66ff0b3109fefc8851ea39c8a50954ed91d4",
+      "16b5e3848c193ae2d0f3143ba7be66ff0b3109fefc8851ea39c8a50954ed91d4",
+      "16b5e3848c193ae2d0f3143ba7be66ff0b3109fefc8851ea39c8a50954ed91d4"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "90": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "a256b11f35517a3167ee73b0bf4f0aa46904da31a5da91e6659e93d84dfb851f",
+      "a256b11f35517a3167ee73b0bf4f0aa46904da31a5da91e6659e93d84dfb851f",
+      "a256b11f35517a3167ee73b0bf4f0aa46904da31a5da91e6659e93d84dfb851f"
+    ],
+    "rgba": [
+      "ee9f5290907e6bffe2be9a486e6b0f9cb3df47666cd4b8201994b035eb9fc741",
+      "ee9f5290907e6bffe2be9a486e6b0f9cb3df47666cd4b8201994b035eb9fc741",
+      "ee9f5290907e6bffe2be9a486e6b0f9cb3df47666cd4b8201994b035eb9fc741"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "150": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "bf7d1ef19de3ca02e2859998e82abc965aeeb08e01bf7f5e77cd6654b6a82866",
+      "bf7d1ef19de3ca02e2859998e82abc965aeeb08e01bf7f5e77cd6654b6a82866",
+      "bf7d1ef19de3ca02e2859998e82abc965aeeb08e01bf7f5e77cd6654b6a82866"
+    ],
+    "rgba": [
+      "e0587c2251009da68409a6cf7d2d464194c96fd5818d34f161ad1e8a168964b6",
+      "e0587c2251009da68409a6cf7d2d464194c96fd5818d34f161ad1e8a168964b6",
+      "e0587c2251009da68409a6cf7d2d464194c96fd5818d34f161ad1e8a168964b6"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "210": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "ea2c7721b1828168229564b19d0ee0844e3cebf22a6c210044333e9906372a8f",
+      "ea2c7721b1828168229564b19d0ee0844e3cebf22a6c210044333e9906372a8f",
+      "ea2c7721b1828168229564b19d0ee0844e3cebf22a6c210044333e9906372a8f"
+    ],
+    "rgba": [
+      "e94378797e483c9e6079c63f594c3d0326df0d3aec4635aaeb7cbe62ab382b0d",
+      "e94378797e483c9e6079c63f594c3d0326df0d3aec4635aaeb7cbe62ab382b0d",
+      "e94378797e483c9e6079c63f594c3d0326df0d3aec4635aaeb7cbe62ab382b0d"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "270": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "766867a764782916c14c4171a86a74efc7572170fb351a3a3730ab907160e491",
+      "766867a764782916c14c4171a86a74efc7572170fb351a3a3730ab907160e491",
+      "766867a764782916c14c4171a86a74efc7572170fb351a3a3730ab907160e491"
+    ],
+    "rgba": [
+      "4d3f1648543de788b840a8eb6291d6a51087752f87b473e496da4bd1a7e43247",
+      "4d3f1648543de788b840a8eb6291d6a51087752f87b473e496da4bd1a7e43247",
+      "4d3f1648543de788b840a8eb6291d6a51087752f87b473e496da4bd1a7e43247"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "325": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "490c7269e23895cd92ce6f1cc575562c89784806eaffc476932d6ea7814f7341",
+      "490c7269e23895cd92ce6f1cc575562c89784806eaffc476932d6ea7814f7341",
+      "490c7269e23895cd92ce6f1cc575562c89784806eaffc476932d6ea7814f7341"
+    ],
+    "rgba": [
+      "e2d2519ab0d61acf074be53e5420d6628294453de66344b41d94eaacfde9630d",
+      "e2d2519ab0d61acf074be53e5420d6628294453de66344b41d94eaacfde9630d",
+      "e2d2519ab0d61acf074be53e5420d6628294453de66344b41d94eaacfde9630d"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "390": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "3e5a715ab8316f2264dfbf9fcce1bfc3601b2c0e0a641f17ec0710504d836645",
+      "3e5a715ab8316f2264dfbf9fcce1bfc3601b2c0e0a641f17ec0710504d836645",
+      "3e5a715ab8316f2264dfbf9fcce1bfc3601b2c0e0a641f17ec0710504d836645"
+    ],
+    "rgba": [
+      "80376f7d128eff72e7ed65c2038d9437a2cb2c4ee256dc544b1d02c0dc923706",
+      "80376f7d128eff72e7ed65c2038d9437a2cb2c4ee256dc544b1d02c0dc923706",
+      "80376f7d128eff72e7ed65c2038d9437a2cb2c4ee256dc544b1d02c0dc923706"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "450": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "dabb141c7a3a25fed989d718c1cc023a3c2651a5c2577124c7871a300e49cef5",
+      "dabb141c7a3a25fed989d718c1cc023a3c2651a5c2577124c7871a300e49cef5",
+      "dabb141c7a3a25fed989d718c1cc023a3c2651a5c2577124c7871a300e49cef5"
+    ],
+    "rgba": [
+      "832fd62f610aad385f5acd6ffd62a5aff9bdd3680e1796277e637df28ce47d1a",
+      "832fd62f610aad385f5acd6ffd62a5aff9bdd3680e1796277e637df28ce47d1a",
+      "832fd62f610aad385f5acd6ffd62a5aff9bdd3680e1796277e637df28ce47d1a"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "510": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "9fcc88646a31369506adc86ae69d7e37dcf7055022bc2b5027ad74769d676675",
+      "9fcc88646a31369506adc86ae69d7e37dcf7055022bc2b5027ad74769d676675",
+      "9fcc88646a31369506adc86ae69d7e37dcf7055022bc2b5027ad74769d676675"
+    ],
+    "rgba": [
+      "c03fd650ea529f4db37dd14cac11fc1ce3e1086d8b4ccdd37a3c87cbb76cb37c",
+      "c03fd650ea529f4db37dd14cac11fc1ce3e1086d8b4ccdd37a3c87cbb76cb37c",
+      "c03fd650ea529f4db37dd14cac11fc1ce3e1086d8b4ccdd37a3c87cbb76cb37c"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  },
+  "570": {
+    "exact": true,
+    "visual": true,
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "png": [
+      "cfe650b0a81e40ea9f45a651cc82e735f10f816ab53c7021615d02572eacd2e3",
+      "cfe650b0a81e40ea9f45a651cc82e735f10f816ab53c7021615d02572eacd2e3",
+      "cfe650b0a81e40ea9f45a651cc82e735f10f816ab53c7021615d02572eacd2e3"
+    ],
+    "rgba": [
+      "4ee7c56d80740deeae9c48585ce960a6dcdd363a10681540716f6b45a0744e04",
+      "4ee7c56d80740deeae9c48585ce960a6dcdd363a10681540716f6b45a0744e04",
+      "4ee7c56d80740deeae9c48585ce960a6dcdd363a10681540716f6b45a0744e04"
+    ],
+    "diffs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "pixels": 0,
+        "pct": 0.0,
+        "maximum": 0
+      }
+    ]
+  }
+}

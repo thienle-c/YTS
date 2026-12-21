@@ -1,0 +1,59 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rows": [
+    {
+      "label": "legacy",
+      "f": 30,
+      "ms": 487.05470000000014,
+      "calls": 162,
+      "textures": 15,
+      "active": 1,
+      "redraw": 1,
+      "hash": "66379ada6d0a2556e4b4af73ad1c965ab6c2a62fa3ae1205c3699355deb3abcd"
+    },
+    {
+      "label": "f150",
+      "f": 150,
+      "ms": 175.72119999999995,
+      "calls": 173,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "178b61a9cadf11bc7007b172155f50e6a2c68c2efd4fd4eadec25fdd47ba16b2"
+    },
+    {
+      "label": "f390",
+      "f": 390,
+      "ms": 937.7935000000002,
+      "calls": 346,
+      "textures": 47,
+      "active": 30,
+      "redraw": 30,
+      "hash": "e30e7381051bd938e4789e153b03cb87a2c850313c6eb4b813ece637da7760aa"
+    },
+    {
+      "label": "f450",
+      "f": 450,
+      "ms": 53.41849999999977,
+      "calls": 197,
+      "textures": 47,
+      "active": 1,
+      "redraw": 1,
+      "hash": "bd6ef3ead0aba7dba67a407d97beb3884b84479c29bcbf01fea97d8c689d2796"
+    },
+    {
+      "label": "f570",
+      "f": 570,
+      "ms": 106.91740000000027,
+      "calls": 260,
+      "textures": 47,
+      "active": 3,
+      "redraw": 3,
+      "hash": "c8e2fc89c831b7b70d10244ab37a60ec14f026ebed7b32e313063f9440bc3fa0"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ]
+}

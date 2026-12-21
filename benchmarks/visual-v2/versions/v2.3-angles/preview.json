@@ -1,0 +1,49 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rows": [
+    {
+      "label": "legacy",
+      "f": 30,
+      "ms": 465.51189999999997,
+      "calls": 162,
+      "textures": 15,
+      "active": 1,
+      "redraw": 1,
+      "hash": "66379ada6d0a2556e4b4af73ad1c965ab6c2a62fa3ae1205c3699355deb3abcd"
+    },
+    {
+      "label": "f210",
+      "f": 210,
+      "ms": 92.04640000000018,
+      "calls": 184,
+      "textures": 17,
+      "active": 2,
+      "redraw": 2,
+      "hash": "2149215149aae02952c352a8947924778d57a8e037454e752404c9310c2c97f4"
+    },
+    {
+      "label": "f450",
+      "f": 450,
+      "ms": 52.439600000000155,
+      "calls": 189,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "49eb9be955b9c6252169b8d58c0f5ce8c4e3858e5165695e73a6a09faa226589"
+    },
+    {
+      "label": "f525",
+      "f": 525,
+      "ms": 81.9674,
+      "calls": 201,
+      "textures": 18,
+      "active": 2,
+      "redraw": 2,
+      "hash": "1ef7c7fd03a2c0cd09f4e78c31e39afd429f6f5ba3bd663e97b0570970ce9a37"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ]
+}

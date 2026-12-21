@@ -1,0 +1,157 @@
+{
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "rows": [
+    {
+      "label": "legacy",
+      "f": 30,
+      "ms": 482.87940000000026,
+      "calls": 162,
+      "textures": 15,
+      "active": 1,
+      "redraw": 1,
+      "hash": "66379ada6d0a2556e4b4af73ad1c965ab6c2a62fa3ae1205c3699355deb3abcd"
+    },
+    {
+      "label": "f0",
+      "f": 0,
+      "ms": 169.91150000000016,
+      "calls": 187,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "b7942d21ccfd40514f64bd56dc71ac63dc6a0f027e3b061bd9b5786739779508"
+    },
+    {
+      "label": "f30",
+      "f": 30,
+      "ms": 51.92300000000023,
+      "calls": 187,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "b695827e9c47f907a13b9b0484612ab21b0c5c8aa22021ae1173ca1458d71e2a"
+    },
+    {
+      "label": "f59",
+      "f": 59,
+      "ms": 52.65009999999984,
+      "calls": 181,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "4970e1c0225e527c6ee5e9cff0468cc64c45519d04492f29be99e6e3a6652d6e"
+    },
+    {
+      "label": "f90",
+      "f": 90,
+      "ms": 52.37099999999964,
+      "calls": 193,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "d96cb02c2ebdcdbd70a3f14ccadc4e4f6675c5be6a30ee01909f12f0a693ca1b"
+    },
+    {
+      "label": "f150",
+      "f": 150,
+      "ms": 53.01770000000033,
+      "calls": 183,
+      "textures": 17,
+      "active": 1,
+      "redraw": 1,
+      "hash": "510cdb41c0e04ff13a35da68a206a01ad1d5ad01384ac8549f56053f33f03835"
+    },
+    {
+      "label": "f210",
+      "f": 210,
+      "ms": 94.11049999999977,
+      "calls": 196,
+      "textures": 19,
+      "active": 2,
+      "redraw": 2,
+      "hash": "f9af4ba41e41293febca2359b85422358624c32c3407b3d902b3cc43232651e0"
+    },
+    {
+      "label": "f270",
+      "f": 270,
+      "ms": 53.44470000000001,
+      "calls": 187,
+      "textures": 20,
+      "active": 2,
+      "redraw": 2,
+      "hash": "241e85b0841f59f23d8d6d4c1f185369019175ea35f6d59557cc040a576fe6d5"
+    },
+    {
+      "label": "f325",
+      "f": 325,
+      "ms": 62.67290000000003,
+      "calls": 202,
+      "textures": 22,
+      "active": 2,
+      "redraw": 2,
+      "hash": "ec1990a842af7e516ecac6dad9e1fb776c8a94ef344d93bfc451e69ba6121962"
+    },
+    {
+      "label": "f360",
+      "f": 360,
+      "ms": 113.27109999999993,
+      "calls": 348,
+      "textures": 51,
+      "active": 30,
+      "redraw": 30,
+      "hash": "8d0073ce3fb1fff5e7332fddf59d104feb822fb1e1e65750ef7d6fe659e479bb"
+    },
+    {
+      "label": "f390",
+      "f": 390,
+      "ms": 71.97720000000027,
+      "calls": 366,
+      "textures": 55,
+      "active": 30,
+      "redraw": 29,
+      "hash": "f400c8adb71345bc32d38a4fa4014441cbcad10799a5af1a42f511c8d2c93807"
+    },
+    {
+      "label": "f450",
+      "f": 450,
+      "ms": 52.2782000000002,
+      "calls": 195,
+      "textures": 55,
+      "active": 1,
+      "redraw": 1,
+      "hash": "0d88435abc99ef09ad405ed8923f6f01b45a478c9d4cf05f58a8098f1593f115"
+    },
+    {
+      "label": "f525",
+      "f": 525,
+      "ms": 55.91020000000026,
+      "calls": 212,
+      "textures": 55,
+      "active": 2,
+      "redraw": 2,
+      "hash": "5fe5aedef8a6379bc6f0780c5cc7b7772f8a41e4636a039ba9a657fd7a6c8f5d"
+    },
+    {
+      "label": "f539",
+      "f": 539,
+      "ms": 54.179999999999836,
+      "calls": 214,
+      "textures": 55,
+      "active": 2,
+      "redraw": 2,
+      "hash": "6eb17d20b85a632d7a88e530ce67bed1767dd00e1810bc11b93e1b41e39baa11"
+    },
+    {
+      "label": "f570",
+      "f": 570,
+      "ms": 38.12869999999975,
+      "calls": 260,
+      "textures": 55,
+      "active": 3,
+      "redraw": 3,
+      "hash": "015564b52ae3cdaf24ec89306611afc24e4523063948217a21bdb1c28b0f104b"
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

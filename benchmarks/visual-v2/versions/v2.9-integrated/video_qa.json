@@ -1,0 +1,142 @@
+{
+  "minute_twist_v2_locked": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5588 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.36540316358024694,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 17.139999999999873
+  },
+  "minute_twist_v2_cinematic": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5843 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.37331211419753085,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 18.391000000000076
+  },
+  "slowmo_run_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5379 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 240,
+    "seconds": 4.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.30859375,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 3.1720000000000255
+  },
+  "slowmo_reaction_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2812 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 300,
+    "seconds": 4.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.30873842592592593,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 2.219000000000051
+  },
+  "slowmo_prop_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 3159 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 480,
+    "seconds": 4.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.31645447530864196,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 2.375
+  },
+  "slowmo_crowd_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 7038 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 360,
+    "seconds": 4.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3238329475308642,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 3.532000000000153
+  },
+  "slowmo_camera_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 4441 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 420,
+    "seconds": 4.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.31331983024691357,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 2.657000000000153
+  },
+  "minute_twist_v1_vs_v2": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 10774 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3602430555555556,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.37982253086419754,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 34.577999999999975
+  }
+}
