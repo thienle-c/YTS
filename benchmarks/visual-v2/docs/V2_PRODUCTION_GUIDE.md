@@ -1,9 +1,9 @@
 # Quy trình đề xuất cho người vận hành
 
-Chỉ áp dụng phần production sau phê duyệt. Trong bản thử hiện tại chỉ chạy benchmark.
+[Pilot V2](PILOT_GUIDE.md) | [QA](PRODUCTION_READINESS_REPORT.md) | V1 default
 
 1. Tạo thư mục dự án mới, lấy nội dung đã xác minh độc lập theo Stage 0. Hoàn thành work/FACT_CHECK.md và script.txt, dừng HARD GATE 1 chờ duyệt chung trước mọi trả phí và dựng tập.
-2. Sau duyệt dùng quy trình setup ổn định và nhánh V2 opt-in đã kiểm chứng. Trong bản hiện tại chưa phát hành tùy chọn đó. Giữ ElevenLabs chính, Kokoro am_adam dự phòng, thời gian từng từ và master hiện hành. Không gọi TTS để kiểm tra hình.
+2. Sau khi được duyệt, chọn V2 opt-in theo PILOT_GUIDE.md. Giữ ElevenLabs chính, Kokoro am_adam dự phòng, thời gian từng từ và master hiện hành. Không gọi TTS để kiểm tra hình.
 3. Sau PLAN.md ghi twist_frame và outro_frame thực vào work/phrases.json, kiểm tra 0 ≤ twist_frame ≤ outro_frame < frames30. Khóa seed, ghi manifest, chọn trang phục và đạo cụ từ tư liệu. Dùng ví dụ V2_API cho nhân vật, ánh sáng, góc và camera.
 4. Dựng contact sheet có đầu, cuối, twist, outro và các frame có tương tác. Kiểm tra tầm mắt, bóng, tiêu điểm và caption ở đỉnh bounce. Dừng HARD GATE 2 chờ duyệt contact sheet trước render toàn tập. Quyền tự duyệt nội bộ của benchmark không áp dụng cho tập thật.
 5. Sau duyệt render vào output mới. Nếu dùng PyCaps 0.3.0, Impact #FFD700, x=540 ±0,5, rộng không quá 876 px kể cả bounce, x=102–978, hàng y=1276 và 1410, tối đa 20 ký tự mỗi hàng và hai hàng. Truyền bbox thực nếu có. Thiếu dependency phải dừng, không âm thầm đổi sang Classic ASS.

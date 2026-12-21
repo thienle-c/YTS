@@ -1,0 +1,145 @@
+{
+  "locked": {
+    "state": 36,
+    "visual": 36,
+    "exact": 36,
+    "failed": {}
+  },
+  "cinematic": {
+    "state": 36,
+    "visual": 36,
+    "exact": 36,
+    "failed": {}
+  },
+  "quality": {
+    "state": 36,
+    "visual": 35,
+    "exact": 35,
+    "failed": {
+      "419": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "changed": 14,
+          "pct": 0.0006751543209876544,
+          "maximum": 4,
+          "mean": 6.99266975308642e-06,
+          "bboxYX": [
+            [
+              922,
+              585
+            ],
+            [
+              924,
+              591
+            ]
+          ]
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "changed": 14,
+          "pct": 0.0006751543209876544,
+          "maximum": 4,
+          "mean": 6.99266975308642e-06,
+          "bboxYX": [
+            [
+              922,
+              585
+            ],
+            [
+              924,
+              591
+            ]
+          ]
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "changed": 14,
+          "pct": 0.0006751543209876544,
+          "maximum": 4,
+          "mean": 6.99266975308642e-06,
+          "bboxYX": [
+            [
+              922,
+              585
+            ],
+            [
+              924,
+              591
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "rc3": {
+    "seconds": [
+      30.1015776,
+      30.091899800000004,
+      29.385274899999995
+    ],
+    "median": 30.091899800000004
+  },
+  "final": {
+    "seconds": [
+      29.3456555,
+      29.5004444,
+      30.2304303
+    ],
+    "median": 29.5004444
+  },
+  "overheadPct": -1.965497040502584,
+  "gripMaxPx": 6.141450319825083e-14,
+  "cleanSmoke": [
+    "PASS setup",
+    "PASS invalid, boundary and legacy markers",
+    "PASS rejected missing words.json",
+    "PASS rejected invisible captions",
+    "PASS During the Austro-Prussian 742",
+    "PASS The Smithsonian's National 842",
+    "PASS Robert Conroy befriended 653",
+    "PASS American troops capture 760",
+    "PASS burned captions test",
+    "PASS burned captions classic",
+    "PASS rejected PyCaps unavailable",
+    "PASS rejected Missing frame",
+    "PASS rejected black_start",
+    "PASS rejected freeze_start",
+    "PASS rejected AV sync",
+    "PASS rejected LUFS",
+    "PASS rejected true peak",
+    "PASS rejected frames/resolution",
+    "PASS 22s sheet [0, 9, 19, 38, 57, 76, 95, 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 295, 305, 324, 343, 362, 381, 400, 419, 438, 457, 476, 495, 514, 533, 552, 571, 590, 600, 610, 621, 632, 645, 659]",
+    "PASS setup",
+    "PASS invalid, boundary and legacy markers",
+    "PASS rejected missing words.json",
+    "PASS rejected invisible captions",
+    "PASS During the Austro-Prussian 742",
+    "PASS The Smithsonian's National 842",
+    "PASS Robert Conroy befriended 653",
+    "PASS American troops capture 760",
+    "PASS burned captions test",
+    "PASS burned captions classic",
+    "PASS rejected PyCaps unavailable",
+    "PASS rejected Missing frame",
+    "PASS rejected black_start",
+    "PASS rejected freeze_start",
+    "PASS rejected AV sync",
+    "PASS rejected LUFS",
+    "PASS rejected true peak",
+    "PASS rejected frames/resolution",
+    "PASS 22s sheet [0, 9, 19, 38, 57, 76, 95, 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 295, 305, 324, 343, 362, 381, 400, 419, 438, 457, 476, 495, 514, 533, 552, 571, 590, 600, 610, 621, 632, 645, 659]",
+    "PASS transient 1",
+    "PASS impact 2",
+    "PASS near 2",
+    "PASS remuxed stress AAC -14.08 -2.02"
+  ]
+}

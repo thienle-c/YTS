@@ -214,7 +214,7 @@ $finish = 'E:\Videos\YTS\Stickman Skill\kit\tools\finish_video.py'
 - `mix.py` locks music and SFX at 50% of voice level. `finish_video.py` handles episode selection, mastering, caption rendering, encoding and QA. `finish.sh` delegates episode-aware runs and retains legacy behavior.
 - Characters: the Pen API from mromidev/claude-animated-shorts `templates/bridge/toon.ts`, extended in the same module scope by the cast file.
 
-## Visual Engine V2 RC4 — thử nghiệm có lựa chọn
+## Visual Engine V2 — thử nghiệm có lựa chọn
 
 V1 vẫn mặc định. Chỉ chọn V2 khi chủ dự án đã duyệt hình ảnh và cho phép dùng cho tập đó. Không dùng kết quả nghiệm thu kỹ thuật thay cho duyệt kịch bản. Giữ nguyên mọi HARD GATE của tập thật. Sau PLAN.md, khai báo 0 ≤ twist_frame ≤ outro_frame < frames30 trong work/phrases.json. HARD GATE 2 bắt buộc dừng sau contact sheet đầu, twist, outro, cuối và các mẫu phủ toàn thời lượng. Chờ duyệt trước khi render toàn bộ.
 
@@ -232,3 +232,7 @@ Thay hướng dẫn chọn camera trong mục RC4 bằng trường camera của 
 - Từ gốc repo dùng Git Bash chạy `bash "Stickman Skill/kit/tools/setup.sh" my-new-project v2 balanced cinematic`. Cấu hình đề xuất là `{"visualEngine":"v2","quality":"balanced","camera":"cinematic"}`. Chọn quality thay balanced để tăng mật độ texture, locked thay cinematic để đối chứng. Khi thiếu visual.json dự án dùng V1. Không dùng WEB để thay đường dẫn V2.
 - Trước khi thực hiện, đọc [hướng dẫn tạo tập, preset, migration và QA](../benchmarks/visual-v2/docs/VISUAL_ENGINE_V2.md) và [hạn chế nghiệm thu](../benchmarks/visual-v2/docs/FINAL_RELEASE_REPORT.md). Scene mẫu 600 frame chạy độc lập trong thư mục mới. Với tương tác hai tay dùng engine-v2/rig/grasp.mjs, worldArms và gripCycle. Đặt lại vị trí bệ, anchor, chất liệu tay và kiểm tra tầm với khi đổi nhân vật hoặc vật cầm.
 - Khi đổi scene, kiểm tra lại camera, thời lượng, seed và các frame khởi tạo ở từng shot. Chưa được coi kết quả pixel giữa các phiên Chrome là đồng nhất tuyệt đối.
+
+### V2 controlled pilot
+
+Use [the pilot guide](../benchmarks/visual-v2/docs/PILOT_GUIDE.md) for the standalone multi-location kit and [readiness report](../benchmarks/visual-v2/docs/PRODUCTION_READINESS_REPORT.md) for limitations. From the repository root run `bash "Stickman Skill/kit/tools/setup.sh" study v2 balanced cinematic dispatch` for a fresh synthetic study only. The sample uses characters B, light B and Three r160. Keep V1 as default. A real episode requires topic selection, explicit approval and both hard gates. Never use benchmark acceptance to bypass the contact sheet.

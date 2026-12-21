@@ -1,0 +1,963 @@
+{
+  "0": {
+    "png": [
+      "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808",
+      "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808",
+      "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808",
+      "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+    ],
+    "rgba": [
+      "0395450e9a8a2b69dbc697cf59eba30766410221934172998447e3f4bd5b26fe",
+      "0395450e9a8a2b69dbc697cf59eba30766410221934172998447e3f4bd5b26fe",
+      "0395450e9a8a2b69dbc697cf59eba30766410221934172998447e3f4bd5b26fe",
+      "0395450e9a8a2b69dbc697cf59eba30766410221934172998447e3f4bd5b26fe"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "30": {
+    "png": [
+      "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659",
+      "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659",
+      "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659",
+      "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659"
+    ],
+    "rgba": [
+      "e07338c39ef84e1c7485c80745717ac7f5d39b4622b792415fc69614ef0ed2bb",
+      "e07338c39ef84e1c7485c80745717ac7f5d39b4622b792415fc69614ef0ed2bb",
+      "e07338c39ef84e1c7485c80745717ac7f5d39b4622b792415fc69614ef0ed2bb",
+      "e07338c39ef84e1c7485c80745717ac7f5d39b4622b792415fc69614ef0ed2bb"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "59": {
+    "png": [
+      "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575",
+      "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575",
+      "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575",
+      "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575"
+    ],
+    "rgba": [
+      "4cf0efa6359fc6da4ff3581d7cb42bd4d83ff5a8596de641092769b49535a790",
+      "4cf0efa6359fc6da4ff3581d7cb42bd4d83ff5a8596de641092769b49535a790",
+      "4cf0efa6359fc6da4ff3581d7cb42bd4d83ff5a8596de641092769b49535a790",
+      "4cf0efa6359fc6da4ff3581d7cb42bd4d83ff5a8596de641092769b49535a790"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "60": {
+    "png": [
+      "4795348d6b243234a80a2cd344dc99658dc0b58a2bc41bb19ce717dbfa53c965",
+      "4795348d6b243234a80a2cd344dc99658dc0b58a2bc41bb19ce717dbfa53c965",
+      "4795348d6b243234a80a2cd344dc99658dc0b58a2bc41bb19ce717dbfa53c965",
+      "4795348d6b243234a80a2cd344dc99658dc0b58a2bc41bb19ce717dbfa53c965"
+    ],
+    "rgba": [
+      "fafa02d4f9062f926f96e5834bb702ef86be02ce2efcfe9cc2cc29716ffef1c2",
+      "fafa02d4f9062f926f96e5834bb702ef86be02ce2efcfe9cc2cc29716ffef1c2",
+      "fafa02d4f9062f926f96e5834bb702ef86be02ce2efcfe9cc2cc29716ffef1c2",
+      "fafa02d4f9062f926f96e5834bb702ef86be02ce2efcfe9cc2cc29716ffef1c2"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "90": {
+    "png": [
+      "889c949a75d0a9e3e7c1b160644a45d65d081f940c8cecb024f242b3e4d84fab",
+      "889c949a75d0a9e3e7c1b160644a45d65d081f940c8cecb024f242b3e4d84fab",
+      "889c949a75d0a9e3e7c1b160644a45d65d081f940c8cecb024f242b3e4d84fab",
+      "889c949a75d0a9e3e7c1b160644a45d65d081f940c8cecb024f242b3e4d84fab"
+    ],
+    "rgba": [
+      "63cb7ac3e11559490e0a135ae11dbab49a4c6c846a996a293d3319abee1a2c19",
+      "63cb7ac3e11559490e0a135ae11dbab49a4c6c846a996a293d3319abee1a2c19",
+      "63cb7ac3e11559490e0a135ae11dbab49a4c6c846a996a293d3319abee1a2c19",
+      "63cb7ac3e11559490e0a135ae11dbab49a4c6c846a996a293d3319abee1a2c19"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "119": {
+    "png": [
+      "f66c5f76e6c6b450c70cf9892c4483b7262753495d604515648e048f71b7f172",
+      "f66c5f76e6c6b450c70cf9892c4483b7262753495d604515648e048f71b7f172",
+      "f66c5f76e6c6b450c70cf9892c4483b7262753495d604515648e048f71b7f172",
+      "f66c5f76e6c6b450c70cf9892c4483b7262753495d604515648e048f71b7f172"
+    ],
+    "rgba": [
+      "8f371c8870596624f3869b491e507bf66b4c830b46010dfe2a2d2aa150837f03",
+      "8f371c8870596624f3869b491e507bf66b4c830b46010dfe2a2d2aa150837f03",
+      "8f371c8870596624f3869b491e507bf66b4c830b46010dfe2a2d2aa150837f03",
+      "8f371c8870596624f3869b491e507bf66b4c830b46010dfe2a2d2aa150837f03"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "120": {
+    "png": [
+      "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6",
+      "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6",
+      "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6",
+      "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6"
+    ],
+    "rgba": [
+      "ba726f42cb38c257d2fd19bb738c24755d8bfb1e76e901ec003b3f9c63678824",
+      "ba726f42cb38c257d2fd19bb738c24755d8bfb1e76e901ec003b3f9c63678824",
+      "ba726f42cb38c257d2fd19bb738c24755d8bfb1e76e901ec003b3f9c63678824",
+      "ba726f42cb38c257d2fd19bb738c24755d8bfb1e76e901ec003b3f9c63678824"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "150": {
+    "png": [
+      "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0",
+      "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0",
+      "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0",
+      "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0"
+    ],
+    "rgba": [
+      "c1b4ca1241fdbe93728282aa99704110b5b703751e3917b008f03857cb8b29ea",
+      "c1b4ca1241fdbe93728282aa99704110b5b703751e3917b008f03857cb8b29ea",
+      "c1b4ca1241fdbe93728282aa99704110b5b703751e3917b008f03857cb8b29ea",
+      "c1b4ca1241fdbe93728282aa99704110b5b703751e3917b008f03857cb8b29ea"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "179": {
+    "png": [
+      "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32",
+      "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32",
+      "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32",
+      "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32"
+    ],
+    "rgba": [
+      "1325cb22302c2062ec3479bd35ccb6ec4a221fc6f03ec193f7c4cf32ef50752a",
+      "1325cb22302c2062ec3479bd35ccb6ec4a221fc6f03ec193f7c4cf32ef50752a",
+      "1325cb22302c2062ec3479bd35ccb6ec4a221fc6f03ec193f7c4cf32ef50752a",
+      "1325cb22302c2062ec3479bd35ccb6ec4a221fc6f03ec193f7c4cf32ef50752a"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "180": {
+    "png": [
+      "fe8a39fde65b829d08702f5eb65937ba00b16c966dea4ba8ba217c5a52b78487",
+      "fe8a39fde65b829d08702f5eb65937ba00b16c966dea4ba8ba217c5a52b78487",
+      "fe8a39fde65b829d08702f5eb65937ba00b16c966dea4ba8ba217c5a52b78487",
+      "fe8a39fde65b829d08702f5eb65937ba00b16c966dea4ba8ba217c5a52b78487"
+    ],
+    "rgba": [
+      "27835f41be291a7bfb761ef5ff2a41e7f6977a06d0ae2a58b579f0447daf841f",
+      "27835f41be291a7bfb761ef5ff2a41e7f6977a06d0ae2a58b579f0447daf841f",
+      "27835f41be291a7bfb761ef5ff2a41e7f6977a06d0ae2a58b579f0447daf841f",
+      "27835f41be291a7bfb761ef5ff2a41e7f6977a06d0ae2a58b579f0447daf841f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "210": {
+    "png": [
+      "cb905b282b2a437a7b9aaeaa56ec9d2645fdc02bf11df14a988dca658369230a",
+      "cb905b282b2a437a7b9aaeaa56ec9d2645fdc02bf11df14a988dca658369230a",
+      "cb905b282b2a437a7b9aaeaa56ec9d2645fdc02bf11df14a988dca658369230a",
+      "cb905b282b2a437a7b9aaeaa56ec9d2645fdc02bf11df14a988dca658369230a"
+    ],
+    "rgba": [
+      "5e7d8f3f5771cf6a4a998dc3c9a384ece290bc275ee270859b930d0e0d0bd526",
+      "5e7d8f3f5771cf6a4a998dc3c9a384ece290bc275ee270859b930d0e0d0bd526",
+      "5e7d8f3f5771cf6a4a998dc3c9a384ece290bc275ee270859b930d0e0d0bd526",
+      "5e7d8f3f5771cf6a4a998dc3c9a384ece290bc275ee270859b930d0e0d0bd526"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "239": {
+    "png": [
+      "07110bb3b2a5b9e5b649367bbcf3a17375e6ef520c5c19da873748d2303ab14e",
+      "07110bb3b2a5b9e5b649367bbcf3a17375e6ef520c5c19da873748d2303ab14e",
+      "07110bb3b2a5b9e5b649367bbcf3a17375e6ef520c5c19da873748d2303ab14e",
+      "07110bb3b2a5b9e5b649367bbcf3a17375e6ef520c5c19da873748d2303ab14e"
+    ],
+    "rgba": [
+      "eb132f1cc7fb87acf817ccf0a06cb7d64d8e1d32ae8b74822579d8a3b5f690a3",
+      "eb132f1cc7fb87acf817ccf0a06cb7d64d8e1d32ae8b74822579d8a3b5f690a3",
+      "eb132f1cc7fb87acf817ccf0a06cb7d64d8e1d32ae8b74822579d8a3b5f690a3",
+      "eb132f1cc7fb87acf817ccf0a06cb7d64d8e1d32ae8b74822579d8a3b5f690a3"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "240": {
+    "png": [
+      "af91ce65402b20d4933702c3ed0867b42ce9d7df8e68aefed4ad721bb1c1050f",
+      "af91ce65402b20d4933702c3ed0867b42ce9d7df8e68aefed4ad721bb1c1050f",
+      "af91ce65402b20d4933702c3ed0867b42ce9d7df8e68aefed4ad721bb1c1050f",
+      "af91ce65402b20d4933702c3ed0867b42ce9d7df8e68aefed4ad721bb1c1050f"
+    ],
+    "rgba": [
+      "51739c67bffb5ab55d520a2db71eae7742a89473ff3797d0ead8210245d8db7c",
+      "51739c67bffb5ab55d520a2db71eae7742a89473ff3797d0ead8210245d8db7c",
+      "51739c67bffb5ab55d520a2db71eae7742a89473ff3797d0ead8210245d8db7c",
+      "51739c67bffb5ab55d520a2db71eae7742a89473ff3797d0ead8210245d8db7c"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "270": {
+    "png": [
+      "cee63a043a771b32ce9f5ac8ac0a99db573d2c447414173e49ed36dda3210a9e",
+      "cee63a043a771b32ce9f5ac8ac0a99db573d2c447414173e49ed36dda3210a9e",
+      "cee63a043a771b32ce9f5ac8ac0a99db573d2c447414173e49ed36dda3210a9e",
+      "cee63a043a771b32ce9f5ac8ac0a99db573d2c447414173e49ed36dda3210a9e"
+    ],
+    "rgba": [
+      "a4fb947d0b1960f1eb9ca51eee98f08733da2b2b2ec767e077fe7a51b77ca01f",
+      "a4fb947d0b1960f1eb9ca51eee98f08733da2b2b2ec767e077fe7a51b77ca01f",
+      "a4fb947d0b1960f1eb9ca51eee98f08733da2b2b2ec767e077fe7a51b77ca01f",
+      "a4fb947d0b1960f1eb9ca51eee98f08733da2b2b2ec767e077fe7a51b77ca01f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "299": {
+    "png": [
+      "2eeb7d0a05cfde929c93ff057d9eff743bb8565e95aeb0226498c7597a674b52",
+      "2eeb7d0a05cfde929c93ff057d9eff743bb8565e95aeb0226498c7597a674b52",
+      "2eeb7d0a05cfde929c93ff057d9eff743bb8565e95aeb0226498c7597a674b52",
+      "2eeb7d0a05cfde929c93ff057d9eff743bb8565e95aeb0226498c7597a674b52"
+    ],
+    "rgba": [
+      "9390e54008e5b426285ac18c5aefa6c89143d8fecb65a9ea3d9e7d9585ea85fa",
+      "9390e54008e5b426285ac18c5aefa6c89143d8fecb65a9ea3d9e7d9585ea85fa",
+      "9390e54008e5b426285ac18c5aefa6c89143d8fecb65a9ea3d9e7d9585ea85fa",
+      "9390e54008e5b426285ac18c5aefa6c89143d8fecb65a9ea3d9e7d9585ea85fa"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "300": {
+    "png": [
+      "d17c9ed45033bb22b756526cf663c25fdb96ede5976fabc7f272ef8f270fc796",
+      "d17c9ed45033bb22b756526cf663c25fdb96ede5976fabc7f272ef8f270fc796",
+      "d17c9ed45033bb22b756526cf663c25fdb96ede5976fabc7f272ef8f270fc796",
+      "d17c9ed45033bb22b756526cf663c25fdb96ede5976fabc7f272ef8f270fc796"
+    ],
+    "rgba": [
+      "c84552647a9e09cf02f3fd0edf967b4ebbcba77479c238f0d4733d2dc754d4d5",
+      "c84552647a9e09cf02f3fd0edf967b4ebbcba77479c238f0d4733d2dc754d4d5",
+      "c84552647a9e09cf02f3fd0edf967b4ebbcba77479c238f0d4733d2dc754d4d5",
+      "c84552647a9e09cf02f3fd0edf967b4ebbcba77479c238f0d4733d2dc754d4d5"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "322": {
+    "png": [
+      "545297a6bee498d01510ee9d176b6b0ef0823aababf3b9c72656e740d5cc2b8c",
+      "545297a6bee498d01510ee9d176b6b0ef0823aababf3b9c72656e740d5cc2b8c",
+      "545297a6bee498d01510ee9d176b6b0ef0823aababf3b9c72656e740d5cc2b8c",
+      "545297a6bee498d01510ee9d176b6b0ef0823aababf3b9c72656e740d5cc2b8c"
+    ],
+    "rgba": [
+      "d149f774b41fe972e6dea6d6ae6887d7fa4ddca79db6b27c16f77e52809b9d13",
+      "d149f774b41fe972e6dea6d6ae6887d7fa4ddca79db6b27c16f77e52809b9d13",
+      "d149f774b41fe972e6dea6d6ae6887d7fa4ddca79db6b27c16f77e52809b9d13",
+      "d149f774b41fe972e6dea6d6ae6887d7fa4ddca79db6b27c16f77e52809b9d13"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "325": {
+    "png": [
+      "13e4da21ac66d80e1edbf433be169ccad295caa66afd932966bf2ece304d5309",
+      "13e4da21ac66d80e1edbf433be169ccad295caa66afd932966bf2ece304d5309",
+      "13e4da21ac66d80e1edbf433be169ccad295caa66afd932966bf2ece304d5309",
+      "13e4da21ac66d80e1edbf433be169ccad295caa66afd932966bf2ece304d5309"
+    ],
+    "rgba": [
+      "5abbeab691a4e3c2891b47a28e4c86a69727f86312e2f7b75bbb6c13d988b4fa",
+      "5abbeab691a4e3c2891b47a28e4c86a69727f86312e2f7b75bbb6c13d988b4fa",
+      "5abbeab691a4e3c2891b47a28e4c86a69727f86312e2f7b75bbb6c13d988b4fa",
+      "5abbeab691a4e3c2891b47a28e4c86a69727f86312e2f7b75bbb6c13d988b4fa"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "327": {
+    "png": [
+      "8e6cfb15f10dfc1d342be7ae5c64cc545310ef68c6b7e3b7b453a3f722c49f9c",
+      "8e6cfb15f10dfc1d342be7ae5c64cc545310ef68c6b7e3b7b453a3f722c49f9c",
+      "8e6cfb15f10dfc1d342be7ae5c64cc545310ef68c6b7e3b7b453a3f722c49f9c",
+      "8e6cfb15f10dfc1d342be7ae5c64cc545310ef68c6b7e3b7b453a3f722c49f9c"
+    ],
+    "rgba": [
+      "ac099d770d38c22277a5344314f22177ec50aed3fe30cc0d39484f7b450354f4",
+      "ac099d770d38c22277a5344314f22177ec50aed3fe30cc0d39484f7b450354f4",
+      "ac099d770d38c22277a5344314f22177ec50aed3fe30cc0d39484f7b450354f4",
+      "ac099d770d38c22277a5344314f22177ec50aed3fe30cc0d39484f7b450354f4"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "330": {
+    "png": [
+      "f51a428b686782383d2ff0daa8ce35e6396633b5e03f8ed4da995c16c7b40986",
+      "f51a428b686782383d2ff0daa8ce35e6396633b5e03f8ed4da995c16c7b40986",
+      "f51a428b686782383d2ff0daa8ce35e6396633b5e03f8ed4da995c16c7b40986",
+      "f51a428b686782383d2ff0daa8ce35e6396633b5e03f8ed4da995c16c7b40986"
+    ],
+    "rgba": [
+      "4f03382b056a73ef776a77cf602e551f6f361c87e4d9bd537bbfcd6a4829b0b9",
+      "4f03382b056a73ef776a77cf602e551f6f361c87e4d9bd537bbfcd6a4829b0b9",
+      "4f03382b056a73ef776a77cf602e551f6f361c87e4d9bd537bbfcd6a4829b0b9",
+      "4f03382b056a73ef776a77cf602e551f6f361c87e4d9bd537bbfcd6a4829b0b9"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "332": {
+    "png": [
+      "c2dc81b509799e250c226e42cd79b49511e9189371bbb8cf59e269fadbd1db40",
+      "c2dc81b509799e250c226e42cd79b49511e9189371bbb8cf59e269fadbd1db40",
+      "c2dc81b509799e250c226e42cd79b49511e9189371bbb8cf59e269fadbd1db40",
+      "c2dc81b509799e250c226e42cd79b49511e9189371bbb8cf59e269fadbd1db40"
+    ],
+    "rgba": [
+      "ccbb376aa85486acdf29425008cdb574603a54ea0ea54670c17124dbefb1beb1",
+      "ccbb376aa85486acdf29425008cdb574603a54ea0ea54670c17124dbefb1beb1",
+      "ccbb376aa85486acdf29425008cdb574603a54ea0ea54670c17124dbefb1beb1",
+      "ccbb376aa85486acdf29425008cdb574603a54ea0ea54670c17124dbefb1beb1"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "345": {
+    "png": [
+      "8cfa2d21ecf31c7376e3325ace6c87484c52c7265f92e0ebf895a55b177b05fd",
+      "8cfa2d21ecf31c7376e3325ace6c87484c52c7265f92e0ebf895a55b177b05fd",
+      "8cfa2d21ecf31c7376e3325ace6c87484c52c7265f92e0ebf895a55b177b05fd",
+      "8cfa2d21ecf31c7376e3325ace6c87484c52c7265f92e0ebf895a55b177b05fd"
+    ],
+    "rgba": [
+      "2a035a98c646c332314f8717c4d784026ceaae5c44d86c8fa11e823e40f6025e",
+      "2a035a98c646c332314f8717c4d784026ceaae5c44d86c8fa11e823e40f6025e",
+      "2a035a98c646c332314f8717c4d784026ceaae5c44d86c8fa11e823e40f6025e",
+      "2a035a98c646c332314f8717c4d784026ceaae5c44d86c8fa11e823e40f6025e"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "359": {
+    "png": [
+      "671eb82ccb99c88088e8b74ba2151dd0986114d58adfe8191c1e1117b00dd7a7",
+      "671eb82ccb99c88088e8b74ba2151dd0986114d58adfe8191c1e1117b00dd7a7",
+      "671eb82ccb99c88088e8b74ba2151dd0986114d58adfe8191c1e1117b00dd7a7",
+      "671eb82ccb99c88088e8b74ba2151dd0986114d58adfe8191c1e1117b00dd7a7"
+    ],
+    "rgba": [
+      "ca720f9591c7206d78c771807aceeae8d56eb6bb7078fd65b24b2c9f0b67d047",
+      "ca720f9591c7206d78c771807aceeae8d56eb6bb7078fd65b24b2c9f0b67d047",
+      "ca720f9591c7206d78c771807aceeae8d56eb6bb7078fd65b24b2c9f0b67d047",
+      "ca720f9591c7206d78c771807aceeae8d56eb6bb7078fd65b24b2c9f0b67d047"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "360": {
+    "png": [
+      "27a605add4ced7f3c62b94701c427d1c084c7a71ce8feeec98a13aa332b018c6",
+      "27a605add4ced7f3c62b94701c427d1c084c7a71ce8feeec98a13aa332b018c6",
+      "27a605add4ced7f3c62b94701c427d1c084c7a71ce8feeec98a13aa332b018c6",
+      "27a605add4ced7f3c62b94701c427d1c084c7a71ce8feeec98a13aa332b018c6"
+    ],
+    "rgba": [
+      "f6e823884c95434aa3a24443cd26fac9e7078c56a754f42a6c9fb4ef9cbf0af9",
+      "f6e823884c95434aa3a24443cd26fac9e7078c56a754f42a6c9fb4ef9cbf0af9",
+      "f6e823884c95434aa3a24443cd26fac9e7078c56a754f42a6c9fb4ef9cbf0af9",
+      "f6e823884c95434aa3a24443cd26fac9e7078c56a754f42a6c9fb4ef9cbf0af9"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "390": {
+    "png": [
+      "5c498c48ddb11e28b21b261c4d31c20b4ea5bed865a0834fb774ad21cc91af45",
+      "5c498c48ddb11e28b21b261c4d31c20b4ea5bed865a0834fb774ad21cc91af45",
+      "5c498c48ddb11e28b21b261c4d31c20b4ea5bed865a0834fb774ad21cc91af45",
+      "5c498c48ddb11e28b21b261c4d31c20b4ea5bed865a0834fb774ad21cc91af45"
+    ],
+    "rgba": [
+      "34e0e58cb22adf8a06c0349185f3e6ed30f70f71363d670ccdfb93a5bd1799d7",
+      "34e0e58cb22adf8a06c0349185f3e6ed30f70f71363d670ccdfb93a5bd1799d7",
+      "34e0e58cb22adf8a06c0349185f3e6ed30f70f71363d670ccdfb93a5bd1799d7",
+      "34e0e58cb22adf8a06c0349185f3e6ed30f70f71363d670ccdfb93a5bd1799d7"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "419": {
+    "png": [
+      "28a4688cf86b37cb242cfca3c9e2c9b040f90189174b29d7eab6fed7bf6b0c04",
+      "28a4688cf86b37cb242cfca3c9e2c9b040f90189174b29d7eab6fed7bf6b0c04",
+      "28a4688cf86b37cb242cfca3c9e2c9b040f90189174b29d7eab6fed7bf6b0c04",
+      "cbe27aa453623f878668aff5bfcbe381a97ba06fdc8ef29acb9a5f9ccc96a256"
+    ],
+    "rgba": [
+      "769e85df918b63c59721bbe5aec8f4b3635c339958a127b27db7988aff8ad696",
+      "769e85df918b63c59721bbe5aec8f4b3635c339958a127b27db7988aff8ad696",
+      "769e85df918b63c59721bbe5aec8f4b3635c339958a127b27db7988aff8ad696",
+      "589a1b240f80bd997687ec870a0c9f26de8c79dde96a53d657bde89e38cac607"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "changed": 14,
+        "pct": 0.0006751543209876544,
+        "maximum": 4,
+        "mean": 6.99266975308642e-06,
+        "bboxYX": [
+          [
+            922,
+            585
+          ],
+          [
+            924,
+            591
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "changed": 14,
+        "pct": 0.0006751543209876544,
+        "maximum": 4,
+        "mean": 6.99266975308642e-06,
+        "bboxYX": [
+          [
+            922,
+            585
+          ],
+          [
+            924,
+            591
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "changed": 14,
+        "pct": 0.0006751543209876544,
+        "maximum": 4,
+        "mean": 6.99266975308642e-06,
+        "bboxYX": [
+          [
+            922,
+            585
+          ],
+          [
+            924,
+            591
+          ]
+        ]
+      }
+    ],
+    "exact": false,
+    "visual": false
+  },
+  "420": {
+    "png": [
+      "0b7fcd7f6fc7993a370cae82573205bce3b5de91b5708f8b5de5dc91b148afc7",
+      "0b7fcd7f6fc7993a370cae82573205bce3b5de91b5708f8b5de5dc91b148afc7",
+      "0b7fcd7f6fc7993a370cae82573205bce3b5de91b5708f8b5de5dc91b148afc7",
+      "0b7fcd7f6fc7993a370cae82573205bce3b5de91b5708f8b5de5dc91b148afc7"
+    ],
+    "rgba": [
+      "e2ce38f08efd1c7189e253f4a96a5a0898b49332f3c5a586ae684b6f0db3b3ff",
+      "e2ce38f08efd1c7189e253f4a96a5a0898b49332f3c5a586ae684b6f0db3b3ff",
+      "e2ce38f08efd1c7189e253f4a96a5a0898b49332f3c5a586ae684b6f0db3b3ff",
+      "e2ce38f08efd1c7189e253f4a96a5a0898b49332f3c5a586ae684b6f0db3b3ff"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "450": {
+    "png": [
+      "baf981587b1eb132f143b094359c3edfa59e55defaaff2647a9a92d1d16ecc21",
+      "baf981587b1eb132f143b094359c3edfa59e55defaaff2647a9a92d1d16ecc21",
+      "baf981587b1eb132f143b094359c3edfa59e55defaaff2647a9a92d1d16ecc21",
+      "baf981587b1eb132f143b094359c3edfa59e55defaaff2647a9a92d1d16ecc21"
+    ],
+    "rgba": [
+      "eeb592be76aa229e79468a04287d16a76812a9a690ab1dd5cb29ecec1b18f5e3",
+      "eeb592be76aa229e79468a04287d16a76812a9a690ab1dd5cb29ecec1b18f5e3",
+      "eeb592be76aa229e79468a04287d16a76812a9a690ab1dd5cb29ecec1b18f5e3",
+      "eeb592be76aa229e79468a04287d16a76812a9a690ab1dd5cb29ecec1b18f5e3"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "479": {
+    "png": [
+      "289d8b4be2e3697a8a243a016b6ecfb381bd3c77b399feb535a4afa7109f8fb1",
+      "289d8b4be2e3697a8a243a016b6ecfb381bd3c77b399feb535a4afa7109f8fb1",
+      "289d8b4be2e3697a8a243a016b6ecfb381bd3c77b399feb535a4afa7109f8fb1",
+      "289d8b4be2e3697a8a243a016b6ecfb381bd3c77b399feb535a4afa7109f8fb1"
+    ],
+    "rgba": [
+      "198722ed6e2b92041b0c5c9dee38af895b81ada5bed46704e8a6dff4f68f7ee7",
+      "198722ed6e2b92041b0c5c9dee38af895b81ada5bed46704e8a6dff4f68f7ee7",
+      "198722ed6e2b92041b0c5c9dee38af895b81ada5bed46704e8a6dff4f68f7ee7",
+      "198722ed6e2b92041b0c5c9dee38af895b81ada5bed46704e8a6dff4f68f7ee7"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "480": {
+    "png": [
+      "42ebd9e39922ca2a15f19141b098fac43e07d07ca5dfca60097d560d1a016a32",
+      "42ebd9e39922ca2a15f19141b098fac43e07d07ca5dfca60097d560d1a016a32",
+      "42ebd9e39922ca2a15f19141b098fac43e07d07ca5dfca60097d560d1a016a32",
+      "42ebd9e39922ca2a15f19141b098fac43e07d07ca5dfca60097d560d1a016a32"
+    ],
+    "rgba": [
+      "7f2e82eca1b6efc55550d7815c1f06188080c4d06aa4e5c598cceac92bf94551",
+      "7f2e82eca1b6efc55550d7815c1f06188080c4d06aa4e5c598cceac92bf94551",
+      "7f2e82eca1b6efc55550d7815c1f06188080c4d06aa4e5c598cceac92bf94551",
+      "7f2e82eca1b6efc55550d7815c1f06188080c4d06aa4e5c598cceac92bf94551"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "510": {
+    "png": [
+      "0f03da16b21263631a955b22e2c0cb46fb0d2a2761e0b7ee52d4eb3a94d06871",
+      "0f03da16b21263631a955b22e2c0cb46fb0d2a2761e0b7ee52d4eb3a94d06871",
+      "0f03da16b21263631a955b22e2c0cb46fb0d2a2761e0b7ee52d4eb3a94d06871",
+      "0f03da16b21263631a955b22e2c0cb46fb0d2a2761e0b7ee52d4eb3a94d06871"
+    ],
+    "rgba": [
+      "fdced14d1fe5392ec265b91bb155eb92ea17f330f8e4a1a9f577a9d1264a8048",
+      "fdced14d1fe5392ec265b91bb155eb92ea17f330f8e4a1a9f577a9d1264a8048",
+      "fdced14d1fe5392ec265b91bb155eb92ea17f330f8e4a1a9f577a9d1264a8048",
+      "fdced14d1fe5392ec265b91bb155eb92ea17f330f8e4a1a9f577a9d1264a8048"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "525": {
+    "png": [
+      "86e13eb84e1d24bc9dc572eff5153094988cf15a6300db1adb11a16b26fc1229",
+      "86e13eb84e1d24bc9dc572eff5153094988cf15a6300db1adb11a16b26fc1229",
+      "86e13eb84e1d24bc9dc572eff5153094988cf15a6300db1adb11a16b26fc1229",
+      "86e13eb84e1d24bc9dc572eff5153094988cf15a6300db1adb11a16b26fc1229"
+    ],
+    "rgba": [
+      "11dd611fe30c344e6ebac85c6c8a46d35ff387ce7f953d96f8e936cb622269db",
+      "11dd611fe30c344e6ebac85c6c8a46d35ff387ce7f953d96f8e936cb622269db",
+      "11dd611fe30c344e6ebac85c6c8a46d35ff387ce7f953d96f8e936cb622269db",
+      "11dd611fe30c344e6ebac85c6c8a46d35ff387ce7f953d96f8e936cb622269db"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "539": {
+    "png": [
+      "c60f7cf1f4bf07a78feddce116b7f2b86ad774d1853aa2d5ec8b343a0acc4a44",
+      "c60f7cf1f4bf07a78feddce116b7f2b86ad774d1853aa2d5ec8b343a0acc4a44",
+      "c60f7cf1f4bf07a78feddce116b7f2b86ad774d1853aa2d5ec8b343a0acc4a44",
+      "c60f7cf1f4bf07a78feddce116b7f2b86ad774d1853aa2d5ec8b343a0acc4a44"
+    ],
+    "rgba": [
+      "4ae44470d74de0c63c6b27a69b6dca9ffa9732d08b110af84b5f4b5d39ad5d79",
+      "4ae44470d74de0c63c6b27a69b6dca9ffa9732d08b110af84b5f4b5d39ad5d79",
+      "4ae44470d74de0c63c6b27a69b6dca9ffa9732d08b110af84b5f4b5d39ad5d79",
+      "4ae44470d74de0c63c6b27a69b6dca9ffa9732d08b110af84b5f4b5d39ad5d79"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "540": {
+    "png": [
+      "78b939420a06a40b694c407e6c01202fd278c131489eaf730acd95d8f6c0405f",
+      "78b939420a06a40b694c407e6c01202fd278c131489eaf730acd95d8f6c0405f",
+      "78b939420a06a40b694c407e6c01202fd278c131489eaf730acd95d8f6c0405f",
+      "78b939420a06a40b694c407e6c01202fd278c131489eaf730acd95d8f6c0405f"
+    ],
+    "rgba": [
+      "0e7ca08454211b619686b26c6d5e5b449bebbebb79e502fbb681a9f247cf328f",
+      "0e7ca08454211b619686b26c6d5e5b449bebbebb79e502fbb681a9f247cf328f",
+      "0e7ca08454211b619686b26c6d5e5b449bebbebb79e502fbb681a9f247cf328f",
+      "0e7ca08454211b619686b26c6d5e5b449bebbebb79e502fbb681a9f247cf328f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "570": {
+    "png": [
+      "df13fa973465e21a342374fe91446760fd63ba07906edf00939bdc0bf7a84084",
+      "df13fa973465e21a342374fe91446760fd63ba07906edf00939bdc0bf7a84084",
+      "df13fa973465e21a342374fe91446760fd63ba07906edf00939bdc0bf7a84084",
+      "df13fa973465e21a342374fe91446760fd63ba07906edf00939bdc0bf7a84084"
+    ],
+    "rgba": [
+      "5aca0b0e0ea14256cb5871467dcef79730620905dfe05920f869fdda48c55054",
+      "5aca0b0e0ea14256cb5871467dcef79730620905dfe05920f869fdda48c55054",
+      "5aca0b0e0ea14256cb5871467dcef79730620905dfe05920f869fdda48c55054",
+      "5aca0b0e0ea14256cb5871467dcef79730620905dfe05920f869fdda48c55054"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "599": {
+    "png": [
+      "94c94c5244dbc3b300c8b3fbfc17660cccac96f1c8833d48819bdc7bb3978a93",
+      "94c94c5244dbc3b300c8b3fbfc17660cccac96f1c8833d48819bdc7bb3978a93",
+      "94c94c5244dbc3b300c8b3fbfc17660cccac96f1c8833d48819bdc7bb3978a93",
+      "94c94c5244dbc3b300c8b3fbfc17660cccac96f1c8833d48819bdc7bb3978a93"
+    ],
+    "rgba": [
+      "b4cf5739d8d40842e2a1638ed228620ab706eceedfe9bf8c0c457b8d6183f3f2",
+      "b4cf5739d8d40842e2a1638ed228620ab706eceedfe9bf8c0c457b8d6183f3f2",
+      "b4cf5739d8d40842e2a1638ed228620ab706eceedfe9bf8c0c457b8d6183f3f2",
+      "b4cf5739d8d40842e2a1638ed228620ab706eceedfe9bf8c0c457b8d6183f3f2"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  }
+}

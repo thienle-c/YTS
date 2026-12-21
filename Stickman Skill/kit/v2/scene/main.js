@@ -292,7 +292,18 @@ import {prepare,opt} from './engine-v2/core/runtime.mjs'
 window.TOTAL = TOTAL;
 window.closeScene=()=>{
  runtime.dispose()
+ // The environment detaches its meshes during runtime.dispose(). Shared
+ // palette entries can then have no remaining mesh in the scene graph.
  const owned=new Set([rtColor,rtNd,rtInk,sun.shadow])
+ for(const material of Object.values(M)){
+  if(!material?.isMaterial)continue
+  owned.add(material)
+  for(const value of Object.values(material))if(value?.isTexture)owned.add(value)
+ }
+ for(const p of ambParticles){
+  owned.add(p.userData.dustMat)
+  owned.add(p.userData.leafMat)
+ }
  for(const graph of [scene,inkScene,dofScene])graph.traverse(o=>{
   if(o.geometry)owned.add(o.geometry)
   if(o.material){

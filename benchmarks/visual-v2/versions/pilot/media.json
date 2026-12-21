@@ -1,0 +1,88 @@
+{
+  "pilot_sandbox": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "24.000000",
+        "nb_frames": "720",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "sha256": "f37f46de2bdff2aa91a1a94164f728ff3f4803c237b124a0b35a190762fbb00b"
+  },
+  "pilot_sandbox_with_captions": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "duration": "24.000000",
+        "nb_frames": "720"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "24.000000",
+        "nb_frames": "1126"
+      }
+    ],
+    "sha256": "43decaa025af3f137318db16751fc1e0fad6ac9899f414a61bc28ddf6a194700"
+  },
+  "transition_test": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 880,
+        "avg_frame_rate": "30/1",
+        "duration": "5.600000",
+        "nb_frames": "168",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "sha256": "32c3f50684cae623c0f9b660c9462a1419e280b2eb678914f80a1fa0924430ca"
+  },
+  "action_library_pilot": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 960,
+        "avg_frame_rate": "30/1",
+        "duration": "2.000000",
+        "nb_frames": "60",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "sha256": "3aab267701dc94f210bc3a2f79452376c309e363dcc1af01de04c532079ba31d"
+  },
+  "shot07_difference": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 1280,
+        "avg_frame_rate": "30/1",
+        "duration": "2.000000",
+        "nb_frames": "60"
+      }
+    ],
+    "sha256": "56154c682f38b1bde2d75b5177e6581d6cf450fe2f3634794c456467c329b646"
+  }
+}

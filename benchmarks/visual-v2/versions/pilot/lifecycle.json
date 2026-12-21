@@ -1,0 +1,31 @@
+{
+  "unreleased": [],
+  "snapshots": [
+    {
+      "geometries": 165,
+      "textures": 55,
+      "programs": 19
+    },
+    {
+      "geometries": 165,
+      "textures": 55,
+      "programs": 19
+    },
+    {
+      "geometries": 165,
+      "textures": 55,
+      "programs": 19
+    },
+    {
+      "geometries": 165,
+      "textures": 55,
+      "programs": 19
+    }
+  ],
+  "watched": 335,
+  "released": 335,
+  "closed": {
+    "geometries": 0,
+    "textures": 0
+  }
+}
