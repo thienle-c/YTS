@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 # Encode frames + mix -> mp4 (with optional burn-in work/captions.ass), then QA.   bash finish.sh "Title Of Short"
 set -e; T="${1:-short}"; F="out/${T// /-}.mp4"
+# Episode-aware mode. Keep the one-argument legacy path for old projects.
+if [ "$#" -gt 1 ]; then
+  py="${YTS_PYTHON:-../.venv/Scripts/python.exe}"
+  if [ ! -f "$py" ]; then py=python; fi
+  exec "$py" "$(dirname "$0")/finish_video.py" "$@"
+fi
 ffmpeg -v error -y -i mix_raw.wav -af "loudnorm=I=-14:TP=-1.5:LRA=7" -ar 48000 -ac 2 mix.wav
 if [ -f "work/captions.ass" ]; then
   ffmpeg -v error -y -framerate 30 -i frames/f%04d.jpg -i mix.wav -vf "ass=work/captions.ass" -map 0:v:0 -map 1:a:0 -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart "$F"

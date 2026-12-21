@@ -1,0 +1,19 @@
+{
+  "file": "out\\pig-war.mp4",
+  "bytes": 30680460,
+  "sha256": "93738712ba9a3bc71a611ac9df7d9c8788ff1993a7cbb9877539779551eb3d9f",
+  "voice_unchanged": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "frames": 1287,
+  "fps": 30,
+  "seconds": 42.9,
+  "classic_events": 126,
+  "LUFS_I": -14.0,
+  "true_peak_dBTP": -1.5,
+  "black_spans": 0,
+  "freeze_spans": 0,
+  "thumb_clean_frame": 1250
+}

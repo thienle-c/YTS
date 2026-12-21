@@ -1,8 +1,8 @@
 # Tập 5 · Liechtenstein năm 1866
 
-Kiểm tra ngày 20/12/2026 · Bản gốc 10 dòng trong [script.txt](../script.txt) · **Stage 0 BLOCKED** · **HARD GATE 1 chưa mở**
+20/12/2026 · [script.txt](../script.txt) đã đối chiếu · **Stage 0 PASS** · **HARD GATE 1 đã duyệt**
 
-Giữ nguyên bản ngài gửi để đối chiếu. Các thay đổi dưới đây là đề xuất. Chưa gọi ElevenLabs, chưa viết mã nhân vật. Không dùng tên thư mục làm bằng chứng cho quân số.
+Bảng lưu vết các mệnh đề đã loại của bản nháp. Phạm vi duyệt là sáu dòng chốt bên dưới và quy chuẩn hình ảnh. Không suy quân số từ tên thư mục.
 
 ## Ba điểm quyết định
 
@@ -22,6 +22,7 @@ Các liên kết trong cột ba dẫn tới tài liệu đối chiếu. Với h�
 | 1 · 80 quân xuất phát | Tranh chấp | [S3, tr. 12][S3], [S4, tr. 27, chú thích 80][S4] | S3 ghi 80, S4 ghi 81. Bỏ số chính xác. |
 | 1 · 81 người về | Tranh chấp | [S3], [S4], [S5] | S3 ghi 81. S5 thuật lại cách đếm phổ biến. Không suy ra quân số chính thức tăng một. |
 | 2 · Austro-Prussian War | Đã xác minh | [S1] | Giữ tên chiến tranh Áo–Phổ. |
+| 2 · “Italy sided with Prussia” | Đã xác minh | [S1], đoạn 1 | S1 xác nhận Ý liên minh với Phổ, giữ nguyên. |
 | 2 · Áo và Phổ | Đã xác minh | [S1] | Hai bên đối đầu năm 1866. Tránh gắn quốc kỳ hay đường biên hiện đại. |
 | 2 · “entire army” | Chưa xác minh | [S2], mục Deutscher Bund | Có lực lượng dự bị và quân số biên chế. Dùng “a military contingent”. |
 | 2 · Gác đèo trên dãy Alps | Đã xác minh | [S1], [S2] | Đèo Stilfserjoch, còn gọi là Stelvio, vùng Nam Tirol. |
@@ -45,6 +46,7 @@ Các liên kết trong cột ba dẫn tới tài liệu đối chiếu. Với h�
 | 7 · Hộ tống tận thủ đô | Chưa xác minh | [S2], [S5] | Doanh trại tại lâu đài Vaduz không chứng minh nơi kết thúc hộ tống. Dùng “home”. |
 | 8 · Nhắc lại 80 lúc đi | Tranh chấp | [S3], [S4] | Bỏ cả lời đếm và bảng số trên hình. |
 | 8 · Nhắc lại 81 lúc về | Tranh chấp | [S3], [S4], [S5] | Chuyển nút thắt sang vai trò người hộ tống. Không gắn số thứ tự. |
+| 9 · “Liechtenstein's last military campaign” | Đã xác minh | [S1], [S2] mục Deutscher Bund, [S3] tr. 12 và [S12] | S1–S3 ghi chiến dịch 1866 rồi giải thể năm 1868. S12 gọi trực tiếp là chiến dịch cuối cùng. Không hàm ý đã giao chiến. |
 | 9 · Hai năm sau, năm 1868 | Đã xác minh | [S1], [S2], [S3] | Đúng theo năm lịch, không nói đúng ngày kỷ niệm. |
 | 9 · Giải thể quân đội | Đã xác minh | [S2], [S6] | Quân đội bị giải thể năm 1868. Không suy ra mọi nghĩa vụ quốc phòng bị xóa bỏ. |
 | 10 · Trung lập từ đó đến nay | Gây hiểu nhầm | [S6] | Tách việc không có quân đội khỏi trung lập vĩnh viễn. Năm 1914 không có tuyên bố chính thức, ngày 30/8/1939 mới tuyên bố cho cuộc chiến kế tiếp. Bỏ câu tuyệt đối. |
@@ -73,11 +75,11 @@ Phạm vi rà soát ngày 20/12/2026 là bản lời kể và phương án hình
 | Văn bản, hình, cờ và âm thanh | Bản gốc do người dùng cung cấp. Tài liệu và ảnh chỉ dẫn liên kết. Không nhập ảnh, bản đồ, cờ, nhạc hoặc bản thu ngoài vào dự án. [S8] lưu ý điều kiện sử dụng cờ thương mại. | Dùng lời tự viết và hình tự dựng. Kiểm tra giấy phép, nghĩa vụ ghi công và quyền dùng giọng trước khi sử dụng từng tài sản. Không sao ảnh hiện vật. |
 | Người thật và chủ đề | Không có cá nhân còn sống được nêu tên hoặc dự kiến khắc họa. Bối cảnh 1866–1868 theo [S1] và [S3]. Không có nội dung tôn giáo hay vận động chính trị đương đại. | Không đưa nhân vật hiện thời vào cảnh. Bỏ kết luận bao quát về chính sách trung lập hiện nay. |
 | YouTube | Đã rà [nguyên tắc cộng đồng](https://support.google.com/youtube/answer/9288567?hl=en), [bạo lực](https://support.google.com/youtube/answer/2802008?hl=en), [thù ghét](https://support.google.com/youtube/answer/2801939?hl=en) và [bản quyền](https://support.google.com/youtube/answer/2797466?hl=en). Chưa thấy yếu tố bạo lực đồ họa, kích động hay ca ngợi thù ghét trong phương án này. | Giữ mốc năm và mục đích kể sử ngay trong lời. Không thêm cảnh thương tích, ký hiệu thù ghét, lời miệt thị dân tộc hoặc tư liệu chưa có quyền. |
-| Facebook | **Chưa hoàn tất.** Đã đọc tài liệu Meta về [thù ghét](https://about.fb.com/news/2018/04/community-standards-examples/), [bối cảnh lịch sử và hình ảnh bạo lực](https://about.fb.com/news/2016/10/input-from-community-and-partners-on-our-community-standards/) và [nội dung gốc](https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/). Không truy cập được toàn văn [Tiêu chuẩn cộng đồng hiện hành](https://transparency.meta.com/policies/community-standards/) và [trợ giúp bản quyền Facebook](https://www.facebook.com/help/1020633957973118). | Không dựa vào ngoại lệ lịch sử. Chỉ dùng hoạt hình gốc, không máu me hay biểu tượng thù ghét. Đối chiếu lại quy định hiện hành về nội dung bạo lực, thù ghét, ngữ cảnh và sở hữu trí tuệ trước khi đánh dấu đạt. |
+| Facebook · 20/12/2026 | Đã đối chiếu các trang đọc bằng Chrome trong [hồ sơ Tập 7](../../sergeant-stubby/work/FACT_CHECK.md) và áp dụng riêng cho Tập 5.  [Meta Standards](https://transparency.meta.com/policies/community-standards/), [bạo lực](https://transparency.meta.com/policies/community-standards/violent-graphic-content/), [thù ghét](https://transparency.meta.com/policies/community-standards/hateful-conduct/), [tổ chức nguy hiểm](https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/), [sở hữu trí tuệ](https://transparency.meta.com/policies/community-standards/intellectual-property/)  | Bối cảnh lịch sử rõ, không giao tranh, không thương tích, không hạ nhục dân tộc hoặc ca ngợi tổ chức bạo lực. Hình gốc, không biểu tượng hoặc tư liệu bên thứ ba. Rà lại trước phát hành. |
 
-## Phương án lời kể để ngài xem xét
+## Lời kể đã duyệt
 
-Bản đề xuất dưới đây tránh các chi tiết còn tranh chấp. Chưa thay thế `script.txt`, chưa được duyệt và chưa dùng để tạo giọng.
+Nội dung sau khớp script.txt, dấu nháy ASCII. Giữ các mốc 1866, JULY 26, SEP 4, 1868 riêng biệt. Radinger chỉ là bóng xa đi hộ tống lúc về.
 
 > In eighteen sixty-six, Liechtenstein sent soldiers into the Alps. On the way home, they had company.
 >
@@ -89,9 +91,9 @@ Bản đề xuất dưới đây tránh các chi tiết còn tranh chấp. Chưa
 >
 > And who was marching with them? An Austrian lieutenant named Radinger. His job was to escort them home.
 >
-> That mountain assignment turned out to be Liechtenstein’s last military campaign. Two years later, in eighteen sixty-eight, the country disbanded its army.
+> That mountain assignment turned out to be Liechtenstein's last military campaign. Two years later, in eighteen sixty-eight, the country disbanded its army.
 
-**Điều kiện mở HARD GATE 1** · Giải quyết các điểm tranh chấp hoặc dùng lời kể đã loại chúng, chốt hình ảnh trong phạm vi có chứng cứ, hoàn tất kiểm tra chính sách và quyền, rồi kiểm tra lại hai tệp cùng phiên bản. Chỉ sau khi Stage 0 đạt mới xin duyệt chung. Không gọi ElevenLabs trước khi có đủ hai điều kiện.
+Đã hoàn tất ba mục đồng bộ theo phê duyệt của ngài. Nếu thay đổi nội dung, đối chiếu lại trước khi dùng.
 
 ## Nguồn và vị trí tra cứu
 
@@ -118,3 +120,5 @@ Bản đề xuất dưới đây tránh các chi tiết còn tranh chấp. Chưa
 [S9]: https://www.llv.li/de/landesverwaltung/stabsstelle-regierungskanzlei/wappen-und-farben-liechtensteins/farben
 [S10]: https://verfassung.li/Art._5?marker=Monarchie
 [S11]: https://commons.wikimedia.org/wiki/File:Uniform_des_liechtensteinischen_Milit%C3%A4rkontingents.jpg
+
+[S12]: https://www.lie-zeit.li/2024/05/der-letzte-krieger-starb-im-bett-andreas-kieber-1844-1939/

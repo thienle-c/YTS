@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\voice.mp3",
+        "Hash":  "4A4B5A87CACB6C747226DACBA1AB5128933E74C8F83556249FECCCD9902E3AA5"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\words.json",
+        "Hash":  "76D7654AADEFE87A52C746EF508D36DCBEA092CC65F7B850F7B5BA3BABFE03D9"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\web\\story.js",
+        "Hash":  "85F0D9B22E459D810E32E33650F828805506B6249D58D19D8A5A2DA70936B71C"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\web\\main.js",
+        "Hash":  "1DA9DD8DB723F65D2E7AC1D2F6C8298ACC65A3F67DB7C13AD9D1B21F3E61A926"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\web\\motion.js",
+        "Hash":  "D895B4D0531FBD1126596E8A558801660EDAB305C7BFD2D0544DCB64C4E4FFCD"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\liechtenstein-81\\web\\cuts.js",
+        "Hash":  "EAAF6A82EB41A89AB9AAF648DEC65529703C024440C3EAFF4AC54D89E2B693AE"
+    }
+]

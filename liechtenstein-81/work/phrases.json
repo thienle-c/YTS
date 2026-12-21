@@ -1,0 +1,188 @@
+{
+  "speech_duration": 42.028,
+  "outro_pad": 1.0,
+  "duration": 43.028,
+  "frames30": 1291,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      1.359
+    ],
+    [
+      1.498,
+      3.739
+    ],
+    [
+      4.586,
+      5.527
+    ],
+    [
+      5.771,
+      6.664
+    ],
+    [
+      7.663,
+      9.219
+    ],
+    [
+      9.358,
+      10.728
+    ],
+    [
+      11.018,
+      13.271
+    ],
+    [
+      14.269,
+      18.634
+    ],
+    [
+      19.087,
+      20.689
+    ],
+    [
+      21.026,
+      21.99
+    ],
+    [
+      22.326,
+      24.044
+    ],
+    [
+      24.335,
+      27.4
+    ],
+    [
+      27.62,
+      28.921
+    ],
+    [
+      29.257,
+      31.057
+    ],
+    [
+      31.347,
+      33.158
+    ],
+    [
+      33.692,
+      37.779
+    ],
+    [
+      38.174,
+      40.147
+    ],
+    [
+      40.298,
+      42.028
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "In eighteen sixty-six,",
+      "s": 0.0,
+      "e": 1.359
+    },
+    {
+      "text": "Liechtenstein sent soldiers into the Alps.",
+      "s": 1.498,
+      "e": 3.739
+    },
+    {
+      "text": "On the way home,",
+      "s": 4.586,
+      "e": 5.527
+    },
+    {
+      "text": "they had company.",
+      "s": 5.771,
+      "e": 6.664
+    },
+    {
+      "text": "During the Austro-Prussian War,",
+      "s": 7.663,
+      "e": 9.219
+    },
+    {
+      "text": "Italy sided with Prussia.",
+      "s": 9.358,
+      "e": 10.728
+    },
+    {
+      "text": "Austria needed its border with Italy guarded.",
+      "s": 11.018,
+      "e": 13.271
+    },
+    {
+      "text": "On July twenty-sixth,",
+      "s": 14.269,
+      "e": 15.418
+    },
+    {
+      "text": "a contingent from Liechtenstein set out for the Stelvio Pass.",
+      "s": 15.523,
+      "e": 18.634
+    },
+    {
+      "text": "Their job was to stand guard.",
+      "s": 19.087,
+      "e": 20.689
+    },
+    {
+      "text": "Weeks went by.",
+      "s": 21.026,
+      "e": 21.99
+    },
+    {
+      "text": "The soldiers saw no combat.",
+      "s": 22.326,
+      "e": 24.044
+    },
+    {
+      "text": "On September fourth,",
+      "s": 24.335,
+      "e": 25.182
+    },
+    {
+      "text": "they returned home without losing a single man.",
+      "s": 25.205,
+      "e": 27.4
+    },
+    {
+      "text": "And who was marching with them?",
+      "s": 27.62,
+      "e": 28.921
+    },
+    {
+      "text": "An Austrian lieutenant named Radinger.",
+      "s": 29.257,
+      "e": 31.057
+    },
+    {
+      "text": "His job was to escort them home.",
+      "s": 31.347,
+      "e": 33.158
+    },
+    {
+      "text": "That mountain assignment turned out to be Liechtenstein's last military campaign.",
+      "s": 33.692,
+      "e": 37.779
+    },
+    {
+      "text": "Two years later,",
+      "s": 38.174,
+      "e": 38.917
+    },
+    {
+      "text": "in eighteen sixty-eight,",
+      "s": 38.952,
+      "e": 40.147
+    },
+    {
+      "text": "the country disbanded its army.",
+      "s": 40.298,
+      "e": 42.028
+    }
+  ]
+}

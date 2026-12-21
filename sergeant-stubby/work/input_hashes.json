@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\voice.mp3",
+        "Hash":  "1196150124C1A8605F353801ACD064C1FB1E67839198F2285414B0C97E1081D9"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\words.json",
+        "Hash":  "3C020E6A9A9A25282A252FD32B50362A3C8E8C3B82EA6C648FD5BA78C3B8BA3B"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\web\\story.js",
+        "Hash":  "A2A0FDE2AD8BDCED783DCAA7BDDDEB68077BD2E6580A094F714FF35C37721591"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\web\\main.js",
+        "Hash":  "EBCFE728769311311D5D60DA8870C174EEC6E631DAEDF195CA57AE3B0946AE5C"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\web\\motion.js",
+        "Hash":  "D895B4D0531FBD1126596E8A558801660EDAB305C7BFD2D0544DCB64C4E4FFCD"
+    },
+    {
+        "Path":  "E:\\Videos\\YTS\\sergeant-stubby\\web\\cuts.js",
+        "Hash":  "FCECD140065D033486B8E5D872054F3A83D8468B36948DDF7A9ADF3F50EB3D1B"
+    }
+]

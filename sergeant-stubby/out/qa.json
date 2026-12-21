@@ -1,0 +1,42 @@
+{
+  "file": "out\\sergeant-stubby.mp4",
+  "bytes": 24948109,
+  "sha256": "0c0f6b077da4a1b06645551efc7e99cc91b96c78c0fe2a3cd41fcc24b2a6053b",
+  "inputs_unchanged": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "frames": 1615,
+  "fps": 30,
+  "seconds": 53.833333333333336,
+  "caption_engine": "pycaps",
+  "words": 144,
+  "LUFS_I": -14.1,
+  "true_peak_dBTP": -1.5,
+  "black_spans": 0,
+  "freeze_spans": 0,
+  "thumb_clean_frame": 427,
+  "lag_test_seconds": [
+    1,
+    24,
+    48
+  ],
+  "voice_to_aac_ms": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "master_to_aac_ms": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_mean_frame_error": 0.7406716177983539,
+  "export": [
+    "Caption engine: pycaps",
+    "PyCaps: 110 unique words, 9.19s for glyphs",
+    "PyCaps: 144 active words, glyphs 9.19s, layout and paste 20.34s, total caption work 29.53s",
+    "out\\sergeant-stubby.mp4: 1615 frames, -14.1 LUFS, render+encode 57.84s, total 62.25s"
+  ]
+}

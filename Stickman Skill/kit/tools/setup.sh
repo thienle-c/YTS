@@ -8,6 +8,7 @@ cp "$KIT"/engine/*.js "$KIT"/engine/index.html "$P/web/"
 cp "$KIT"/example/soldier/story.js "$P/web/story.js"        # starting point: rewrite for the new story
 cp "$KIT"/example/soldier/audio.py "$P/audio.py"            # starting point: rewrite the cue table
 cp "$KIT"/tools/*.mjs "$KIT"/tools/*.py "$P/" 2>/dev/null || true
+if [ ! -e "$P/finish.sh" ]; then cp "$KIT/tools/finish.sh" "$P/finish.sh"; fi
 # three.js r160 (module build). Use vendored copy first, then npm, then sparse git clone.
 if [ ! -f "$P/web/lib/three.module.js" ]; then
   if [ -f "$KIT/vendor/three.module.js" ]; then

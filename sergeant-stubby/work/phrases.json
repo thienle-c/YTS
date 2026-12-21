@@ -1,0 +1,214 @@
+{
+  "speech_duration": 52.849,
+  "outro_pad": 1.0,
+  "duration": 53.849,
+  "frames30": 1615,
+  "source": "elevenlabs (eleven_flash_v2_5)",
+  "segments": [
+    [
+      0.0,
+      1.242
+    ],
+    [
+      1.486,
+      4.075
+    ],
+    [
+      4.365,
+      6.014
+    ],
+    [
+      6.734,
+      12.528
+    ],
+    [
+      12.864,
+      13.712
+    ],
+    [
+      13.956,
+      14.49
+    ],
+    [
+      15.024,
+      17.415
+    ],
+    [
+      17.636,
+      18.774
+    ],
+    [
+      19.168,
+      22.362
+    ],
+    [
+      22.896,
+      24.277
+    ],
+    [
+      24.521,
+      26.541
+    ],
+    [
+      27.261,
+      29.177
+    ],
+    [
+      29.397,
+      30.976
+    ],
+    [
+      31.313,
+      32.741
+    ],
+    [
+      32.88,
+      34.842
+    ],
+    [
+      35.295,
+      37.605
+    ],
+    [
+      38.0,
+      42.052
+    ],
+    [
+      42.342,
+      43.689
+    ],
+    [
+      44.026,
+      44.966
+    ],
+    [
+      45.361,
+      46.998
+    ],
+    [
+      47.45,
+      48.6
+    ],
+    [
+      48.82,
+      52.849
+    ]
+  ],
+  "phrases": [
+    {
+      "text": "In World War One,",
+      "s": 0.0,
+      "e": 1.242
+    },
+    {
+      "text": "an American soldier hid a stray dog in his coat",
+      "s": 1.486,
+      "e": 4.075
+    },
+    {
+      "text": "to sneak him aboard a troopship.",
+      "s": 4.365,
+      "e": 6.014
+    },
+    {
+      "text": "It all started in nineteen seventeen,",
+      "s": 6.734,
+      "e": 8.824
+    },
+    {
+      "text": "when a small dog wandered onto the training grounds at Yale in Connecticut.",
+      "s": 8.94,
+      "e": 12.528
+    },
+    {
+      "text": "The men called him Stubby.",
+      "s": 12.864,
+      "e": 14.49
+    },
+    {
+      "text": "A soldier named Robert Conroy befriended him and took him to France.",
+      "s": 15.024,
+      "e": 18.774
+    },
+    {
+      "text": "Stubby became the mascot of the 102nd Infantry.",
+      "s": 19.168,
+      "e": 22.362
+    },
+    {
+      "text": "According to the Smithsonian,",
+      "s": 22.896,
+      "e": 24.277
+    },
+    {
+      "text": "he was there for seventeen battles.",
+      "s": 24.521,
+      "e": 26.541
+    },
+    {
+      "text": "After recovering from gas exposure,",
+      "s": 27.261,
+      "e": 29.177
+    },
+    {
+      "text": "Stubby detected another attack.",
+      "s": 29.397,
+      "e": 30.976
+    },
+    {
+      "text": "He raced through the trench,",
+      "s": 31.313,
+      "e": 32.741
+    },
+    {
+      "text": "barking to wake the sleeping soldiers.",
+      "s": 32.88,
+      "e": 34.842
+    },
+    {
+      "text": "He also warned the men of incoming artillery.",
+      "s": 35.295,
+      "e": 37.605
+    },
+    {
+      "text": "Once,",
+      "s": 38.0,
+      "e": 38.314
+    },
+    {
+      "text": "he even helped American troops capture a German soldier near the trenches.",
+      "s": 38.337,
+      "e": 42.052
+    },
+    {
+      "text": "Today,",
+      "s": 42.342,
+      "e": 42.806
+    },
+    {
+      "text": "many know him as",
+      "s": 42.853,
+      "e": 43.689
+    },
+    {
+      "text": "Sergeant Stubby.",
+      "s": 44.026,
+      "e": 44.966
+    },
+    {
+      "text": "And those three stripes on his coat?",
+      "s": 45.361,
+      "e": 46.998
+    },
+    {
+      "text": "They marked his service.",
+      "s": 47.45,
+      "e": 48.6
+    },
+    {
+      "text": "The Smithsonian's National Museum of American History preserves that very coat.",
+      "s": 48.82,
+      "e": 52.849
+    }
+  ]
+}

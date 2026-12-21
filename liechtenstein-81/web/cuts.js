@@ -1,0 +1,1 @@
+export const cuts=[0,138,230,331,428,518,573,631,730,829,878,940,1011,1145,1291],lights=["day","day","day","day","day","day","day","golden","golden","twist","twist","twist","twist","twist"];

@@ -1,0 +1,1 @@
+[Kế hoạch B2 cũ, đã dừng](../../pig-war-modeB/work/MODE_B_PLAN.md) · [Kế hoạch Stickman hiện tại](PLAN.md)

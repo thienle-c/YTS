@@ -1,0 +1,51 @@
+{
+  "safe_margins_px": {
+    "left": 100,
+    "right": 160,
+    "bottom": 448
+  },
+  "estimated_min_label_clearance_px": {
+    "ITALY": 107,
+    "1868": 240
+  },
+  "file": "out\\liechtenstein-81.mp4",
+  "bytes": 21175661,
+  "sha256": "87cc17927a6e96d8c67b614ffbe946710bb1fb762178b6f73ab8f34557130dc7",
+  "inputs_unchanged": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "frames": 1291,
+  "fps": 30,
+  "seconds": 43.03333333333333,
+  "caption_engine": "pycaps",
+  "words": 109,
+  "LUFS_I": -14.0,
+  "true_peak_dBTP": -1.2,
+  "black_spans": 0,
+  "freeze_spans": 0,
+  "thumb_clean_frame": 921,
+  "lag_test_seconds": [
+    1,
+    20,
+    38
+  ],
+  "voice_to_aac_ms": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "master_to_aac_ms": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_mean_frame_error": 0.0002928883744855967,
+  "export": [
+    "Caption engine: pycaps",
+    "PyCaps: 88 unique words, 7.75s for glyphs",
+    "PyCaps: 109 active words, glyphs 7.75s, layout and paste 16.07s, total caption work 23.82s",
+    "out\\liechtenstein-81.mp4: 1291 frames, -14.0 LUFS, render+encode 44.96s, total 48.82s"
+  ]
+}
