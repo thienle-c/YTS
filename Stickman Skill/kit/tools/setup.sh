@@ -3,12 +3,18 @@
 # Needs: node >= 22.6 (type stripping), python3 + numpy, ffmpeg, git, Playwright Chromium (npx playwright install chromium if missing).
 set -e
 KIT="$(cd "$(dirname "$0")/.." && pwd)"; P="${1:?project dir}"
+if [ -e "$P/finish.sh" ] || [ -e "$P/web/story.js" ] || [ -e "$P/finish_video.py" ]; then
+  echo "Use a new project directory. Existing project: $P" >&2
+  exit 1
+fi
 mkdir -p "$P/web/lib" "$P/work" "$P/stills" "$P/out"
 cp "$KIT"/engine/*.js "$KIT"/engine/index.html "$P/web/"
 cp "$KIT"/example/soldier/story.js "$P/web/story.js"        # starting point: rewrite for the new story
 cp "$KIT"/example/soldier/audio.py "$P/audio.py"            # starting point: rewrite the cue table
-cp "$KIT"/tools/*.mjs "$KIT"/tools/*.py "$P/" 2>/dev/null || true
-if [ ! -e "$P/finish.sh" ]; then cp "$KIT/tools/finish.sh" "$P/finish.sh"; fi
+for tool in finish.sh finish_video.py pycaps_frames.py video_qa.py captions.py mix.py render.mjs; do
+  [ -f "$KIT/tools/$tool" ] || { echo "Missing kit/tools/$tool" >&2; exit 1; }
+done
+cp "$KIT"/tools/*.mjs "$KIT"/tools/*.py "$KIT/tools/finish.sh" "$P/"
 # three.js r160 (module build). Use vendored copy first, then npm, then sparse git clone.
 if [ ! -f "$P/web/lib/three.module.js" ]; then
   if [ -f "$KIT/vendor/three.module.js" ]; then
@@ -20,8 +26,10 @@ if [ ! -f "$P/web/lib/three.module.js" ]; then
 fi
 # toon base: the Pen / head / face library from mromidev/claude-animated-shorts, types stripped
 if [ ! -f "$KIT/vendor/toon.ts" ]; then mkdir -p "$KIT/vendor"; git clone -q --depth 1 https://github.com/mromidev/claude-animated-shorts /tmp/_cas && cp /tmp/_cas/templates/bridge/toon.ts "$KIT/vendor/toon.ts"; fi
-node -e "const m=require('node:module'),fs=require('fs');fs.writeFileSync('$P/web/toonbase.js',m.stripTypeScriptTypes(fs.readFileSync('$KIT/vendor/toon.ts','utf8'),{mode:'transform'}))" 2>/dev/null
+node -e "const m=require('node:module'),fs=require('fs');fs.writeFileSync(process.argv[2],m.stripTypeScriptTypes(fs.readFileSync(process.argv[1],'utf8'),{mode:'transform'}))" "$KIT/vendor/toon.ts" "$P/web/toonbase.js"
 cat "$P/web/toonbase.js" "$P/web/roman.js" > "$P/web/toon.js"
-# playwright: use a global install if there is one
-mkdir -p "$P/node_modules"; [ -e "$P/node_modules/playwright" ] || ln -sf "$(npm root -g)/playwright" "$P/node_modules/playwright"
+# Avoid dangling global symlinks on Windows. Reuse installed Playwright.
+if ! (cd "$P" && node -e "try{require.resolve('playwright')}catch{require.resolve('playwright-core')}") 2>/dev/null; then
+  npm install --prefix "$P" --prefer-offline --no-audit --no-fund --no-save playwright-core@1.66.1
+fi
 echo "ready: $P   (after editing cast code run: cat web/toonbase.js web/roman.js > web/toon.js)"

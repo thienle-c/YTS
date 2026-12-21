@@ -7,6 +7,7 @@ Usage:
 import argparse
 import subprocess
 import wave
+import shutil
 import numpy as np
 
 SR = 48000
@@ -19,7 +20,11 @@ VOICE_FILTER = (
 
 
 def load_audio(path: str, audio_filter: str | None = None) -> np.ndarray:
-    cmd = ["ffmpeg", "-v", "error", "-i", path]
+    ff = shutil.which("ffmpeg")
+    if not ff:
+        from imageio_ffmpeg import get_ffmpeg_exe
+        ff = get_ffmpeg_exe()
+    cmd = [ff, "-v", "error", "-i", path]
     if audio_filter:
         cmd.extend(["-af", audio_filter])
     cmd.extend(["-ac", "1", "-ar", str(SR), "-f", "f32le", "-"])

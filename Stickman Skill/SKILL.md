@@ -86,14 +86,14 @@ If the user already has their own voiceover file, they may upload it instead (sk
 
 ## Stage 4: Build the video (only after HARD GATE 1)
 For generated voice, run the following sequence after joint approval:
-`tts_elevenlabs.py` → `work/phrases.json` → `work/PLAN.md` → render contact sheet (then pause for visual review before the long full render).
+`tts_elevenlabs.py` → `work/phrases.json` → `work/PLAN.md` → record exact markers → stills contact sheet → **STOP at HARD GATE 2**.
 Ask only if the API key/voice ID is missing or timing cannot be resolved.
 
 ### 4.0 Get the kit
 The code kit ships **inside this skill folder** at `kit/` (engine, tools, worked example, plus vendored three.js r160 and the `toon.ts` Pen library from github.com/mromidev/claude-animated-shorts, both MIT). Locate the folder with `find / -name SKILL.md -path "*cartoon-audio-short*" 2>/dev/null` and treat its `kit/` as read-only.
 
-Then run `bash <skill>/kit/tools/setup.sh ~/shorts/<slug>` (on Windows, use Git Bash, or copy the folders manually with PowerShell). It copies the engine and tools (including `tts_elevenlabs.py`) into the project, installs the vendored `three.module.js`, strips the types from `toon.ts` with Node 22 `module.stripTypeScriptTypes`, and links Playwright. No network is needed. If the vendored files are missing, it falls back to npm or a git clone.
-- Requirements: Node 22.6+, Python 3 with numpy + Pillow, ffmpeg, and Playwright with Chromium (`npm i -g playwright && npx playwright install chromium` if missing).
+Run `bash <skill>/kit/tools/setup.sh <new-project-dir>` in Git Bash. Use a fresh directory. Setup copies all Python and Node tools plus `finish.sh`, including `finish_video.py`, `video_qa.py` and `pycaps_frames.py`. It uses vendored three.js and toon.ts. Missing vendors require network access.
+- Use Node 22.6+ with type stripping (tested on Node 24), Git Bash and Python 3.10+ with NumPy, Pillow and imageio-ffmpeg. Use FFmpeg with libx264, AAC, libass, loudnorm, alimiter and ebur128. Setup reuses Node Playwright or installs `playwright-core@1.66.1` from cache or npm. The renderer uses Chromium or local Chrome. Python Playwright is a separate dependency for PyCaps (§4.8). For an offline smoke test in a disposable project, follow `PHASE1_AUDIT.md` at the repository root.
 - If package registries are blocked, git over GitHub usually works. Never disable TLS or route around the proxy.
 - Chromium GPU (Windows + RTX 3060): `render.mjs` now enables hardware WebGL by default (`--ignore-gpu-blocklist --enable-gpu-rasterization --use-angle=d3d11` on Windows). Set `CPU_WEBGL=1` only if you need the SwiftShader CPU fallback.
 
@@ -116,6 +116,8 @@ Make one row per shot (**12–15 shots** for a 35–45 s Short): frames, words, 
 - Vary shot sizes: hook MCU → wide reveal → two-shot → insert close-up on the key object → reaction close-up → environment move for the payoff.
 - **Emotional 3-tier lighting**: `day` (fresh daylight) → `golden` (warm orange sunset for escalation/drama) → `twist` (night-blue spotlight for mystery/plot twist). A time jump gets a 6-frame white flash.
 - The twist line gets a sting (music stops, low hit, push-in with roll). The last shot's physical payoff lands on the final word and settles during the 1.0 s outro.
+- After writing `work/PLAN.md`, record the first visible reveal and first outro frame in that plan and copy those exact zero-based integers into the existing `work/phrases.json` as `twist_frame` and `outro_frame`. Preserve word timing. Require `0 <= twist_frame <= outro_frame < frames30`. Recheck after any timing or plan edit, including regenerated metadata.
+- Run `python video_qa.py` from the project before stills. It rejects missing or invalid markers for new plans and prints a comma-separated sample list. For older projects the finish command estimates missing markers from phrase and speech timing or clip length. Review the printed estimates and `estimated` in `work/qa_sheet.json`.
 
 ### 4.3 World (`web/main.js`)
 Before implementing flags, costumes, insignia or characters in `cast.js`, `web/roman.js`, `web/story.js` or other files, check the approved period references in `work/FACT_CHECK.md`. Apply the same specifications to the world and cast.
@@ -154,13 +156,14 @@ Keep the engine sections: toon materials, ink contract, `add`/`tbox`, sky, light
 - **Lens (stronger close-up DOF)**: stronger DOF on close-ups and mediums (`cInf 12–16 px`), focus on the eyes to separate character from background. Wides are sharp. Racks take ~14 f.
 
 ### 4.6 Look check (before the full render)
-Render stills at each shot's middle plus the transitions and key actions: `node render.mjs stills/a "5,40,..."` then `python3 sheet.py stills/a stills/sheet_a.jpg`. Look at the sheet and fix these traps:
+Include frame 0, the exact twist and outro, the final frame, each shot midpoint, transitions and key actions. Combine the list from `python video_qa.py` with the shot-specific frames. Use a new stills folder for each revision. Run `node render.mjs stills/a "0,5,40,..."` with actual indices and `python sheet.py stills/a stills/sheet_a.jpg`. Inspect the sheet for these problems.
 - **Narrow vertical frame**: horizontal half-width = d·tan(hfov/2), with hfov = 2·atan(tan(vfov/2)·0.5625). At 4 m and fov 40 that is ±0.8 m, so stage characters in depth.
 - Railings or posts across faces (camera inside the rail or ~2.5 m up). The camera path through houses, roofs or bushes. Foreground props under ~2 m away. The hero hidden behind a pillar.
 - Mirrored text. A detached-part card offset the wrong way.
 - Extrude material groups: 0 = caps, 1 = sides+top.
 - Missing ink: debug the edge-only output. Ink radius ~2.5 px at 1080. The sky counts as far depth, not a card.
-Send the sheet to the user with a one-line shot summary, then start the full render.
+> **HARD GATE 2 — Contact sheet approval**
+> **STOP** after presenting the current stills contact sheet and a one-line summary per shot. Ask “Ngài có duyệt contact sheet này để tôi render toàn bộ tập không?” Wait for explicit approval before starting any full render, including background jobs. Silence and Gate 1 approval do not clear Gate 2. If the plan or visuals change, present an updated sheet and wait again. The final MP4 QA sheet is a separate check.
 
 ### 4.7 Sound (`audio.py` → stems → `mix.py`)
 Rewrite the cue table for the story; the synths stay. `audio.py` writes only stems (`music.wav`, `sfx.wav`).
@@ -191,7 +194,8 @@ $finish = 'E:\Videos\YTS\Stickman Skill\kit\tools\finish_video.py'
 - PyCaps layout lives in `kit/tools/pycaps_frames.py`. Keep each visible line centered at x=540 (±0.5 px) within x=102–978. Cap width at 876 px (81.1%), including stroke, gaps and peak bounce. CSS sets `transform-origin: 50% 50%` on each word. Pillow scales the glyph around its slot center and centers the resulting row. Apply the bounce only once, from 96% through up to 110% to 100% in at most six frame intervals. Words under three frames get at most 104%.
 - Wrap before exceeding 20 characters including spaces. Keep apostrophes and hyphens intact. Fit a single oversized word by width. Use at most two rows per block at y=1276 and 1410 (single row y=1410). Keep original word times across rows. Examples: `During the` / `Austro-Prussian` and `The Smithsonian's` / `National`.
 - Check peak-bounce frames against clean source images before export. Verify both side margins, row separation, and scene labels. For older projects use the central `finish_video.py` shown above to pick up current layout rules. Existing episode copies can have different offsets.
-- Both engines measure the same stereo premaster, apply one gain toward −14 LUFS and an oversampled −1.5 dBFS limiter, then encode directly from `mix.wav` once to AAC 192 kb/s stereo at 48 kHz alongside H.264 CRF 17. Never reprocess audio from an exported MP4. Inspect `work/qa.log` and `out/qa_sheet.jpg` for sync, safe zone and outro. Fix missing frames, black spans, freezes ≥0.4 s or loudness outside −14 ±1 LUFS before delivery.
+- Both engines target −14 ±1 LUFS. Start with a −1.5 dBFS limiter at 192 kHz and save 48 kHz stereo PCM. Measure PCM and decoded AAC at 192 kb/s using FFmpeg loudnorm input metrics. Require decoded true peak ≤ −1.5 dBTP. If AAC overshoots, lower the limiter by the excess plus 0.35 dB. Correct gain for out-of-range loudness. Retry from clean `mix_raw.wav` only, up to four attempts total, then stop on failure. Inspect `work/audio_qa.json`. Never encode from exported MP4 audio.
+- Stream-copy the accepted AAC beside H.264 CRF 17. Check final decoded MP4 loudness and true peak against the same limits. QA rejects missing frames, black frames, freezes ≥0.4 s and AV timestamp drift over one frame. PyCaps dependency errors or invisible blocks stop export. Inspect `work/qa.log`, `work/qa_sheet.json` and `out/qa_sheet.jpg` for timing, safe zones and all four story markers before delivery.
 - Deliver the MP4 with SendUserFile and a few lines on what each shot shows. Offer captions, tweaks, or the next idea from the list.
 
 ## Engine gotchas (kept in the kit; keep them if rebuilding)

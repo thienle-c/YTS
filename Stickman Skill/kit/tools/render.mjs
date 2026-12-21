@@ -4,7 +4,12 @@
 //   RESUME=1      skip frames that already exist in outdir
 //   WEB=<dir>     override web/ root folder
 //   HASH=#nd|#e   debug render pass hash
-import { chromium } from 'playwright';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+let driver;
+try { driver = require.resolve('playwright'); }
+catch { driver = require.resolve('playwright-core'); }
+const { chromium } = require(driver);
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
@@ -62,7 +67,8 @@ const gpuArgs = useCpu
       ...(process.platform === 'win32' ? ['--use-angle=d3d11'] : []),
     ];
 
-const browser = await chromium.launch({ headless: true, args: gpuArgs });
+const channel = fs.existsSync(chromium.executablePath()) ? undefined : 'chrome';
+const browser = await chromium.launch({ headless: true, args: gpuArgs, channel });
 const pg = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
 pg.on('console', m => console.log('PAGE', m.text()));
 pg.on('pageerror', e => console.log('ERR', e.message));

@@ -5,7 +5,7 @@ from typing import BinaryIO
 from importlib.metadata import version
 
 from captions import group_words
-from PIL import Image
+from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 from pycaps import CssSubtitleRenderer
 from pycaps.common import Line, Segment, Word, ElementState as State
@@ -148,7 +148,13 @@ def render(words: list[dict], count: int, pipe: BinaryIO) -> None:
     if version("pycaps") != "0.3.0":
         raise RuntimeError("Expected francozanardi/pycaps 0.3.0")
     groups = caption_groups(words)
-    cache = glyphs(words) if words else {}
+    if not any(0 <= begin < min(end, count) for begin, end, _ in groups):
+        raise ValueError("PyCaps: no visible caption frames")
+    try:
+        cache = glyphs(words)
+    except Exception as exc:
+        raise RuntimeError(f"PyCaps glyph generation failed. Check Playwright and Chrome: {exc}") from exc
+    verified = set()
     for f in range(count):
         with Image.open(Path.cwd()/"frames"/f"f{f:04}.jpg") as src:
             frame = src.convert("RGB")
@@ -156,6 +162,14 @@ def render(words: list[dict], count: int, pipe: BinaryIO) -> None:
             raise ValueError(f"Invalid resolution at frame {f}")
         for begin, end, rows in groups:
             if begin <= f < end:
-                draw_caption(frame, f, end, rows, cache)
+                original = frame.copy() if begin not in verified else None
+                if not draw_caption(frame, f, end, rows, cache):
+                    raise RuntimeError(f"PyCaps: empty caption at frame {f}")
+                if original is not None:
+                    if not ImageChops.difference(frame, original).getbbox():
+                        raise RuntimeError(f"PyCaps: no visible change at frame {f}")
+                    verified.add(begin)
                 break
         pipe.write(frame.tobytes())
+    if len(verified) != len(groups):
+        raise RuntimeError("PyCaps: some caption blocks were never displayed")
