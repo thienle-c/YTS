@@ -1,0 +1,212 @@
+{
+  "action_library_final": [
+    {
+      "codec_name": "h264",
+      "width": 1800,
+      "height": 1600,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "3.000000",
+      "nb_frames": "90",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "carry_release": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "4.500000",
+      "nb_frames": "135",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "character_turnaround_final": [
+    {
+      "codec_name": "h264",
+      "width": 690,
+      "height": 498,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "12.000000",
+      "nb_frames": "360",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "foot_contact_debug": [
+    {
+      "codec_name": "h264",
+      "width": 1800,
+      "height": 1600,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "3.000000",
+      "nb_frames": "90",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_balanced_vs_quality_final": [
+    {
+      "codec_name": "h264",
+      "width": 2160,
+      "height": 2000,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_final_slowmotion": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "15/1",
+      "duration": "20.000000",
+      "nb_frames": "300",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_locked_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_quality_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_rc4_vs_final": [
+    {
+      "codec_name": "h264",
+      "width": 2160,
+      "height": 2000,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_v1_vs_final": [
+    {
+      "codec_name": "h264",
+      "width": 2160,
+      "height": 2000,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "minute_twist_v2_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "production_smoke_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "20.000000",
+      "nb_frames": "600"
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "duration": "20.000000",
+      "nb_frames": "939"
+    }
+  ],
+  "prop_interaction_debug_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "2.000000",
+      "nb_frames": "60"
+    }
+  ],
+  "prop_interaction_final": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "2.000000",
+      "nb_frames": "60",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ],
+  "prop_interaction_slow": [
+    {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "15/2",
+      "duration": "8.000000",
+      "nb_frames": "60",
+      "side_data_list": [
+        {}
+      ]
+    }
+  ]
+}

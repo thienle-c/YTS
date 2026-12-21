@@ -31,6 +31,21 @@ export function sample(action,f,seed=11){
   Object.assign(o,{R:'grip',L:'grip',headPitch:14*(1-lift),expr:'determined',target:[380,729-161*lift]})
   prop=[300,o.target[1]]
  }
+ const impact=Math.max(0,f-(action==='land'?0:26))
+ const lag=Math.sin(impact*.51)*Math.exp(-impact*.14)
+ if(speed){
+  const sway=Math.cos(o.phase*Math.PI*2)
+  o.hipYaw=19*sway;o.shoulderYaw=-o.hipYaw
+  o.hairLag=3*sway;o.clothLag=2*sway;o.bagLag=4*sway
+ }
+ if(['land','stop','jump','surprise','pickup','drop','stumble'].includes(action)){
+  o.hatRoll=.08*lag;o.clothLag=4*lag;o.hairLag=6*lag;o.bagLag=6*lag
+  if(action==='stop')o.tilt+=5*lag
+ }
+ if(action==='surprise'){
+  o.from='suspicious';o.mix=clamp((f-4)/5,0,1)
+  if(f>=30){o.from='shocked';o.expr='confused';o.mix=clamp((f-30)/14,0,1)}
+ }
  const pose=rig(o)
  if(prop&&prop[0]===300){
   const a=pose.arms[1]

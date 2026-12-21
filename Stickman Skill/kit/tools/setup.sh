@@ -5,6 +5,8 @@ set -e
 KIT="$(cd "$(dirname "$0")/.." && pwd)"; P="${1:?project dir}"
 engine="${2:-v1}"
 quality="${3:-balanced}"
+camera="${4:-cinematic}"
+case "$camera" in cinematic|locked) ;; *) echo "Expected cinematic|locked" >&2; exit 2;; esac
 case "$engine:$quality" in v1:balanced|v1:quality|v2:balanced|v2:quality) ;; *) echo "Expected v1|v2 and balanced|quality" >&2; exit 2;; esac
 if [ -e "$P/web-v2" ] || [ -e "$P/visual.json" ]; then echo "Use a new project" >&2; exit 1; fi
 if [ -e "$P/finish.sh" ] || [ -e "$P/web/story.js" ] || [ -e "$P/finish_video.py" ]; then
@@ -40,6 +42,6 @@ if [ "$engine" = v2 ]; then
   cp -R "$P/web" "$P/web-v2"
   cp -R "$KIT/v2/engine-v2" "$P/web-v2/"
   cp "$KIT"/v2/scene/*.js "$P/web-v2/"
-  printf '{"visualEngine":"v2","quality":"%s"}\n' "$quality" > "$P/visual.json"
+  printf '{"visualEngine":"v2","quality":"%s","camera":"%s"}\n' "$quality" "$camera" > "$P/visual.json"
 fi
 echo "ready: $P   (after editing cast code run: cat web/toonbase.js web/roman.js > web/toon.js)"

@@ -135,7 +135,7 @@ const cardGeo = new THREE.PlaneGeometry(CM * 0.6, CM); cardGeo.translate(0, CM /
 const blobTex = P.tex(P.radial('20,14,30', 0.6));
 class Card {
   constructor(scale = 1) {
-    [this.c, this.g] = (() => { const c = document.createElement('canvas'); c.width = CW; c.height = CH; return [c, c.getContext('2d',{willReadFrequently:opt.performanceV2})]; })();
+    [this.c, this.g] = (() => { const c = document.createElement('canvas'); c.width = CW; c.height = CH; return [c, c.getContext('2d',{willReadFrequently:true})]; })();
     this.t = new THREE.CanvasTexture(this.c); this.t.colorSpace = THREE.SRGBColorSpace; this.t.anisotropy = 4;
     this.mat = new THREE.MeshBasicMaterial({ map: this.t, transparent: true, alphaTest: 0.02, side: THREE.DoubleSide, fog: true });
     this.mesh = new THREE.Mesh(cardGeo, this.mat); this.mesh.userData.nd = cardNd(this.t); this.mesh.castShadow = true;
@@ -251,7 +251,7 @@ const swapForNd = (on) => {
 
 import {prepare,opt} from './engine-v2/core/runtime.mjs'
  const runtime=prepare(scene,THREE,world,M,ambParticles,clouds,camera)
- window.renderFrame = (f) => {
+ const drawFrame = (f) => {
   const S = shotAt(f), L = lightFor(S, f), C = camAt(f);
   runtime.start(f,L,C,S);applyLight(L, f);
   camera.position.set(...C.pos); camera.up.set(0, 1, 0); camera.lookAt(...C.look); camera.rotateZ(rx(C.roll || 0));
@@ -292,4 +292,17 @@ import {prepare,opt} from './engine-v2/core/runtime.mjs'
 window.TOTAL = TOTAL;
 window.ready = true;
 window.probe={renderer,scene,cards,revision:THREE.REVISION};Object.assign(window.probe,{T3:THREE,focus:dofU.focus,opt,runtime,world,camAt,dofAt,actorsAt,worldAt,T,fxAt});Object.assign(opt,{"style":"B","light":"B"});
-import {options} from './engine-v2/profiles/options.mjs'; import {quality} from './quality.js';Object.assign(opt,options(9,{quality,cameraV2:true}));
+import {options} from './engine-v2/profiles/options.mjs'; import {quality,cameraPreset} from './quality.js';Object.assign(opt,options(9,{quality,cameraV2:cameraPreset==='cinematic'}));
+// Prime every used card pool with a distinct pose before random-access rendering.
+// Never reuse a reference image. The requested frame runs the complete pipeline.
+let primed=false
+window.renderFrame=f=>{
+ if(!primed){
+  for(const shot of SHOTS){
+   const n=SHOTS.indexOf(shot)*config.shotLength
+   if(n<TOTAL)drawFrame(Math.min(n+Math.floor((config.shotLength-1)/2),TOTAL-1))
+  }
+  primed=true
+ }
+ return drawFrame(f)
+}

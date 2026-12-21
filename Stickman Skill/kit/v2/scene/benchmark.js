@@ -35,19 +35,19 @@ export function village({THREE, world, M, add, box, tbox, house, pine, cypress, 
     rock.scale.y=.65
   }
   const crate=new THREE.Group(), lid=new THREE.Group()
-  world.add(crate)
+  world.add(crate);crate.name='lift-prop'
   slab(.49,.38,.41,M.plank,0,.19,0,crate)
   for(const x of [-.205,.205]) slab(.055,.38,.43,M.beamDark,x,.19,0,crate)
-  slab(.15,.047,.055,M.beamDark,-.18,.055,.217,crate); lid.position.set(0,.38,-.21)
+  lid.position.set(0,.38,-.21)
   crate.add(lid)
   slab(.52,.06,.44,M.beam,0,.03,.22,lid)
-  const stand=slab(.55,.76,.5,M.beamDark,0,.38,0)
+  const stand=slab(.55,.60,.5,M.beamDark,0,.30,0)
   return s=>{
     front.visible=s.front
     stand.visible=s.liftScene
     crate.visible=s.liftScene||s.surprise
-    stand.position.set(.175,.38,.07)
-    crate.position.set(s.liftScene ? .175 : -.39, s.liftScene ? .76+.39*s.lift : 0, s.liftScene ? .07 : .32)
+    stand.position.set(-.22,.30,.1)
+    crate.position.set(s.liftScene ? -.22+s.carry : -.39, s.liftScene ? .60+.26*s.lift : 0, s.liftScene ? .1 : .32)
     lid.rotation.x=-s.open*1.89
   }
 }

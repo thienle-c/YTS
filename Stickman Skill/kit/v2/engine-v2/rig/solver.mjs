@@ -48,7 +48,9 @@ export function rig(o){
   legs.push(moving?solve(hip,foot,157,155,-dir):solve(hip,foot,136,134,side>.5?-dir:-s))
   const bend=moving?dir:mode==='wave'||mode==='cheek'||mode==='grip'||mode==='point'||mode==='reach'?s:-s
   arms.push(solve(shoulder,hand,108,107,bend))
-  feet.push({contact,target:foot,roll:contact?0:.34*dir*Math.sin((p-stance)/(1-stance)*Math.PI*2)})
+  const roll=contact?0:.34*dir*Math.sin((p-stance)/(1-stance)*Math.PI*2)
+  const heel=foot[0]-27+13*dir,toe=foot[0]+31+13*dir
+  feet.push({contact,target:foot,roll,heel:[heel,foot[1]+24],toe:[toe,foot[1]+24]})
  }
  return {legs,arms,feet,dx,dy,spine:[[300+dx,675+dy],[300+dx,501+dy],[300+dx,403+dy]],com:[300+dx*.8,563+dy]}
 }

@@ -41,7 +41,7 @@ export function paint(g,id,o,suit,style='B',rig=basic(o)){
   if(a==='grip'||a==='belly'||a==='fist')for(const j of [0,9])line([[x-4,y+j],[x+17,y+j]],ink,3)
  }
  const far=Math.sin(yaw)>.4&&o.R!=='grip'&&o.R!=='point'?1:0
- arm(far)
+ if(!o.worldArms)arm(far)
  g.save()
  g.translate(300+rig.dx,rig.dy);g.rotate((o.tilt||0)*.006);g.translate(-300,0)
  g.translate(300,0);g.scale((suit.build||[1,1.22,.88][id%3])*(1-.26*Math.abs(Math.sin(yaw)))*(style==='A'?.79:1),1);g.translate(-300,0)
@@ -51,7 +51,7 @@ export function paint(g,id,o,suit,style='B',rig=basic(o)){
  path('M208 475 Q232 572 269 591 L237 695 L188 690 L216 578Z M361 640 L391 679 L365 669Z','#37173550',0)
  rect(193,591+(o.clothLag||0),214,42,11,suit.belt||'#673839',9)
  g.save();g.translate(300+50*Math.sin(yaw),0);g.scale(Math.max(.001,Math.cos(yaw)),1);g.translate(-300,0)
- path('M193 455 L258 420 L300 470 L342 420 L407 455 L354 497 L300 473 L247 497Z','#fff0c8',8)
+ if(Math.cos(yaw)>.04)path('M193 455 L258 420 L300 470 L342 420 L407 455 L354 497 L300 473 L247 497Z','#fff0c8',8)
  if(Math.cos(yaw)>.01){
  g.save()
  line([[300,481],[300,596]],'#43253a',5)
@@ -64,7 +64,7 @@ export function paint(g,id,o,suit,style='B',rig=basic(o)){
  if(Math.cos(yaw)<=0){rect(201,586,198,39,11,'#643d40',9);if(suit.backpack)rect(202,464,192,178,26,'#a3613e',10)}
  oval(300,429,78,18,'#35142e56',0)
  g.restore()
- arm(1-far)
+ if(!o.worldArms)arm(1-far)
  portrait(g,id,{...o,bob:(o.bob||0)+rig.dy},suit,style)
  g.restore()
 }

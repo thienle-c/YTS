@@ -1,3 +1,4 @@
+import {gripCycle} from './engine-v2/rig/grasp.mjs'
 import {M,camFromKeys,idle,blinkAt,walk,q,ramp,lerp} from './motion.js'
 import {config,shots} from './config.js'
 import {LIGHTS as recent,night} from './presets.js'
@@ -30,7 +31,7 @@ export function dofAt(f){
 export function worldAt(f){
   const t=f%60
   return {front:[7,9].includes(Math.floor(f/60)),surprise:shotAt(f)===shots[5],
-    liftScene:shotAt(f)===shots[8],lift:M.smooth(ramp(t,22,44)),
+    liftScene:shotAt(f)===shots[8],...gripCycle(t),
     open:shotAt(f)===shots[5]?M.back(ramp(t,23,28)):0,particles:'dust'}
 }
 export function paintActor(p,T,id,o){
@@ -59,13 +60,17 @@ export function actorsAt(f,T){
     }
     if(window.probe?.opt.bodyRigV2){
      if(i===6&&a.length){o.look=Math.sin(a.length*7)*.74;o.headTilt+=a.length%7-3}
+     if(i===3)o.eyeTarget=id===0?[.51,1.55,-.06]:[-.51,1.55,0]
+     if(i===5&&t>=40)Object.assign(o,{from:'shocked',expr:'confused',mix:ramp(t,40,54),R:'hang',L:'hang'})
      if(i===5){o.headTilt+=t<25?-4:11*Math.cos((t-25)*.56)*Math.exp(-(t-25)*.13)}
      if(i===4)Object.assign(o,{action:'run',headYaw:78,phase:run(t).phase})
      if(i===5){Object.assign(o,{action:'surprise',time:t-25});y=.23*Math.max(0,1-((t-30)/5)**2)}
      if(i===8&&id===2){
-       const k=M.smooth(ramp(t,3,19))
-       x+=.27*k;z+=.42*k
-       Object.assign(o,{facing:1,action:'reach',time:t,grip:{point:[.175-.20,.76+.39*worldAt(f).lift+.055,.07+.215],weight:k}})
+       const g=worldAt(f)
+       x=-.22-.21*(1-g.approach)+g.carry;z=-.18-.12*(1-g.approach)
+       Object.assign(o,{action:'carry',bodyYaw:0,headYaw:5,headPitch:12-9*g.lift,look:0,
+          tilt:3*g.weight,expr:g.lift>.65?'determined':'neutral',time:t,bob:g.compression,
+          load:g,worldArms:true})
      }
     }
     a.push({actor:{id,o,variant:i===6&&a.length?a.length:undefined,outfit:config.cast[id]},x,y,z,key:id+JSON.stringify(o),draw:p=>paintActor(p,T,id,o),

@@ -7,6 +7,10 @@ export function acting(o,a,opt,camera){
    o.hairLag=4*Math.sin(v*2-.4)+6*pulse
    o.bagLag=5*Math.sin(v-.7)+4*pulse
    o.clothLag=3*Math.sin(v*2-.9)+4*pulse
+   if(o.load){
+     const lag=Math.sin(t*.53)*Math.exp(-Math.abs(t-41)*.15)*o.load.lift
+     o.bagLag=6*lag;o.clothLag=4*lag;o.hatRoll=.042*lag
+   }
    if(o.profile){o.hipYaw=20*Math.cos(v);o.shoulderYaw=-o.hipYaw}
  }
  if(opt.bodyRigV2&&o.action==='run'){
@@ -17,7 +21,7 @@ export function acting(o,a,opt,camera){
  if(opt.bodyRigV2&&o.action==='run')Object.assign(o,{tilt:10,headTilt:4+3*Math.cos(o.phase*12.566),expr:'determined'})
  if(opt.secondaryMotionV2&&o.action==='surprise'){
   const k=Math.max(0,t)
-  o.hatLift=-26*Math.max(0,1-((k-5)/5)**2)
+  o.hatLift=-18*Math.max(0,1-((k-5)/5)**2)
   o.hatRoll=.12*Math.sin(k*.6)*Math.exp(-k*.09)
  }
  if(opt.bodyRigV2&&o.grip){

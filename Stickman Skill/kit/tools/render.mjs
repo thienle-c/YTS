@@ -43,16 +43,21 @@ const MIME = {
   '.svg': 'image/svg+xml',
 };
 
-const visual = fs.existsSync('visual.json') ? JSON.parse(fs.readFileSync('visual.json','utf8')) : {};
+const visual = fs.existsSync('visual.json') ? JSON.parse(fs.readFileSync('visual.json','utf8').replace(/^\uFEFF/,'')) : {};
+if (!visual || typeof visual!=='object'||Array.isArray(visual)||(fs.existsSync('visual.json')&&!('visualEngine' in visual))) throw Error('Invalid visual.json: visualEngine required');
+if (['camera','quality','visualEngine'].some(k=>k in visual && typeof visual[k]!=='string')) throw Error('Invalid visual.json type');
+const cameraPreset=visual.camera??'cinematic';
+if (!['cinematic','locked'].includes(cameraPreset)) throw Error('Invalid visual.json camera');
 const engine = visual.visualEngine ?? 'v1', quality = visual.quality ?? 'balanced';
 if (!['v1','v2'].includes(engine) || !['balanced','quality'].includes(quality)) throw Error('Invalid visual.json');
-const root = path.resolve(process.env.WEB || (engine==='v2' ? 'web-v2' : 'web'));
+const root = path.resolve(engine==='v2' ? 'web-v2' : (process.env.WEB || 'web'));
 if (!fs.existsSync(path.join(root,'index.html'))) throw Error('Missing web entry '+root);
 const srv = http.createServer((req, res) => {
   const rel = decodeURIComponent((req.url || '/').split('?')[0]).replace(/^\/+/, '');
+  if(rel==='favicon.ico'){res.writeHead(204);return res.end()}
   if(engine==='v2' && rel==='quality.js'){
     res.writeHead(200,{'Content-Type':MIME['.js']});
-    return res.end("export const quality='"+(quality==='balanced'?'Balanced':'Quality')+"'");
+    return res.end("export const quality='"+(quality==='balanced'?'Balanced':'Quality')+"';export const cameraPreset='"+cameraPreset+"'");
   }
   const p = path.resolve(root, rel || 'index.html');
   if (!p.startsWith(root) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) {
@@ -82,7 +87,11 @@ pg.on('console', m => console.log('PAGE', m.text()));
 pg.on('pageerror', e => console.log('ERR', e.message));
 
 const port = srv.address().port;
+const failed=[];
+pg.on('response',r=>{if(!r.ok())failed.push(r.url())})
 await pg.goto(`http://127.0.0.1:${port}/index.html${process.env.HASH || ''}`);
+if(failed.length)throw Error('Missing asset: '+failed.join(', '));
+if(engine==='v2'&&!await pg.evaluate(()=>window.probe?.opt?.bodyRigV2))throw Error('V2 engine failed to initialize');
 await pg.waitForFunction(() => window.ready || window.err, null, { timeout: 180000 });
 if (await pg.evaluate(() => window.err)) {
   console.log('page error');

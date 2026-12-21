@@ -1,0 +1,1091 @@
+[
+  {
+    "mode": "cinematic",
+    "start": 360,
+    "records": [
+      {
+        "f": 360,
+        "i": 0,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 359,
+        "i": 4,
+        "exact": true,
+        "sha": "6082f11fcdc94ca9e2798e3412b7ed04f2615e00849169d18ac95be0980ae655"
+      },
+      {
+        "f": 570,
+        "i": 5,
+        "exact": true,
+        "sha": "65668f3cdd718ed7c81e97ed4f66c05ca1e9bf6567225f8016c3afe6713d940c"
+      },
+      {
+        "f": 327,
+        "i": 6,
+        "exact": true,
+        "sha": "8f95880b58afe4d1c55f716a7d9a9314832e7f2ad3aaf0742ff4a8ba4f89e433"
+      },
+      {
+        "f": 240,
+        "i": 7,
+        "exact": true,
+        "sha": "16d9b97ba79e9ad7be8cfb9d06e0ce265fcd031db7b5f148286123ab7859157b"
+      },
+      {
+        "f": 30,
+        "i": 8,
+        "exact": true,
+        "sha": "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659"
+      },
+      {
+        "f": 420,
+        "i": 9,
+        "exact": true,
+        "sha": "cd2c949e31968413aeda1f3939de2e746b6c0dc147367068bbdbacf505176cb5"
+      },
+      {
+        "f": 480,
+        "i": 10,
+        "exact": true,
+        "sha": "76a8e7776d1749584fdc49449ef1b071422645d068dad6974587687478f1ea16"
+      },
+      {
+        "f": 322,
+        "i": 11,
+        "exact": true,
+        "sha": "6af3575644831a13b87d9f982713355b3d2049f2b3b07a0d6c823e2807b358d7"
+      },
+      {
+        "f": 479,
+        "i": 12,
+        "exact": true,
+        "sha": "d303a069a6dceb63e44a8f8633cc431f5c11b389644db816d99f68e960ed3b40"
+      },
+      {
+        "f": 239,
+        "i": 13,
+        "exact": true,
+        "sha": "bbfebf2177e0df8b263d10e9cbbd080b71d5f15f494e2f0163c4f72d0e387840"
+      },
+      {
+        "f": 60,
+        "i": 14,
+        "exact": true,
+        "sha": "994ec9a56cd0f88aa59a867ac52bcf09e1a9d33e0f9e6d774edaea4e5d07e11a"
+      },
+      {
+        "f": 179,
+        "i": 15,
+        "exact": true,
+        "sha": "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32"
+      },
+      {
+        "f": 180,
+        "i": 16,
+        "exact": true,
+        "sha": "b2dc7d432f868a449a2f82635f8aacc64a173e8ab71b36fb0c4839ce8cef7d53"
+      },
+      {
+        "f": 540,
+        "i": 17,
+        "exact": true,
+        "sha": "4de97bf1c1751a7eac6da1b3b465ab4edb9a06273acdef0004f7dabe34b26171"
+      },
+      {
+        "f": 325,
+        "i": 18,
+        "exact": true,
+        "sha": "dfab0cebfabb9e176749fffe81292b7e4139f64f2355203fe088677c307fec8a"
+      },
+      {
+        "f": 599,
+        "i": 19,
+        "exact": true,
+        "sha": "a197c3e96090282edb39e3563ba31e6ab1dbe591b2bfa886cca1ae299c7877e1"
+      },
+      {
+        "f": 300,
+        "i": 20,
+        "exact": true,
+        "sha": "4a18020a6a83047dec5f585b9deb346927cc531e67d14ee0e3f17225e5d34dd3"
+      },
+      {
+        "f": 419,
+        "i": 21,
+        "exact": true,
+        "sha": "27998f39d2d98b67f72a61c4a4c8265e5d71709f43314a5e16c43ce9c99a7a14"
+      },
+      {
+        "f": 345,
+        "i": 22,
+        "exact": true,
+        "sha": "fba4377c0302415f99643bd8503f55e811651bf137f65c5dcc651bff2c4ca6b4"
+      },
+      {
+        "f": 360,
+        "i": 23,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 90,
+        "i": 24,
+        "exact": true,
+        "sha": "938ab2c5e512a150f53b537711d2b51f5ae708d10fa6dd4f53a7772d85e48034"
+      },
+      {
+        "f": 59,
+        "i": 25,
+        "exact": true,
+        "sha": "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575"
+      },
+      {
+        "f": 150,
+        "i": 26,
+        "exact": true,
+        "sha": "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0"
+      },
+      {
+        "f": 510,
+        "i": 27,
+        "exact": true,
+        "sha": "9449873184292610723e0bc092a977876fe140ee05789248d556ac34be2a82d6"
+      },
+      {
+        "f": 120,
+        "i": 28,
+        "exact": true,
+        "sha": "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6"
+      },
+      {
+        "f": 299,
+        "i": 29,
+        "exact": true,
+        "sha": "1cc53abfe7cd98fe710a46b9c075d8ff5c185c44d17dffca6d7a92441dd2debd"
+      },
+      {
+        "f": 390,
+        "i": 30,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 525,
+        "i": 31,
+        "exact": true,
+        "sha": "284c0f8d5590808d4b2884e5255627e417a58723094f8ce9850ec4a656674b68"
+      },
+      {
+        "f": 119,
+        "i": 32,
+        "exact": true,
+        "sha": "2f7b32283a905ce206a77d2ccc9d50b6d7de953179583e9d31d3a2a456064418"
+      },
+      {
+        "f": 0,
+        "i": 33,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 450,
+        "i": 34,
+        "exact": true,
+        "sha": "3e0f4c0c553eb0385bb6984ac53afcbd9ebcc0aced7e662a0c6a52d0a58db318"
+      },
+      {
+        "f": 332,
+        "i": 35,
+        "exact": true,
+        "sha": "3de891833c84b98e943b3d49de53c7a17e29430927153cd61b9586ab415b62df"
+      },
+      {
+        "f": 330,
+        "i": 36,
+        "exact": true,
+        "sha": "f0e6d4fa87a14c6470adf382f6c0eeec49c970304baf99520f6c32c6c42c0bd2"
+      },
+      {
+        "f": 210,
+        "i": 37,
+        "exact": true,
+        "sha": "baaf88e089da59c836ce44223daccaf273c750d1124e80aad244c541db2089c3"
+      },
+      {
+        "f": 270,
+        "i": 38,
+        "exact": true,
+        "sha": "60c6bdc9f48b06cf65a20bcd6f72bbaa1eb565d58c0970a8844ceb12b88021d3"
+      },
+      {
+        "f": 539,
+        "i": 39,
+        "exact": true,
+        "sha": "33a7caf0dbda248ef7fee447b48943faa1f73e2c0b87e2eb76a58879e830a079"
+      },
+      {
+        "f": 390,
+        "i": 40,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 360,
+        "i": 41,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 0,
+        "i": 42,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "cinematic",
+    "start": 390,
+    "records": [
+      {
+        "f": 390,
+        "i": 0,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "cinematic",
+    "start": 0,
+    "records": [
+      {
+        "f": 0,
+        "i": 0,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "f95fa43315c52b80ca547a20e720a7db3d2a352640f2425a69f74a3a3967d8b6"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": false,
+        "sha": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "locked",
+    "start": 360,
+    "records": [
+      {
+        "f": 360,
+        "i": 0,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 359,
+        "i": 4,
+        "exact": true,
+        "sha": "be253c286df75b6a2fe805c3efb6a9e5faf13241f572ceb34cfb3dbc1d863410"
+      },
+      {
+        "f": 570,
+        "i": 5,
+        "exact": true,
+        "sha": "024c83946eb73f775d6850ac47a28847afe8706861cc981bcb1800b0bb05fc02"
+      },
+      {
+        "f": 327,
+        "i": 6,
+        "exact": true,
+        "sha": "7f6cb6347c088447a132471757bd0ef8c2be7e5c9c33cf295795222c89e0d868"
+      },
+      {
+        "f": 240,
+        "i": 7,
+        "exact": true,
+        "sha": "5eae37b10442ee8ad978dd17508e1e85ee2866cc20525f96d2e12b1f6e55863b"
+      },
+      {
+        "f": 30,
+        "i": 8,
+        "exact": true,
+        "sha": "b3fb93d9781dd1e93ad0e4cb7e34ea7e4fd95460d45d80a5cfc271c4bbffff1e"
+      },
+      {
+        "f": 420,
+        "i": 9,
+        "exact": true,
+        "sha": "ed6efdffc2beb07240f46ecedf56d27a3a5e1241f26ef38994286799a5dca598"
+      },
+      {
+        "f": 480,
+        "i": 10,
+        "exact": true,
+        "sha": "9b24accdd42a4dea972c36525a65417ee4efe5567630d304467d0755a4521550"
+      },
+      {
+        "f": 322,
+        "i": 11,
+        "exact": true,
+        "sha": "48b8a27d1934e1a36cf475aaa7ed21186b6278ecd7f3a2340edb31fb17eeef2a"
+      },
+      {
+        "f": 479,
+        "i": 12,
+        "exact": true,
+        "sha": "f29c0771cd5b3a50d0ceff4f2a1807007fc732babfcb2e2b0b7b862c1bc4e711"
+      },
+      {
+        "f": 239,
+        "i": 13,
+        "exact": true,
+        "sha": "fbc6b827da364d2dd74a98092a571406c1d7483d81eac559fa39ab903aba1bfb"
+      },
+      {
+        "f": 60,
+        "i": 14,
+        "exact": true,
+        "sha": "0de54ff204af6b55d0b0fa9d3eaa28f7685365b3dec7d67af8694113fd6071b3"
+      },
+      {
+        "f": 179,
+        "i": 15,
+        "exact": true,
+        "sha": "73242d8a24ac0a22e30edd84f34a039063c234709721bb7c7eafef7e1f89c3cf"
+      },
+      {
+        "f": 180,
+        "i": 16,
+        "exact": true,
+        "sha": "d1010e8d7e231c31e8c6e6064716e00d5088dbe8f14d9b0042e2660d293e64f1"
+      },
+      {
+        "f": 540,
+        "i": 17,
+        "exact": true,
+        "sha": "4acf476f6664a6a37f47a893aa82bf2a3babe2074986c2d37e3aaa183fd56e12"
+      },
+      {
+        "f": 325,
+        "i": 18,
+        "exact": true,
+        "sha": "658db50bc49a2ab4fba8edff5f3a80b02d48af6f1a3355debd5c1428ba86e51d"
+      },
+      {
+        "f": 599,
+        "i": 19,
+        "exact": true,
+        "sha": "0d6493a29f3db54ab744c9e274cd2c5d34e9c2712fc1be69d710ed1dae871e10"
+      },
+      {
+        "f": 300,
+        "i": 20,
+        "exact": true,
+        "sha": "3ea3e9c7525b997f04face9142f09f9f9f8fa79ae0432900395a88f3fb5d0670"
+      },
+      {
+        "f": 419,
+        "i": 21,
+        "exact": true,
+        "sha": "65af67446c5247fe37fee2fbdab049c987e2adaee7f59b54f350d99e87db00de"
+      },
+      {
+        "f": 345,
+        "i": 22,
+        "exact": true,
+        "sha": "2f7924271f72da573a99fdf734c38db9a52c08c97548e982c0d7af9ed8b865ea"
+      },
+      {
+        "f": 360,
+        "i": 23,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 90,
+        "i": 24,
+        "exact": true,
+        "sha": "e0c19e9d5dde16820cdbf84738a1f575457265b2a16fb7c7f9274d8339902b7f"
+      },
+      {
+        "f": 59,
+        "i": 25,
+        "exact": true,
+        "sha": "88f9c5fca107bcf4a5ae13ba9e57b9c6beaf80dad3bb1e29b0a3b3536e1e4c3e"
+      },
+      {
+        "f": 150,
+        "i": 26,
+        "exact": true,
+        "sha": "e00d5ea6dd8ef8ac749ac8e61f01f2e39cf8cead4daa1b7e2aa4af6164bbe314"
+      },
+      {
+        "f": 510,
+        "i": 27,
+        "exact": true,
+        "sha": "2f20f763a19bf4e2d69ff33429df8398677a7627661b77c3b2ceddc41d906982"
+      },
+      {
+        "f": 120,
+        "i": 28,
+        "exact": true,
+        "sha": "e6375a453c83b2326cfc56dccad7e19e9539a3f3f7a456573843555b9bcda156"
+      },
+      {
+        "f": 299,
+        "i": 29,
+        "exact": true,
+        "sha": "1ee87fb875ae72772567f5a13b8062af5730b235708ea6604771b0b63dccb8f8"
+      },
+      {
+        "f": 390,
+        "i": 30,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 525,
+        "i": 31,
+        "exact": true,
+        "sha": "e4a704652edc24ed77ff2f8714ca8754eec283f631fcab5279189eb0f5045b2a"
+      },
+      {
+        "f": 119,
+        "i": 32,
+        "exact": true,
+        "sha": "757ccfd3a6851f5427230d0e121633c0ef6b6339ebe50704ccd97e294be29c38"
+      },
+      {
+        "f": 0,
+        "i": 33,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      },
+      {
+        "f": 450,
+        "i": 34,
+        "exact": true,
+        "sha": "24d935d203a36d177c1d7a74e260fa1853c811ffd32c6ea972c62fd876e5aa82"
+      },
+      {
+        "f": 332,
+        "i": 35,
+        "exact": true,
+        "sha": "6311b969bd6dc85170f1adcadae99c564f5265766c60b133113892f8b96d7295"
+      },
+      {
+        "f": 330,
+        "i": 36,
+        "exact": true,
+        "sha": "c3c7fe8f5b77c3a25289a7cdd7dc15576f13f545c543128597cfa22517b67efb"
+      },
+      {
+        "f": 210,
+        "i": 37,
+        "exact": true,
+        "sha": "5f7c9799a10b74f77aa9815c87f625c112b74e2de6acae508fed6a5915d958ff"
+      },
+      {
+        "f": 270,
+        "i": 38,
+        "exact": true,
+        "sha": "dfa1063df1a55a4bf1dda7d4557d7e0dcc46899e94df0b6c8cc583cda8eab013"
+      },
+      {
+        "f": 539,
+        "i": 39,
+        "exact": true,
+        "sha": "49ac6623c3b66918fecfa4e8696edd5afb67612d1f670b8a5b4b916ec47fec44"
+      },
+      {
+        "f": 390,
+        "i": 40,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 360,
+        "i": 41,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 0,
+        "i": 42,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "locked",
+    "start": 390,
+    "records": [
+      {
+        "f": 390,
+        "i": 0,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "locked",
+    "start": 0,
+    "records": [
+      {
+        "f": 0,
+        "i": 0,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "5862aa630fe04cd21fd7ca846380d2a02e039b61ff0c58006b4ea55c01a0b537"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": true,
+        "sha": "bb75bc8f5b7d7d8784236bda3ca3038812010d827c88671496a0f535695a8cac"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "quality",
+    "start": 360,
+    "records": [
+      {
+        "f": 360,
+        "i": 0,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 359,
+        "i": 4,
+        "exact": true,
+        "sha": "6082f11fcdc94ca9e2798e3412b7ed04f2615e00849169d18ac95be0980ae655"
+      },
+      {
+        "f": 570,
+        "i": 5,
+        "exact": true,
+        "sha": "65668f3cdd718ed7c81e97ed4f66c05ca1e9bf6567225f8016c3afe6713d940c"
+      },
+      {
+        "f": 327,
+        "i": 6,
+        "exact": true,
+        "sha": "881807911c7eadb8d1e224bf3d84259f37fd643ffd473f4ebf9ca084258989b5"
+      },
+      {
+        "f": 240,
+        "i": 7,
+        "exact": true,
+        "sha": "16d9b97ba79e9ad7be8cfb9d06e0ce265fcd031db7b5f148286123ab7859157b"
+      },
+      {
+        "f": 30,
+        "i": 8,
+        "exact": true,
+        "sha": "f7a7533a4d4991ec9e5d064ee97ea4a1ad5f9d6180f17a1e0b95f70e671d4659"
+      },
+      {
+        "f": 420,
+        "i": 9,
+        "exact": true,
+        "sha": "a0fa79fd8d083390c22e951cfdfc29509a9af1b181fe61da4605a4f3965d08ec"
+      },
+      {
+        "f": 480,
+        "i": 10,
+        "exact": true,
+        "sha": "a7c87435ee7ea6d40d30f3a3ff24034c73d5e93d845b9530b7120edd5d70661c"
+      },
+      {
+        "f": 322,
+        "i": 11,
+        "exact": true,
+        "sha": "6af3575644831a13b87d9f982713355b3d2049f2b3b07a0d6c823e2807b358d7"
+      },
+      {
+        "f": 479,
+        "i": 12,
+        "exact": true,
+        "sha": "d303a069a6dceb63e44a8f8633cc431f5c11b389644db816d99f68e960ed3b40"
+      },
+      {
+        "f": 239,
+        "i": 13,
+        "exact": true,
+        "sha": "bbfebf2177e0df8b263d10e9cbbd080b71d5f15f494e2f0163c4f72d0e387840"
+      },
+      {
+        "f": 60,
+        "i": 14,
+        "exact": true,
+        "sha": "994ec9a56cd0f88aa59a867ac52bcf09e1a9d33e0f9e6d774edaea4e5d07e11a"
+      },
+      {
+        "f": 179,
+        "i": 15,
+        "exact": true,
+        "sha": "cc153b7bdc292dece06d88b9b7742184e183131f81ffdaf09220d2487a365a32"
+      },
+      {
+        "f": 180,
+        "i": 16,
+        "exact": true,
+        "sha": "b2dc7d432f868a449a2f82635f8aacc64a173e8ab71b36fb0c4839ce8cef7d53"
+      },
+      {
+        "f": 540,
+        "i": 17,
+        "exact": true,
+        "sha": "4de97bf1c1751a7eac6da1b3b465ab4edb9a06273acdef0004f7dabe34b26171"
+      },
+      {
+        "f": 325,
+        "i": 18,
+        "exact": true,
+        "sha": "7f97e2cf1f8153d8c9e49544e6cc7ecd9e2f435c59f40b9c0aa9b094ef02b2e7"
+      },
+      {
+        "f": 599,
+        "i": 19,
+        "exact": true,
+        "sha": "2d986ab5b98e74a02853ec18fadb972e118a7ac83a56d0b9a88b17114263a54d"
+      },
+      {
+        "f": 300,
+        "i": 20,
+        "exact": true,
+        "sha": "4a18020a6a83047dec5f585b9deb346927cc531e67d14ee0e3f17225e5d34dd3"
+      },
+      {
+        "f": 419,
+        "i": 21,
+        "exact": false,
+        "sha": "96ef6a2c79cd7308c56a4f73b071b3017841c268fd7c0483d5dff38785723211"
+      },
+      {
+        "f": 345,
+        "i": 22,
+        "exact": true,
+        "sha": "8a06daeeaf61afe8552931107922eb45236b6e0b3039bd911e0ce779ec77d9de"
+      },
+      {
+        "f": 360,
+        "i": 23,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 90,
+        "i": 24,
+        "exact": true,
+        "sha": "938ab2c5e512a150f53b537711d2b51f5ae708d10fa6dd4f53a7772d85e48034"
+      },
+      {
+        "f": 59,
+        "i": 25,
+        "exact": true,
+        "sha": "31505bfd00944e1ca5a028ebbbd872dde7914901f49c28d06dd5143a93aab575"
+      },
+      {
+        "f": 150,
+        "i": 26,
+        "exact": true,
+        "sha": "78ab3ed1af74094f544a609a5913bd9cf074eabf7f93af10b584b1705c4c7da0"
+      },
+      {
+        "f": 510,
+        "i": 27,
+        "exact": true,
+        "sha": "72c03310ec895377f4c4cfd252f5178961d1931aa7d39c92e526623454feed95"
+      },
+      {
+        "f": 120,
+        "i": 28,
+        "exact": true,
+        "sha": "3f12bedc3889fbfff2cf5c8969fadf04475da25e0e478d718ea885bd8224cee6"
+      },
+      {
+        "f": 299,
+        "i": 29,
+        "exact": true,
+        "sha": "1cc53abfe7cd98fe710a46b9c075d8ff5c185c44d17dffca6d7a92441dd2debd"
+      },
+      {
+        "f": 390,
+        "i": 30,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 525,
+        "i": 31,
+        "exact": true,
+        "sha": "1ce22a61712cd5f47bdaab603f35646447c75794fc50b2853ece8a55c4b7a6af"
+      },
+      {
+        "f": 119,
+        "i": 32,
+        "exact": true,
+        "sha": "2f7b32283a905ce206a77d2ccc9d50b6d7de953179583e9d31d3a2a456064418"
+      },
+      {
+        "f": 0,
+        "i": 33,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 450,
+        "i": 34,
+        "exact": true,
+        "sha": "3e0f4c0c553eb0385bb6984ac53afcbd9ebcc0aced7e662a0c6a52d0a58db318"
+      },
+      {
+        "f": 332,
+        "i": 35,
+        "exact": true,
+        "sha": "28366ee74d5ae20e70e9cd24cc6f0421920dee05f6a3cf560581c5d21a8b178d"
+      },
+      {
+        "f": 330,
+        "i": 36,
+        "exact": true,
+        "sha": "d0e8c221c6bda4281bd305f90a61c6577a627886cc596d7a0ce3cae777b866da"
+      },
+      {
+        "f": 210,
+        "i": 37,
+        "exact": true,
+        "sha": "baaf88e089da59c836ce44223daccaf273c750d1124e80aad244c541db2089c3"
+      },
+      {
+        "f": 270,
+        "i": 38,
+        "exact": true,
+        "sha": "60c6bdc9f48b06cf65a20bcd6f72bbaa1eb565d58c0970a8844ceb12b88021d3"
+      },
+      {
+        "f": 539,
+        "i": 39,
+        "exact": true,
+        "sha": "764277f0859f26ab113b3de9954225fbc83ae9329e4d3e96a8b74205615e7f93"
+      },
+      {
+        "f": 390,
+        "i": 40,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 360,
+        "i": 41,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 0,
+        "i": 42,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "quality",
+    "start": 390,
+    "records": [
+      {
+        "f": 390,
+        "i": 0,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "mode": "quality",
+    "start": 0,
+    "records": [
+      {
+        "f": 0,
+        "i": 0,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 0,
+        "i": 1,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      },
+      {
+        "f": 360,
+        "i": 2,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 390,
+        "i": 3,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 390,
+        "i": 4,
+        "exact": true,
+        "sha": "e98578fa25962cc2bd193a7612210c38883bb0adc4c1a7a9f0340493754f89f5"
+      },
+      {
+        "f": 360,
+        "i": 5,
+        "exact": false,
+        "sha": "d9c5d3a117ec186e61f735496aeaf62f3332564c076c371a78370463c3cf5f56"
+      },
+      {
+        "f": 0,
+        "i": 6,
+        "exact": true,
+        "sha": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808"
+      }
+    ],
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  }
+]

@@ -1,3 +1,4 @@
+import {buildArms} from '../rig/grasp.mjs'
 import {grade,illuminate} from '../lighting/card.mjs'
 import {options} from '../profiles/options.mjs'
 import {paint} from '../character/draw.mjs'
@@ -15,6 +16,7 @@ export const opt=options()
 export function prepare(scene,T,world,M,particles,clouds,camera){
  const context={scene,T,world,M,particles,clouds,camera}
  const environment=landscape(context)
+ const arms=buildArms(T,scene),crate=world.getObjectByName('lift-prop')
  return {
   start(f,L,C,S){
     context.f=f
@@ -37,6 +39,8 @@ export function prepare(scene,T,world,M,particles,clouds,camera){
     a.key=JSON.stringify([id,outfit,opt.style,opt.bodyRigV2,o])
     a.draw=p=>paint(p.g,id,o,outfit,opt.style,pose)
    }
+   const carrier=list.find(a=>a.actor?.o.worldArms)
+   this.chains=arms.update(carrier,crate,W.weight)
    this.last=list
    return list
   },
@@ -46,7 +50,7 @@ export function prepare(scene,T,world,M,particles,clouds,camera){
    c.changed=c.key!==a.key
   },
   dispose(){
-   environment.dispose()
+   arms.dispose();environment.dispose()
    for(const c of window.probe.cards){
     for(const level of c.levels?.values()||[])level.tex.dispose()
     c.mesh.customDepthMaterial.dispose();c.mesh.userData.nd.dispose()

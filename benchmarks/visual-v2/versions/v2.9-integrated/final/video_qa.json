@@ -1,0 +1,150 @@
+{
+  "minute_twist_v2_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 6737 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.37572337962962965,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 15.265000000000327
+  },
+  "minute_twist_quality_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 6737 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.37572337962962965,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 16.32800000000043
+  },
+  "minute_twist_locked_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 6445 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.35966435185185186,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 18.75
+  },
+  "minute_twist_rc4_vs_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 13692 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.37355324074074076,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.37297453703703703,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 35.53099999999995
+  },
+  "minute_twist_v1_vs_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 12614 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3408082561728395,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.35619212962962965,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 33.78099999999995
+  },
+  "minute_twist_balanced_vs_quality_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 13706 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3742283950617284,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.37287808641975306,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 26.842999999999847
+  },
+  "minute_twist_final_slowmotion": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5265 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 300,
+    "first": 240,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3103298611111111,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 7.75
+  },
+  "prop_interaction_final": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5351 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 60,
+    "first": 480,
+    "seconds": 2.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3287037037037037,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 1.6089999999994689
+  }
+}

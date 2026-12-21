@@ -31,3 +31,6 @@ Dùng tên mới mỗi lần, ví dụ preview-03. Kết quả ghi vào versions
 - tools/run_benchmark.mjs ghép module trong bộ nhớ qua Playwright route nội bộ. Dùng trực tiếp vendor hiện hành. Không sinh bản sao Three.js. Chỉ đọc nguồn có tên xác định. Seed điều khiển bố trí và random của trang. Thời gian hệ thống chỉ dùng ghi ngày tạo manifest.
 - tools/make_sheet.py kiểm tra độ phân giải, độ sáng của 54 cặp ảnh và dàn trang. JPEG dùng chất lượng 0,96 theo render.mjs dòng 17. PNG lấy trực tiếp từ cùng canvas. Ảnh pose là canvas trong suốt 1200×2000. Các nhãn đặt ngoài hình.
 - Manifest ghi mã commit gốc, SHA-256 file đầu vào, cấu hình, danh sách frame, số actor, phiên bản, lỗi và SHA-256 đầu ra. Đường dẫn trong hashes tính từ repo, outputs tính từ thư mục phiên bản. Đây là manifest preview. Phần đo tải, full render, so sánh phiên bản và đánh giá toàn video nằm sau bước duyệt.
+## V2 Final Candidate
+
+Xem [hướng dẫn chạy và chuyển dự án](docs/VISUAL_ENGINE_V2.md) cùng [báo cáo nghiệm thu](docs/FINAL_RELEASE_REPORT.md). V1 vẫn là mặc định. Không chạy writer vào các thư mục RC4 và Final đã niêm phong. Dùng bản sao riêng khi tái tạo, giữ frame tham chiếu ngoài Git.

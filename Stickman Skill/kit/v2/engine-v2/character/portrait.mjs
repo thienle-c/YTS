@@ -9,13 +9,13 @@ export function portrait(g,id,o,suit,style){
  g.translate(300,273+(o.bob||0));g.rotate((o.headTilt||0)*.01745)
  const scale={A:.84,B:.92,C:1.06}[style]
  g.scale(scale*(suit.headWidth||[1,1.05,.94][id%3]),scale*(suit.headHeight||[1,.95,1.04][id%3]))
- for(const s of [-1,1])if(v.sin*s<.32 && v.side<.32)oval(148*s+v.sin*52,32,27,32,skin,9)
+ for(const s of [-1,1])if(v.side<.48){g.save();g.globalAlpha=Math.min(1,(.48-v.side)/.25);oval(148*s+v.sin*52,32,27,32,skin,9);g.restore()}
  const outline=(guard||suit.squareJaw)?'M-155 -38 Q-145 -158 0 -158 Q154 -158 156 -40 L146 81 Q140 158 56 162 L-58 162 Q-142 156 -148 80Z':'M-159 -5 C-162 -210 163 -210 159 -5 C159 96 88 161 1 161 C-93 161 -159 98 -159 -5Z'
  path(outline,skin,13)
  path('M-149 13 Q-116 166 76 132 Q-99 215 -149 13','#81354640',0)
  path('M-147 -70 Q-55 -30 140 -79 L146 -47 Q-14 -14 -147 -44Z','#82453444',0)
  if(v.cos>-.39){
- g.save();g.translate(101*v.sin,(o.headPitch||0)*1.1)
+ g.save();g.globalAlpha=Math.min(1,(v.cos+.39)*4);g.translate(101*v.sin,(o.headPitch||0)*1.1)
  for(const s of [-1,1])if(v.sin*s<.5)oval(s*84,69,26,10,'#df665348',0)
  if(o.facial){expression(g,o,v);g.restore()}else{
  const happy=['grin','smile','happy'].includes(o.expr),shock=o.expr==='shock'
@@ -35,8 +35,8 @@ export function portrait(g,id,o,suit,style){
  g.restore()
  }
  if(v.side>.61&&v.cos>-.35){
-   const n=v.sin*205
-   path('M'+(n*.82)+' 0 Q'+n+' 28 '+(n*.82)+' 42',skin,8)
+   const n=v.sin*205;g.save();g.globalAlpha=Math.min(1,(v.side-.61)*5,Math.max(0,(v.cos+.35)*5))
+   path('M'+(n*.82)+' 0 Q'+n+' 28 '+(n*.82)+' 42',skin,8);g.restore()
  }
  }
  const back=Math.max(0,Math.min(1,(-.02-v.cos)*2.85))
@@ -46,7 +46,7 @@ export function portrait(g,id,o,suit,style){
  }
  if(v.side>.24){
   g.save();g.globalAlpha=Math.min(1,(v.side-.24)*2.5)
-  const x=-side*(163-92*v.side**2)
+  const x=-side*(71+92*(v.cos<0?-v.cos:v.cos**2))
   oval(x,31,27,35,skin,8);oval(x,34,11,15,'#ae574e',0)
   if(!guard)path('M'+(x-30)+' -93 l50 4 -11 91 -32 -4Z',hair,6)
   g.restore()

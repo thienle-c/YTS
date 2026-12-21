@@ -1,0 +1,1702 @@
+[
+  {
+    "cpu": false,
+    "warm": false,
+    "f": 0,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "e4649bab519a88f3f6634ab47c1beb2315a930a786450548cf4fc01ccbf7688a",
+    "textures": [
+      {
+        "key": "5a9816c1f0d193831a24d683ee97c87a97aba191fb4b434af7eaf35fd1ab9743",
+        "canvas": "0260bc28154274b6af66cdff371b8c9b0ab67779c7321617a44921a22aba9e4d",
+        "settings": [
+          2000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "b38023302cfcf7f70584e53aa80b34aed60e636c1dab842c5a83b9e615ce713c",
+      "rtColor": "4091bb80b444f9ac6d83f364682d1d0d2a12b21c9260e1f051890cac52c43160",
+      "rtNd": "cd7f2ee7eb3b47db319910b7d2d60dc5c2a188bbacbc889f92cdd2ff8ccccd67",
+      "rtInk": "8d27d34b4bdd2c797d5bc4eee756edff1c986ce9fc04b9598f8597c069687ee3"
+    },
+    "data": "ad4ececf5d430407e14931c5a3a51821a3c41de1f9675aed1c9f3f4058ae3ff2",
+    "png": "12ce118f0b5bc49893b546b01d8d810bdd77ebaea114cbaaaf77f3ee087b2106",
+    "gl": 0,
+    "fonts": "loaded"
+  },
+  {
+    "cpu": false,
+    "warm": false,
+    "f": 360,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "d6f4fc820bceaed86b5bf378a1db8265a8d884eccd28107fa7ec750915976899",
+    "textures": [
+      {
+        "key": "773f2acd62341cd4be3f6c4ba081390fe6ee44f18c96fc834f220588326c8092",
+        "canvas": "6cb161457d9b5255aba9dc3cb897fb3326d7a0a3c73cc8cfa0aacad2beb4efe0",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "3789fef72253ead0f3e709b3eabf3f557cc401872dd9a1484c60ae54607bfc12",
+        "canvas": "4f0469e0c81de50ab2a15ea8a2fab59139308f56d9abd574c1a3027c7ab67a6b",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "b0d3babae9fa769adba93b074f7cfc817f5cdefa91e25ae2b70ff3abc5012bf6",
+        "canvas": "cd2d1101a5fbe6af3384c37ae3bf0cb52d0476dce20cecc514cbeabfa60805cd",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2fb824414b7e547425ea78debc0d1ca95f96f8a565bb785ed5049b81e998d810",
+        "canvas": "40d47a9e714cd29b1ba6b7839b6e71220f0af9637f735535bfe28dfa55098036",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fe1a4021c5a562ec606db65d3c737901db4d12ba0b713d99c0010e13540d089c",
+        "canvas": "083b677700bbd54252770c1db4ffce0f4b6be4e45a39b56234fdd4d9a8589969",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "c21d6f42fbae2971379e5cec716a90e811cee0b11bf81c06d9981f5000aa8b68",
+        "canvas": "6d90d3ffae4504e0cab753a03e4399bd7e5496fc136935cf5c1028832e6f8200",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "1a84b2d85bc3c3daba86f6c2b573c262b524eed1a28b2e9a65c3c8746b0d33cf",
+        "canvas": "696381e269693a04e149011968c6199f7e710bb50b8dae2b8182780f22591648",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "08d4e6a4584aadaf1c215567455a1ecc427037288071dd8193d8e47a6e28576f",
+        "canvas": "86991339ffa8645e1eaf58204515a0d745416f6bcad218d14dc1bd5ce5c802fd",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7532ae924a1e074ccf9083e26d0a433d7e0c339aebe7f4df5bb7a73d4aded3e5",
+        "canvas": "a9d98574f1c57ce362558678fb6da1b18d56a770bb53b714f715d8c0ce609777",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fe182246f03142330fe3675f846489e6914b138cd78081006ce02cbff0c43468",
+        "canvas": "67a63046b482967540f4c39cca8a5d9675652a6b71cf2084306dce08c665c2ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "510cb0142cf812794e6846c79cddbf8ebb284fa1e4d622d26767f6376166701b",
+        "canvas": "78de58de5bceecbce553de7923cb0934307ecafb8947a08fe494b363e52cacd7",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7c9ae573a2a6c2b96a8320ba499faf99e502729eef40ff86d756dbea29475ecb",
+        "canvas": "708e372ecf1b6e3b4498f055307c5838305e1232443e4d1f19d347181cb38caa",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2fcb596bb66bd0c897bd9abd7ef6756130868f03200d44c47c801421e4ee5130",
+        "canvas": "0fd0e52b64fc8cc090cee9950e674038e681c3e347ec2731cefe5603ac41c628",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "ff8292ea80b288cd60775b8204ad8ed0fc23f9610d5adaa6b23478b556e53bc6",
+        "canvas": "0832c8e734c55f68df73190ef5d0ccf4b48c53df87fdae5b0c20fd0abb4a7fa0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "15a24cbcd8a2d8b61533834114b8e91a24fa8eebac9e1eb2d70e55cebf3038c0",
+        "canvas": "5a3675761d0405badb18b69bb7942fe30c1774110937e149fd0e380ce3a1ae56",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "783decee5a68e1bd93be27f1c0070a982874b5cb4884bfc61a612b98e57f0ac3",
+        "canvas": "86c7cd240a7d4bebebd263b9d066a7b01a0bf883cdad6d7e8157575e33b16c6d",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "e387eba1f690a1dca8ef1ab01eb7825850305290f20344cd03a48732582c1345",
+        "canvas": "9c8fd7f465b98f6d5dc8dff8e411949fbf30492d8a18a579b9a65a62e1730249",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9c8ddfa1ae17219d8ee24885391b79f8e7c3ea73653bacd54b977e6a5e6c3e92",
+        "canvas": "9e5581363cf89cadc5619752a2c34765b1aae2518d99fe1e84d6d677f7171504",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "71361b8de2e4dcd499c1b2c32df2403d4268c400fa6698b38ce6d04bc35ff093",
+        "canvas": "adefdbaf1a862b25f584cfbc4bc9f1b7052ef7cb3497159838d3841ae74c0533",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "bd0b9abef1ee289ff5e810addb65b45d863ae488aa6e2b1cf5b6f48388e3f629",
+        "canvas": "a113f25873cd22055368386e4c8dc382f48d27160a09c1cd90a18e0845192cde",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "086bb2d2d6ff0f574e1bd1522480f2882b10bc128f8aa15a696114ca67b40587",
+        "canvas": "4532e8708ce31d32cb8f69b678c121b5e298d06ed79eba2a423b51da58e986eb",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "39c084946dcf42926e624c9127767dc636938f65e16a8392f599b54edbacbe0a",
+        "canvas": "acac0d838eac913e27a3dce415301ab89a0a676efa3abc7bddf30052f002e4c3",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "04378c5700436ecb15cad75ca9adda46ce290810e4ec6f211221043d671709fb",
+        "canvas": "8ed8fc512817430144278653cda09f882e0533c64388dcb7eb66b0f48c94058b",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "db0a1814c9ee334732cb69544a5fac2cb2ff23cc97ad04b5d6f9b86b9fafee69",
+        "canvas": "9bbfbbebb1d88e659ac05d564e77d6f8c0bac92bdca0ea8bfc0d28bf02741605",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7377f7b27aa3fe8d536bb2f8fc6f98f06d1aef147cde035bf4e33362a5ba6667",
+        "canvas": "c2c780a195ce703405160c4179322024294ad8763fd1c7e3417ec3c6ba8815d8",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9e0672b3942c9681bcdc79d25317b67f19b87a0c0fe383db15c764137ede27e9",
+        "canvas": "b02cd799f34bf88caa8ceca5e5fea1a651305cdcea9a11b8e3063feaa02b3658",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "1f1637e68d7de6edb8ac1ba491621fbf59f1e27b270a17ad53f1dee72c1bff76",
+        "canvas": "d001f5700c7cd21b703ffc0833e9bd919809e5dcbf8176d0edd9f690ad00d8cf",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "01d978ad16d485b620ced8e9246219aa9d5d2263bd5f395abdf7ec5097719a67",
+        "canvas": "88fe2749769be101d1d540f2e3aa8e84e73bdf6aa07087996a05c356cec83afa",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "0c60a025aac31f0239672e1d08eba2d21e09caa16e8e8d0f5c6c578763ebf997",
+        "canvas": "547341f5a17a205475d40dd80a826474a3eeeada91d6c55b25a84975ba9bccff",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "f4b44b67550acb023f0b61dd1ea7350e6fb07687f04c135bf0efa4ac6962c45c",
+        "canvas": "7eeb319c8602cfb11726b1c05748a44154cad38705b7f97a1231380635754fac",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "d054929427d3f3ee84bbea5266c1115502052acfd235fe3ffcc0e1d19bcb6a60",
+      "rtColor": "9b71470a1d2d55ca30a64c6b3e524c3210ec2b22e1b0127ae6b6b3f5cd54aa02",
+      "rtNd": "63edd32638c6bfbd2a7c22522f09d3fadcd7031224dfdb8c23c60644db7dce8c",
+      "rtInk": "91ebf8338dc3c3c4492fcbdfe244651e65b67ab6007f65a9aa705a2d42588283"
+    },
+    "data": "86ee91945d8aeb9f176490e1682a83f0bef54dadc805ea785ccd999190199a0d",
+    "png": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240",
+    "gl": 0,
+    "fonts": "loaded"
+  },
+  {
+    "cpu": false,
+    "warm": false,
+    "f": 390,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "baac44a008ddaacecfc8ac3ec98b16256e5d46082dce40642433639c4a80503e",
+    "textures": [
+      {
+        "key": "3e2817c7795411614a51996aeacb80f01a372129a235b194641aef26244396e7",
+        "canvas": "bef2b7fb927d07ca7f3819341032cf2871700bdfb555dfeded45135a1174c586",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "78578e2fc3215f19765af3b7a473b554c094d0e673cd7de8279bbefa13c3534d",
+        "canvas": "9a8a5cfef1a8b6cf846bc586748b5a5b32c16dea02e443336b782b037f13a9e0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9768b181ccf28e30d91664f8d5a93f53aadb15f373ef9549a5563eb37f928369",
+        "canvas": "c0e0937a8a2db38e1ffc31f8aecb844718b20a902e78dcdd825614d286186cb0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fd89143350901bf7a10079e338176c7486a630751290a4a37d81c1f0e707e0e6",
+        "canvas": "fbeb585edc42e251ef04de76bd1f08cfa37df418e8980afefc188105bbe2fb4a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "18deec2a6e3ecddbb14bc1640999330640e5ab4e56f246fd2a606c1ebddf8c60",
+        "canvas": "fdff985020abaf3866a92708112cb9f756e4bcb47aae18f2a2839d9e6c441289",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "c0a93955da8f0a5bbad1bae8af5e76594452fde7a5c109f7923d15bd02a29b7f",
+        "canvas": "74fd7ff40339ac2ccb33ad88a6c615061fcfe2f71dff87e5e8f2a1e3335075ad",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4e22bb0f839b2fe054d8531f6ae528c68e96f7b5b87b2078251bb53f058b8783",
+        "canvas": "02cfb82d1eecda8d37944cd22cabfebff0d1a668c5d2914380675d9893f0fd68",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "59b04f78682f3a74259d9122f38597c8b7289ebdbdd0f7f8785a4cb6cc4f05e8",
+        "canvas": "f5920766fe54029da3b8767a0140d395e194d28d305f7233bc01ba4ef27bcb8c",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "5507ab5c47a303fecddc07acf3a619c85de5d89de806d66a600df2aa618a92f0",
+        "canvas": "5b5897b356cfcd3ec254b1637aa2f0d687f117db5ba7c5aacff3e5e64cedfe88",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "352214f6a55873b718f37baf4bfca6384c2a5ab97a9233239ffe2e7a11d42941",
+        "canvas": "3d3e60ef153010b5e7af831a27a17030622cf95c274ce91c50e0c185be656b41",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "a08a2900afba30306924b5741b15772320517c7c8b44e2eaac044818fe8ffb2d",
+        "canvas": "389bce213b690c763c807456281b79c38b5447b87e0418566c283bfed6a2de77",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "94cdedb905b6420adaf09825b267965c46e3779e4c821de6315749efc61d6143",
+        "canvas": "c347dec3d08191d3f9c2434907815c77461a8ceae6c8710a934417628013a044",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "a21af19c5d71644f584f88eb84b414abfd63dbec20944a06f90422122c23758a",
+        "canvas": "7fcf70c9df103ca99edea26fe203a7ad217704247d467638245db3d4d14117ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "ab3d9464c8fd90fff04d163e5b7cdbc9a50d7a1e2aaf2c56534a29812505702c",
+        "canvas": "344c128f8200f659e306b4d5dedc088f8b1f8a319b1e2b92eba76a702830fbb5",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "79a7bcab548a0b02e20d418e404736bdf973d324a8f53f97bb5e23f4bdc386f2",
+        "canvas": "75f9e781a218ea3729a3264e1d97de14b5ad1f15ed669c380a15caa8c3980433",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "53c7f9013d5f4f1eedd033218317bc7081def0f4964c123746f6fbb014787a46",
+        "canvas": "12ea3ce7231e5e751733eb5d3607fb255bd2b9994a2b58cea17589576bfe8d66",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4165582b5bf888eda3b999a6153584df1439b755c231ffe457ed88c3afbd0898",
+        "canvas": "8d61a9e5f3181ffa9eb5fec8763de32fd301194295b449737f20a76bacad5a3a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4b9ed6ebcb95995cd77dcbcda4c89c14428fcac020c4dbb2442b5d2ad0d584d6",
+        "canvas": "cebc2de8a08e76b56061d497c6cc20094c715aac5ed87c5beae494c155d629e6",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "11a2c4c96c1d1ce043bddfd4e7926cfb3e9abbd09db68f3ca871df07af6c9a75",
+        "canvas": "d45baf1b7ae5cc2eaa566de62d3b6d98b05b97b9778e2a3f5b1bde7d93b0fd4d",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "351f53a404958efc347d4c442d71b5d7f82b1906f276b3cd9b7a8b8d4df8bb91",
+        "canvas": "f8e1d086b28befa40fdfe2221e161f37f12b667d2230a7cbe76bff45a02771ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2725c2511dfe8cf6b0df2a691a70313c7efb59e6511a6354a7ea6c25a1ea2681",
+        "canvas": "6fb4184c62daa0982fe788e249ed54cb7e8f85d183a31148bf3d6ba355187d90",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "f097a40479e627547aa1ecc0bf49dafd15678b4c1363e58dcd023e3560866860",
+        "canvas": "af1381d5344aaca8c7bdd028012b0ce1d4b19964317136031d2fa3b413f7577e",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2d757956175d6390e50537e56ecbd5686e401746f644c1b9db62dbc5f143f186",
+        "canvas": "3ec5d48d421eee67c478d101e83915d5dbfe861e2d61b106ecd9a5d119d2d4ca",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "bf8661090726eca100fc85047652c116e3a1d4438982ae3b36b849aa868bfbf1",
+        "canvas": "5e2dc6dbcc891df8a15c0451f55da41abf43cc95c2e697b5bdd89d9a4bbfc6b2",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "89b0d18d5e328cb9f73c4157a123351d3f3311ed3422b52624a19e9b79770a2a",
+        "canvas": "11b577ef13598af5d5390b123438ac3896e0dd89d988a2d95c43892b2dfa13c1",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "45e06a81db4404d71a6cd7829b410ed2bfe7f6eb4227d0318a1454691ee0e007",
+        "canvas": "b96591885249da5394cb7be6762e54ebd7fbf6e5d6955f1923b336b81889d84b",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "0d36cad84f93928cf8273f4de731beb6b8036629353c2f96715fbcea6517d075",
+        "canvas": "31b0c3c174267dcca837afac02a9bab61c6ddac4e594a87ca62eeda768a681cf",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "180547d2bf1efab3941ea8949c09ca75ffcc7623cb7b2f793a01d99add35082c",
+        "canvas": "cd99c16df6aa0074de71aece8612867fbfb3b06f20de17246cd9dcbf48b7c10a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "93731c2dbe4e80b6d2813b09f69e4fa63baad9c4e80a0fa4007df3e80b30b48a",
+        "canvas": "8f39d3f0e0a29d7308252dc7a91864f81581a620b8838139588a6c521beeb4b0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2967ca1015d496b87733b46dfedcc43a2cb20ea543af6a699f0045d297aa3124",
+        "canvas": "450b2b96a680215b1076fdcfc732a40f713369704a2177d112dc4bc85f3c2635",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "b4cb6403c27864ebae6c9a49974a6232be69966c07d02624b2bcab505d6fb31f",
+      "rtColor": "951b5db1d8c8ceb1fd4f65b34c2e8d38fa050ef02061fd8905d6ead2e009d5c4",
+      "rtNd": "571d659c65675f0a2f49d0d0f52a7cfb99c01a3f520db2c3f7cb358ae2851c58",
+      "rtInk": "05b571add2d55f8812b0fac226da020c8e94e994cdf8ad1e8a83ac106dd82e3d"
+    },
+    "data": "769e01e126cc39626c73da5d6b9a8a4aead2f86d85a5a75a0f635149d7012eea",
+    "png": "e847b87ef88e97974a47aaf587770ed80486cc78a5e1ec4a891c3b74a4083f8f",
+    "gl": 0,
+    "fonts": "loaded"
+  },
+  {
+    "cpu": false,
+    "warm": true,
+    "f": 0,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "e4649bab519a88f3f6634ab47c1beb2315a930a786450548cf4fc01ccbf7688a",
+    "textures": [
+      {
+        "key": "5a9816c1f0d193831a24d683ee97c87a97aba191fb4b434af7eaf35fd1ab9743",
+        "canvas": "0260bc28154274b6af66cdff371b8c9b0ab67779c7321617a44921a22aba9e4d",
+        "settings": [
+          2000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "7d43a948dee0553aa2bbedcada95a89136d646a4db18e305b30cfcc0105d468c",
+      "rtColor": "2a7d6e65c81aad6024928e0c8ab9f8608934f6472dedd1b30e09ea693d8d775d",
+      "rtNd": "cd7f2ee7eb3b47db319910b7d2d60dc5c2a188bbacbc889f92cdd2ff8ccccd67",
+      "rtInk": "ef90e56f06862da434faf74ca24a2f59462cc8ec055b6e222a7017097ec5eec9"
+    },
+    "data": "595a1c8ffa9dcfb93f1a82e7efbe49ea6c085195c86ecb5fc933dbefc6131952",
+    "png": "b17f729e13e108d45409a3d21d26f40e8ebd017fa6cf649b4fe73472df01d808",
+    "gl": 0,
+    "fonts": "loaded"
+  },
+  {
+    "cpu": false,
+    "warm": true,
+    "f": 360,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "d6f4fc820bceaed86b5bf378a1db8265a8d884eccd28107fa7ec750915976899",
+    "textures": [
+      {
+        "key": "773f2acd62341cd4be3f6c4ba081390fe6ee44f18c96fc834f220588326c8092",
+        "canvas": "6cb161457d9b5255aba9dc3cb897fb3326d7a0a3c73cc8cfa0aacad2beb4efe0",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "3789fef72253ead0f3e709b3eabf3f557cc401872dd9a1484c60ae54607bfc12",
+        "canvas": "4f0469e0c81de50ab2a15ea8a2fab59139308f56d9abd574c1a3027c7ab67a6b",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "b0d3babae9fa769adba93b074f7cfc817f5cdefa91e25ae2b70ff3abc5012bf6",
+        "canvas": "cd2d1101a5fbe6af3384c37ae3bf0cb52d0476dce20cecc514cbeabfa60805cd",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2fb824414b7e547425ea78debc0d1ca95f96f8a565bb785ed5049b81e998d810",
+        "canvas": "40d47a9e714cd29b1ba6b7839b6e71220f0af9637f735535bfe28dfa55098036",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fe1a4021c5a562ec606db65d3c737901db4d12ba0b713d99c0010e13540d089c",
+        "canvas": "083b677700bbd54252770c1db4ffce0f4b6be4e45a39b56234fdd4d9a8589969",
+        "settings": [
+          1000,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "c21d6f42fbae2971379e5cec716a90e811cee0b11bf81c06d9981f5000aa8b68",
+        "canvas": "6d90d3ffae4504e0cab753a03e4399bd7e5496fc136935cf5c1028832e6f8200",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "1a84b2d85bc3c3daba86f6c2b573c262b524eed1a28b2e9a65c3c8746b0d33cf",
+        "canvas": "696381e269693a04e149011968c6199f7e710bb50b8dae2b8182780f22591648",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "08d4e6a4584aadaf1c215567455a1ecc427037288071dd8193d8e47a6e28576f",
+        "canvas": "86991339ffa8645e1eaf58204515a0d745416f6bcad218d14dc1bd5ce5c802fd",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7532ae924a1e074ccf9083e26d0a433d7e0c339aebe7f4df5bb7a73d4aded3e5",
+        "canvas": "a9d98574f1c57ce362558678fb6da1b18d56a770bb53b714f715d8c0ce609777",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fe182246f03142330fe3675f846489e6914b138cd78081006ce02cbff0c43468",
+        "canvas": "67a63046b482967540f4c39cca8a5d9675652a6b71cf2084306dce08c665c2ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "510cb0142cf812794e6846c79cddbf8ebb284fa1e4d622d26767f6376166701b",
+        "canvas": "78de58de5bceecbce553de7923cb0934307ecafb8947a08fe494b363e52cacd7",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7c9ae573a2a6c2b96a8320ba499faf99e502729eef40ff86d756dbea29475ecb",
+        "canvas": "708e372ecf1b6e3b4498f055307c5838305e1232443e4d1f19d347181cb38caa",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2fcb596bb66bd0c897bd9abd7ef6756130868f03200d44c47c801421e4ee5130",
+        "canvas": "0fd0e52b64fc8cc090cee9950e674038e681c3e347ec2731cefe5603ac41c628",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "ff8292ea80b288cd60775b8204ad8ed0fc23f9610d5adaa6b23478b556e53bc6",
+        "canvas": "0832c8e734c55f68df73190ef5d0ccf4b48c53df87fdae5b0c20fd0abb4a7fa0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "15a24cbcd8a2d8b61533834114b8e91a24fa8eebac9e1eb2d70e55cebf3038c0",
+        "canvas": "5a3675761d0405badb18b69bb7942fe30c1774110937e149fd0e380ce3a1ae56",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "783decee5a68e1bd93be27f1c0070a982874b5cb4884bfc61a612b98e57f0ac3",
+        "canvas": "86c7cd240a7d4bebebd263b9d066a7b01a0bf883cdad6d7e8157575e33b16c6d",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "e387eba1f690a1dca8ef1ab01eb7825850305290f20344cd03a48732582c1345",
+        "canvas": "9c8fd7f465b98f6d5dc8dff8e411949fbf30492d8a18a579b9a65a62e1730249",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9c8ddfa1ae17219d8ee24885391b79f8e7c3ea73653bacd54b977e6a5e6c3e92",
+        "canvas": "9e5581363cf89cadc5619752a2c34765b1aae2518d99fe1e84d6d677f7171504",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "71361b8de2e4dcd499c1b2c32df2403d4268c400fa6698b38ce6d04bc35ff093",
+        "canvas": "adefdbaf1a862b25f584cfbc4bc9f1b7052ef7cb3497159838d3841ae74c0533",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "bd0b9abef1ee289ff5e810addb65b45d863ae488aa6e2b1cf5b6f48388e3f629",
+        "canvas": "a113f25873cd22055368386e4c8dc382f48d27160a09c1cd90a18e0845192cde",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "086bb2d2d6ff0f574e1bd1522480f2882b10bc128f8aa15a696114ca67b40587",
+        "canvas": "4532e8708ce31d32cb8f69b678c121b5e298d06ed79eba2a423b51da58e986eb",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "39c084946dcf42926e624c9127767dc636938f65e16a8392f599b54edbacbe0a",
+        "canvas": "acac0d838eac913e27a3dce415301ab89a0a676efa3abc7bddf30052f002e4c3",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "04378c5700436ecb15cad75ca9adda46ce290810e4ec6f211221043d671709fb",
+        "canvas": "8ed8fc512817430144278653cda09f882e0533c64388dcb7eb66b0f48c94058b",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "db0a1814c9ee334732cb69544a5fac2cb2ff23cc97ad04b5d6f9b86b9fafee69",
+        "canvas": "9bbfbbebb1d88e659ac05d564e77d6f8c0bac92bdca0ea8bfc0d28bf02741605",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "7377f7b27aa3fe8d536bb2f8fc6f98f06d1aef147cde035bf4e33362a5ba6667",
+        "canvas": "c2c780a195ce703405160c4179322024294ad8763fd1c7e3417ec3c6ba8815d8",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9e0672b3942c9681bcdc79d25317b67f19b87a0c0fe383db15c764137ede27e9",
+        "canvas": "b02cd799f34bf88caa8ceca5e5fea1a651305cdcea9a11b8e3063feaa02b3658",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "1f1637e68d7de6edb8ac1ba491621fbf59f1e27b270a17ad53f1dee72c1bff76",
+        "canvas": "d001f5700c7cd21b703ffc0833e9bd919809e5dcbf8176d0edd9f690ad00d8cf",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "01d978ad16d485b620ced8e9246219aa9d5d2263bd5f395abdf7ec5097719a67",
+        "canvas": "88fe2749769be101d1d540f2e3aa8e84e73bdf6aa07087996a05c356cec83afa",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "0c60a025aac31f0239672e1d08eba2d21e09caa16e8e8d0f5c6c578763ebf997",
+        "canvas": "547341f5a17a205475d40dd80a826474a3eeeada91d6c55b25a84975ba9bccff",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "f4b44b67550acb023f0b61dd1ea7350e6fb07687f04c135bf0efa4ac6962c45c",
+        "canvas": "7eeb319c8602cfb11726b1c05748a44154cad38705b7f97a1231380635754fac",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "66876a50025575587a984690aa1fdd13e788c57abecd8c97fece0d81ef5913e2",
+      "rtColor": "4ff14644d1c8d4f35a00590106e33e9bafce0cb82c90be5adb09a69f3dfe0619",
+      "rtNd": "63edd32638c6bfbd2a7c22522f09d3fadcd7031224dfdb8c23c60644db7dce8c",
+      "rtInk": "394cb4c6323f6e3878ed96f9ea6aa4672f787bca1f6f546f19975b2b580f066d"
+    },
+    "data": "86ee91945d8aeb9f176490e1682a83f0bef54dadc805ea785ccd999190199a0d",
+    "png": "7a4d867dc52785aa3d4e6c446773a9e9b610608f89a44a39e3e48fea10802240",
+    "gl": 0,
+    "fonts": "loaded"
+  },
+  {
+    "cpu": false,
+    "warm": true,
+    "f": 390,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "order": "baac44a008ddaacecfc8ac3ec98b16256e5d46082dce40642433639c4a80503e",
+    "textures": [
+      {
+        "key": "3e2817c7795411614a51996aeacb80f01a372129a235b194641aef26244396e7",
+        "canvas": "bef2b7fb927d07ca7f3819341032cf2871700bdfb555dfeded45135a1174c586",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "78578e2fc3215f19765af3b7a473b554c094d0e673cd7de8279bbefa13c3534d",
+        "canvas": "9a8a5cfef1a8b6cf846bc586748b5a5b32c16dea02e443336b782b037f13a9e0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "9768b181ccf28e30d91664f8d5a93f53aadb15f373ef9549a5563eb37f928369",
+        "canvas": "c0e0937a8a2db38e1ffc31f8aecb844718b20a902e78dcdd825614d286186cb0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "fd89143350901bf7a10079e338176c7486a630751290a4a37d81c1f0e707e0e6",
+        "canvas": "fbeb585edc42e251ef04de76bd1f08cfa37df418e8980afefc188105bbe2fb4a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "18deec2a6e3ecddbb14bc1640999330640e5ab4e56f246fd2a606c1ebddf8c60",
+        "canvas": "fdff985020abaf3866a92708112cb9f756e4bcb47aae18f2a2839d9e6c441289",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "c0a93955da8f0a5bbad1bae8af5e76594452fde7a5c109f7923d15bd02a29b7f",
+        "canvas": "74fd7ff40339ac2ccb33ad88a6c615061fcfe2f71dff87e5e8f2a1e3335075ad",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4e22bb0f839b2fe054d8531f6ae528c68e96f7b5b87b2078251bb53f058b8783",
+        "canvas": "02cfb82d1eecda8d37944cd22cabfebff0d1a668c5d2914380675d9893f0fd68",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "59b04f78682f3a74259d9122f38597c8b7289ebdbdd0f7f8785a4cb6cc4f05e8",
+        "canvas": "f5920766fe54029da3b8767a0140d395e194d28d305f7233bc01ba4ef27bcb8c",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "5507ab5c47a303fecddc07acf3a619c85de5d89de806d66a600df2aa618a92f0",
+        "canvas": "5b5897b356cfcd3ec254b1637aa2f0d687f117db5ba7c5aacff3e5e64cedfe88",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "352214f6a55873b718f37baf4bfca6384c2a5ab97a9233239ffe2e7a11d42941",
+        "canvas": "3d3e60ef153010b5e7af831a27a17030622cf95c274ce91c50e0c185be656b41",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "a08a2900afba30306924b5741b15772320517c7c8b44e2eaac044818fe8ffb2d",
+        "canvas": "389bce213b690c763c807456281b79c38b5447b87e0418566c283bfed6a2de77",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "94cdedb905b6420adaf09825b267965c46e3779e4c821de6315749efc61d6143",
+        "canvas": "c347dec3d08191d3f9c2434907815c77461a8ceae6c8710a934417628013a044",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "a21af19c5d71644f584f88eb84b414abfd63dbec20944a06f90422122c23758a",
+        "canvas": "7fcf70c9df103ca99edea26fe203a7ad217704247d467638245db3d4d14117ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "ab3d9464c8fd90fff04d163e5b7cdbc9a50d7a1e2aaf2c56534a29812505702c",
+        "canvas": "344c128f8200f659e306b4d5dedc088f8b1f8a319b1e2b92eba76a702830fbb5",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "79a7bcab548a0b02e20d418e404736bdf973d324a8f53f97bb5e23f4bdc386f2",
+        "canvas": "75f9e781a218ea3729a3264e1d97de14b5ad1f15ed669c380a15caa8c3980433",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "53c7f9013d5f4f1eedd033218317bc7081def0f4964c123746f6fbb014787a46",
+        "canvas": "12ea3ce7231e5e751733eb5d3607fb255bd2b9994a2b58cea17589576bfe8d66",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4165582b5bf888eda3b999a6153584df1439b755c231ffe457ed88c3afbd0898",
+        "canvas": "8d61a9e5f3181ffa9eb5fec8763de32fd301194295b449737f20a76bacad5a3a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "4b9ed6ebcb95995cd77dcbcda4c89c14428fcac020c4dbb2442b5d2ad0d584d6",
+        "canvas": "cebc2de8a08e76b56061d497c6cc20094c715aac5ed87c5beae494c155d629e6",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "11a2c4c96c1d1ce043bddfd4e7926cfb3e9abbd09db68f3ca871df07af6c9a75",
+        "canvas": "d45baf1b7ae5cc2eaa566de62d3b6d98b05b97b9778e2a3f5b1bde7d93b0fd4d",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "351f53a404958efc347d4c442d71b5d7f82b1906f276b3cd9b7a8b8d4df8bb91",
+        "canvas": "f8e1d086b28befa40fdfe2221e161f37f12b667d2230a7cbe76bff45a02771ae",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2725c2511dfe8cf6b0df2a691a70313c7efb59e6511a6354a7ea6c25a1ea2681",
+        "canvas": "6fb4184c62daa0982fe788e249ed54cb7e8f85d183a31148bf3d6ba355187d90",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "f097a40479e627547aa1ecc0bf49dafd15678b4c1363e58dcd023e3560866860",
+        "canvas": "af1381d5344aaca8c7bdd028012b0ce1d4b19964317136031d2fa3b413f7577e",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2d757956175d6390e50537e56ecbd5686e401746f644c1b9db62dbc5f143f186",
+        "canvas": "3ec5d48d421eee67c478d101e83915d5dbfe861e2d61b106ecd9a5d119d2d4ca",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "bf8661090726eca100fc85047652c116e3a1d4438982ae3b36b849aa868bfbf1",
+        "canvas": "5e2dc6dbcc891df8a15c0451f55da41abf43cc95c2e697b5bdd89d9a4bbfc6b2",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "89b0d18d5e328cb9f73c4157a123351d3f3311ed3422b52624a19e9b79770a2a",
+        "canvas": "11b577ef13598af5d5390b123438ac3896e0dd89d988a2d95c43892b2dfa13c1",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "45e06a81db4404d71a6cd7829b410ed2bfe7f6eb4227d0318a1454691ee0e007",
+        "canvas": "b96591885249da5394cb7be6762e54ebd7fbf6e5d6955f1923b336b81889d84b",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "0d36cad84f93928cf8273f4de731beb6b8036629353c2f96715fbcea6517d075",
+        "canvas": "31b0c3c174267dcca837afac02a9bab61c6ddac4e594a87ca62eeda768a681cf",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "180547d2bf1efab3941ea8949c09ca75ffcc7623cb7b2f793a01d99add35082c",
+        "canvas": "cd99c16df6aa0074de71aece8612867fbfb3b06f20de17246cd9dcbf48b7c10a",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "93731c2dbe4e80b6d2813b09f69e4fa63baad9c4e80a0fa4007df3e80b30b48a",
+        "canvas": "8f39d3f0e0a29d7308252dc7a91864f81581a620b8838139588a6c521beeb4b0",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      },
+      {
+        "key": "2967ca1015d496b87733b46dfedcc43a2cb20ea543af6a699f0045d297aa3124",
+        "canvas": "450b2b96a680215b1076fdcfc732a40f713369704a2177d112dc4bc85f3c2635",
+        "settings": [
+          500,
+          1008,
+          1006,
+          true,
+          "srgb",
+          false,
+          true
+        ]
+      }
+    ],
+    "stages": {
+      "shadow": "b4cb6403c27864ebae6c9a49974a6232be69966c07d02624b2bcab505d6fb31f",
+      "rtColor": "951b5db1d8c8ceb1fd4f65b34c2e8d38fa050ef02061fd8905d6ead2e009d5c4",
+      "rtNd": "571d659c65675f0a2f49d0d0f52a7cfb99c01a3f520db2c3f7cb358ae2851c58",
+      "rtInk": "05b571add2d55f8812b0fac226da020c8e94e994cdf8ad1e8a83ac106dd82e3d"
+    },
+    "data": "769e01e126cc39626c73da5d6b9a8a4aead2f86d85a5a75a0f635149d7012eea",
+    "png": "e847b87ef88e97974a47aaf587770ed80486cc78a5e1ec4a891c3b74a4083f8f",
+    "gl": 0,
+    "fonts": "loaded"
+  }
+]
