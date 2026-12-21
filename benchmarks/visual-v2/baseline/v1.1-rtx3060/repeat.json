@@ -1,0 +1,554 @@
+{
+  "env": {
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "vendor": "0x10de",
+      "device": "0x2520",
+      "luid": "0,68096",
+      "counter": "0x00000000_0x00010A00",
+      "dedicated_mib": 5994
+    },
+    "host": "THIENui",
+    "ram": 16948453376,
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "threads": 12,
+    "node": "v24.13.0",
+    "python": "Python 3.11.9",
+    "commit": "6097814157fa7cc7c0574bdada78471140e82037",
+    "smi": "NVIDIA GeForce RTX 3060 Laptop GPU, 621.24, 6144 MiB, 5598 MiB",
+    "playwright": "1.66.1",
+    "started": "2026-12-21T15:49:33.888Z",
+    "argv": [],
+    "source": {
+      "benchmarks/visual-v2/config/benchmark.json": "d3c665fa4fce0cbb90f7243916eb35d794e5ddb028fdad175cc1ad905b42f4b7",
+      "benchmarks/visual-v2/config/shots.json": "1e1f125f5d8a819a73eb8ff8a08179993fa85667e5cbc9576e69dc6c89c9b9b8",
+      "Stickman Skill/kit/engine/main.js": "d1c4fe32f6aa245e7334e6ac014a32fbda055cbdba4684a494bfb7b1c5adc134",
+      "Stickman Skill/kit/engine/roman.js": "4b4444a4242c4655e5aa6bd757c23e679d20dcd37f93f5614c62eef36305fbbb",
+      "benchmarks/visual-v2/web/presets.js": "cd2406288566c50fd4a843579718d55d4620b2966e5a608b0fa23bfe1db61a96",
+      "Stickman Skill/kit/engine/index.html": "1f0bf31a7ac6b8768d308e076b0f08bbd2135287b535cf3a535c786c0c06812b",
+      "Stickman Skill/kit/engine/motion.js": "d895b4d0531fbd1126596e8a558801660edab305c7bfd2d0544dcb64c4e4ffcd",
+      "Stickman Skill/kit/engine/paint.js": "90b342fc03a632aa192dc98debf2bcc2d6f8e33f5d3ffc2093360c1a90d65a71",
+      "Stickman Skill/kit/vendor/three.module.js": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+      "Stickman Skill/kit/vendor/toon.ts": "ed6823daad4cc5cdb88a7215502af545fe621efc18d58ea175f7464cc02fd725",
+      "benchmarks/visual-v2/web/story.js": "5a3c921d7e903b508aaf5b487a4f93e8bfdf31b956c4a8d80e0dcf7cf2cb2746",
+      "benchmarks/visual-v2/web/benchmark.js": "8ed49605e3b5186aa00addad7c9512f8466386ff882f75e579f1600b6b632da3",
+      "benchmarks/visual-v2/tools/fixture.mjs": "5a737c3111b5e080db474bb1aa5b4a1f94f22fb29e74dde23e93b34a102a7b98"
+    },
+    "generated": "13fb469f20f11022e610a7ac09f215b19ddd0341bfe291145a5fbc5602067dd4",
+    "chrome": "159.0.8154.108",
+    "args": [
+      "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "--disable-field-trial-config",
+      "--disable-background-networking",
+      "--disable-background-timer-throttling",
+      "--disable-backgrounding-occluded-windows",
+      "--disable-back-forward-cache",
+      "--disable-breakpad",
+      "--disable-component-extensions-with-background-pages",
+      "--disable-component-update",
+      "--no-default-browser-check",
+      "--disable-default-apps",
+      "--disable-dev-shm-usage",
+      "--disable-edgeupdater",
+      "--disable-extensions",
+      "--disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion",
+      "--enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies",
+      "--allow-pre-commit-input",
+      "--disable-prompt-on-repost",
+      "--disable-renderer-backgrounding",
+      "--disable-updater-scheduler",
+      "--force-color-profile=srgb",
+      "--metrics-recording-only",
+      "--optimization-guide-performance-class=8",
+      "--no-first-run",
+      "--password-store=basic",
+      "--use-mock-keychain",
+      "--no-service-autorun",
+      "--disable-search-engine-choice-screen",
+      "--edge-skip-compat-layer-relaunch",
+      "--disable-stack-profiler",
+      "--disable-infobars",
+      "--disable-sync",
+      "--do-not-de-elevate",
+      "--headless",
+      "--hide-scrollbars",
+      "--mute-audio",
+      "--blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4",
+      "--enable-automation",
+      "--ignore-gpu-blocklist",
+      "--enable-webgl",
+      "--enable-gpu-rasterization",
+      "--use-angle=d3d11",
+      "--use-adapter-luid=0,68096",
+      "--user-data-dir=C:\\Users\\thien\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-X64uF3",
+      "--remote-debugging-pipe",
+      "--no-startup-window",
+      "--noerrdialogs",
+      "--flag-switches-begin",
+      "--flag-switches-end"
+    ],
+    "webgl": {
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      },
+      "three": "160",
+      "width": 1080,
+      "height": 1920,
+      "samples": 4,
+      "shadowMap": 2,
+      "timer": true
+    },
+    "processes": [
+      {
+        "type": "browser",
+        "id": 16160,
+        "cpuTime": 1.559132
+      },
+      {
+        "type": "renderer",
+        "id": 9908,
+        "cpuTime": 0.047603
+      },
+      {
+        "type": "renderer",
+        "id": 17320,
+        "cpuTime": 0.221196
+      },
+      {
+        "type": "renderer",
+        "id": 2740,
+        "cpuTime": 0.165754
+      },
+      {
+        "type": "GPU",
+        "id": 15876,
+        "cpuTime": 1.359945
+      },
+      {
+        "type": "network.mojom.NetworkService",
+        "id": 21276,
+        "cpuTime": 0.124942
+      },
+      {
+        "type": "storage.mojom.StorageService",
+        "id": 7832,
+        "cpuTime": 0.035631
+      }
+    ]
+  },
+  "records": [
+    {
+      "i": 0,
+      "f": 30,
+      "hashes": {
+        "camera": "3498b4a0cd681dd0e8d19018c5bc0d95c09c3d202f099dd831f149abb0e03126",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "2cc5e045e8e15ca70fbe8f89f8bd7b44c678231afada5f253c38d38c97027161",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "735561321a5f384480eb05246373ee54b640ef622e61c012d31253231dc70aa4",
+        "animation": "130385f153e5ce2239d41cf175d702abf9a2ae81dc0e0cabfb27a5996f74f984"
+      }
+    },
+    {
+      "i": 0,
+      "f": 90,
+      "hashes": {
+        "camera": "05dbbf9f35fa7ecba3d82d88bebc683389517f7434eb4bb8fafc80efc51b581d",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "b924f3fdf7a105499bc910578c47df4226f7ceb6cac516f43c97f50430f94f76",
+        "materials": "000c188e7e01ea8a22a2389e414da0496ba4cf8748aa23e567ecf6bf2cbc45da",
+        "pose": "173586be072db3d658112ea55c2b5bc82d0c6a120b9b795c8ac3fdbf8d8f6869",
+        "animation": "b5757ece958c437ba272a67dfd5ebcae32755019c3156847091ea2df054508b8"
+      }
+    },
+    {
+      "i": 0,
+      "f": 150,
+      "hashes": {
+        "camera": "6b0602680059400b2d1b8a2e3db7df1f705db25007a92e9e1acb1216bb358fa2",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "5f44916096355f9c782dc9ebf13eb84c83d5cd8651cf7dbece8bb2ea46d127ed",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "3d8a5b5fe8ed1aa707de1049948b646082573261e7d05c2accacb9c38dbc5ff9",
+        "animation": "54b49f6a7cd10c7bfe991c48a1582bca7a26cf022557b92693e121a60b6f6960"
+      }
+    },
+    {
+      "i": 0,
+      "f": 210,
+      "hashes": {
+        "camera": "e5ae5daeaffda637b120035694982c046e7c69921800e06758fdd2fbaf883094",
+        "projection": "387ce499f5b9d5e78146e34f5cecb0a9e1ec9306c4cb9946344c2cf384e28386",
+        "world": "f592ee4c3733d32df86f4cc61a8c4fd41b0247a33aac1b9d44f2dd3dc91a402c",
+        "materials": "504b7fc7b6573e7f46a7fdde7f920c3795cef51e524bda92aa081f92a273a13f",
+        "pose": "032a5482d283905015637a09ddc663e9cc54d24ba47f8c82fa8b92a77c6f17b2",
+        "animation": "7e21e7a0ca5cd5193accb666d6a2a5652523968230916ce55d241007235a02e6"
+      }
+    },
+    {
+      "i": 0,
+      "f": 270,
+      "hashes": {
+        "camera": "b70f18040b52c29fa6151196fa457e048be5043bf2c39f9589565af67b59d2e4",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "d4fa748e41ba78f6dcc29c16f8c5c33e847a8249b59d44e15308fd4b70dae636",
+        "materials": "2f8ffb767fc6302518cdeb12a409b0ea2d45455ecd60c8649b269a903ba33ea8",
+        "pose": "ed37ec5e7f699e2cdd9f5831de97ef649e2eb23ca5c4e0275894f5583ea4a4b3",
+        "animation": "29318d75fc4cf18bf21636ba22b4138d8d06b4632860509e32189087edb60762"
+      }
+    },
+    {
+      "i": 0,
+      "f": 325,
+      "hashes": {
+        "camera": "df132e3ec694a701de079afd04f46e68b43e4eff42c258f426c1045f96ac3f47",
+        "projection": "23e836f071aaf44e3636724b285f1187b290634848848c52a312c8cfd9f75d2b",
+        "world": "a6cb944d3df1a3715215ca71178c735630fbed06976f8c1f18c112ec124014d3",
+        "materials": "2559a55ef5c18d280eaa445718b4045ab1677f5594622e3bc29414ac6aa5072b",
+        "pose": "9c1cc50ce98c7390464b604ca2bbdd2ebc205677376dfb84c110a9bc58c408b8",
+        "animation": "850ea542d6400db55318e1fcf4d7571cfc82f3c1525542695607442d192fc68a"
+      }
+    },
+    {
+      "i": 0,
+      "f": 390,
+      "hashes": {
+        "camera": "16bb3d02134b86f452690a94c510438a6036d3c049cc7c1ecb0247f5782333c2",
+        "projection": "1e6f9f22538d89f4e755591eae1f8aa2aea26826ab7ed79acd1b6bafa27fc879",
+        "world": "0d3eb1d855d898f4871fc6e1e3c4e3b0c336b7e0f9a447c82c319ea55c903389",
+        "materials": "b077e72459772a7da7d92418cf3985d6d9b9ab5979c6d1e54f2266661e014db2",
+        "pose": "3f06180a5830af30b4f79d7033ec7b892dc403a54e1b50dbbc1c2b918115afed",
+        "animation": "f1ebd00b12e3ccc2e4a1a0077f2a553bfc880dfecd17040bde146fdb967421fc"
+      }
+    },
+    {
+      "i": 0,
+      "f": 450,
+      "hashes": {
+        "camera": "2d27e81bd0941c8fc8193caafc2ff19efa6f017e83ecde7b4c55085e29c874ec",
+        "projection": "55f403f80dccf18fa0ed3892d14000574037b745b93cd9c311aa44108be2cbdc",
+        "world": "db47cd36d9f0622940c46cf5174a35c03c6376e3d0337ccdd365c42b6bd2f3ac",
+        "materials": "6d276360a911428aa2eac0f7a909ba65787ac6c29cf4eb2952f9265966d6165e",
+        "pose": "8787983a743ac64aabb972775d6f51fd7ecd5f8617f95d72491fb1d6b1039ff5",
+        "animation": "61098a29e3a7122b1cfa8fa75248144a554684ba2773802978e7aad631a2d0df"
+      }
+    },
+    {
+      "i": 0,
+      "f": 510,
+      "hashes": {
+        "camera": "aaf7c9ff690b2e56743d2c20befff559b69e5c3e3e1f2ecd64ce3e4c266862fe",
+        "projection": "0bf5f5494c6473b604dd293c9309e7b56a362d1a18572a9c4c467cf5c7a51c49",
+        "world": "2afbd327e0e813670bfa65a7cd3264add810e2ef4a698dab43ec4384d02d942e",
+        "materials": "93823887ac92d5fbf790c5db4b2805cf1bd5f1749130b6fec39f27d0a4af9116",
+        "pose": "fca61cecdd4fdc1f55fefaafafd9f32ef294f63e664d5d514372d80567cd349d",
+        "animation": "bed5067bb1caaeb17ed5a9589004d9da405cb3c9fcb7a35494eabe4ec6edd00f"
+      }
+    },
+    {
+      "i": 0,
+      "f": 570,
+      "hashes": {
+        "camera": "2f5f502b3ebeeaa506df0f673d48499f985604b990d9ae48d8c3d6ff58092b3f",
+        "projection": "ce13471622054f416b017eb1f1482115933ef6e20d5da0406b8dd9acf8b63dbc",
+        "world": "810188c531cde60a109b3f42a115fe35b9d8b087f961e1c38d3b8b68008361ea",
+        "materials": "d84fbe54590d024a69df3c0dfed55675c20d03f2aebe07fabef6a8eab79d2af3",
+        "pose": "71c4c687bb379b7659f5a763fad51f72f8bf49022ec8b64b1ce21224cae39c5e",
+        "animation": "502f65718fa49bae83275e7f1393223cb4b048532458dd42c9652fc5b38eaeba"
+      }
+    },
+    {
+      "i": 1,
+      "f": 570,
+      "hashes": {
+        "camera": "2f5f502b3ebeeaa506df0f673d48499f985604b990d9ae48d8c3d6ff58092b3f",
+        "projection": "ce13471622054f416b017eb1f1482115933ef6e20d5da0406b8dd9acf8b63dbc",
+        "world": "810188c531cde60a109b3f42a115fe35b9d8b087f961e1c38d3b8b68008361ea",
+        "materials": "d84fbe54590d024a69df3c0dfed55675c20d03f2aebe07fabef6a8eab79d2af3",
+        "pose": "71c4c687bb379b7659f5a763fad51f72f8bf49022ec8b64b1ce21224cae39c5e",
+        "animation": "502f65718fa49bae83275e7f1393223cb4b048532458dd42c9652fc5b38eaeba"
+      }
+    },
+    {
+      "i": 1,
+      "f": 510,
+      "hashes": {
+        "camera": "aaf7c9ff690b2e56743d2c20befff559b69e5c3e3e1f2ecd64ce3e4c266862fe",
+        "projection": "0bf5f5494c6473b604dd293c9309e7b56a362d1a18572a9c4c467cf5c7a51c49",
+        "world": "2afbd327e0e813670bfa65a7cd3264add810e2ef4a698dab43ec4384d02d942e",
+        "materials": "93823887ac92d5fbf790c5db4b2805cf1bd5f1749130b6fec39f27d0a4af9116",
+        "pose": "fca61cecdd4fdc1f55fefaafafd9f32ef294f63e664d5d514372d80567cd349d",
+        "animation": "bed5067bb1caaeb17ed5a9589004d9da405cb3c9fcb7a35494eabe4ec6edd00f"
+      }
+    },
+    {
+      "i": 1,
+      "f": 450,
+      "hashes": {
+        "camera": "2d27e81bd0941c8fc8193caafc2ff19efa6f017e83ecde7b4c55085e29c874ec",
+        "projection": "55f403f80dccf18fa0ed3892d14000574037b745b93cd9c311aa44108be2cbdc",
+        "world": "db47cd36d9f0622940c46cf5174a35c03c6376e3d0337ccdd365c42b6bd2f3ac",
+        "materials": "6d276360a911428aa2eac0f7a909ba65787ac6c29cf4eb2952f9265966d6165e",
+        "pose": "8787983a743ac64aabb972775d6f51fd7ecd5f8617f95d72491fb1d6b1039ff5",
+        "animation": "61098a29e3a7122b1cfa8fa75248144a554684ba2773802978e7aad631a2d0df"
+      }
+    },
+    {
+      "i": 1,
+      "f": 390,
+      "hashes": {
+        "camera": "16bb3d02134b86f452690a94c510438a6036d3c049cc7c1ecb0247f5782333c2",
+        "projection": "1e6f9f22538d89f4e755591eae1f8aa2aea26826ab7ed79acd1b6bafa27fc879",
+        "world": "0d3eb1d855d898f4871fc6e1e3c4e3b0c336b7e0f9a447c82c319ea55c903389",
+        "materials": "b077e72459772a7da7d92418cf3985d6d9b9ab5979c6d1e54f2266661e014db2",
+        "pose": "3f06180a5830af30b4f79d7033ec7b892dc403a54e1b50dbbc1c2b918115afed",
+        "animation": "f1ebd00b12e3ccc2e4a1a0077f2a553bfc880dfecd17040bde146fdb967421fc"
+      }
+    },
+    {
+      "i": 1,
+      "f": 325,
+      "hashes": {
+        "camera": "df132e3ec694a701de079afd04f46e68b43e4eff42c258f426c1045f96ac3f47",
+        "projection": "23e836f071aaf44e3636724b285f1187b290634848848c52a312c8cfd9f75d2b",
+        "world": "a6cb944d3df1a3715215ca71178c735630fbed06976f8c1f18c112ec124014d3",
+        "materials": "2559a55ef5c18d280eaa445718b4045ab1677f5594622e3bc29414ac6aa5072b",
+        "pose": "9c1cc50ce98c7390464b604ca2bbdd2ebc205677376dfb84c110a9bc58c408b8",
+        "animation": "850ea542d6400db55318e1fcf4d7571cfc82f3c1525542695607442d192fc68a"
+      }
+    },
+    {
+      "i": 1,
+      "f": 270,
+      "hashes": {
+        "camera": "b70f18040b52c29fa6151196fa457e048be5043bf2c39f9589565af67b59d2e4",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "d4fa748e41ba78f6dcc29c16f8c5c33e847a8249b59d44e15308fd4b70dae636",
+        "materials": "2f8ffb767fc6302518cdeb12a409b0ea2d45455ecd60c8649b269a903ba33ea8",
+        "pose": "ed37ec5e7f699e2cdd9f5831de97ef649e2eb23ca5c4e0275894f5583ea4a4b3",
+        "animation": "29318d75fc4cf18bf21636ba22b4138d8d06b4632860509e32189087edb60762"
+      }
+    },
+    {
+      "i": 1,
+      "f": 210,
+      "hashes": {
+        "camera": "e5ae5daeaffda637b120035694982c046e7c69921800e06758fdd2fbaf883094",
+        "projection": "387ce499f5b9d5e78146e34f5cecb0a9e1ec9306c4cb9946344c2cf384e28386",
+        "world": "f592ee4c3733d32df86f4cc61a8c4fd41b0247a33aac1b9d44f2dd3dc91a402c",
+        "materials": "504b7fc7b6573e7f46a7fdde7f920c3795cef51e524bda92aa081f92a273a13f",
+        "pose": "032a5482d283905015637a09ddc663e9cc54d24ba47f8c82fa8b92a77c6f17b2",
+        "animation": "7e21e7a0ca5cd5193accb666d6a2a5652523968230916ce55d241007235a02e6"
+      }
+    },
+    {
+      "i": 1,
+      "f": 150,
+      "hashes": {
+        "camera": "6b0602680059400b2d1b8a2e3db7df1f705db25007a92e9e1acb1216bb358fa2",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "5f44916096355f9c782dc9ebf13eb84c83d5cd8651cf7dbece8bb2ea46d127ed",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "3d8a5b5fe8ed1aa707de1049948b646082573261e7d05c2accacb9c38dbc5ff9",
+        "animation": "54b49f6a7cd10c7bfe991c48a1582bca7a26cf022557b92693e121a60b6f6960"
+      }
+    },
+    {
+      "i": 1,
+      "f": 90,
+      "hashes": {
+        "camera": "05dbbf9f35fa7ecba3d82d88bebc683389517f7434eb4bb8fafc80efc51b581d",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "b924f3fdf7a105499bc910578c47df4226f7ceb6cac516f43c97f50430f94f76",
+        "materials": "000c188e7e01ea8a22a2389e414da0496ba4cf8748aa23e567ecf6bf2cbc45da",
+        "pose": "173586be072db3d658112ea55c2b5bc82d0c6a120b9b795c8ac3fdbf8d8f6869",
+        "animation": "b5757ece958c437ba272a67dfd5ebcae32755019c3156847091ea2df054508b8"
+      }
+    },
+    {
+      "i": 1,
+      "f": 30,
+      "hashes": {
+        "camera": "3498b4a0cd681dd0e8d19018c5bc0d95c09c3d202f099dd831f149abb0e03126",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "2cc5e045e8e15ca70fbe8f89f8bd7b44c678231afada5f253c38d38c97027161",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "735561321a5f384480eb05246373ee54b640ef622e61c012d31253231dc70aa4",
+        "animation": "130385f153e5ce2239d41cf175d702abf9a2ae81dc0e0cabfb27a5996f74f984"
+      }
+    },
+    {
+      "i": 2,
+      "f": 90,
+      "hashes": {
+        "camera": "05dbbf9f35fa7ecba3d82d88bebc683389517f7434eb4bb8fafc80efc51b581d",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "b924f3fdf7a105499bc910578c47df4226f7ceb6cac516f43c97f50430f94f76",
+        "materials": "000c188e7e01ea8a22a2389e414da0496ba4cf8748aa23e567ecf6bf2cbc45da",
+        "pose": "173586be072db3d658112ea55c2b5bc82d0c6a120b9b795c8ac3fdbf8d8f6869",
+        "animation": "b5757ece958c437ba272a67dfd5ebcae32755019c3156847091ea2df054508b8"
+      }
+    },
+    {
+      "i": 2,
+      "f": 510,
+      "hashes": {
+        "camera": "aaf7c9ff690b2e56743d2c20befff559b69e5c3e3e1f2ecd64ce3e4c266862fe",
+        "projection": "0bf5f5494c6473b604dd293c9309e7b56a362d1a18572a9c4c467cf5c7a51c49",
+        "world": "2afbd327e0e813670bfa65a7cd3264add810e2ef4a698dab43ec4384d02d942e",
+        "materials": "93823887ac92d5fbf790c5db4b2805cf1bd5f1749130b6fec39f27d0a4af9116",
+        "pose": "fca61cecdd4fdc1f55fefaafafd9f32ef294f63e664d5d514372d80567cd349d",
+        "animation": "bed5067bb1caaeb17ed5a9589004d9da405cb3c9fcb7a35494eabe4ec6edd00f"
+      }
+    },
+    {
+      "i": 2,
+      "f": 30,
+      "hashes": {
+        "camera": "3498b4a0cd681dd0e8d19018c5bc0d95c09c3d202f099dd831f149abb0e03126",
+        "projection": "97e97369da9cd3411d4a7178d3a4dff798d3f221b677bbd7bcc8740b76659729",
+        "world": "2cc5e045e8e15ca70fbe8f89f8bd7b44c678231afada5f253c38d38c97027161",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "735561321a5f384480eb05246373ee54b640ef622e61c012d31253231dc70aa4",
+        "animation": "130385f153e5ce2239d41cf175d702abf9a2ae81dc0e0cabfb27a5996f74f984"
+      }
+    },
+    {
+      "i": 2,
+      "f": 270,
+      "hashes": {
+        "camera": "b70f18040b52c29fa6151196fa457e048be5043bf2c39f9589565af67b59d2e4",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "d4fa748e41ba78f6dcc29c16f8c5c33e847a8249b59d44e15308fd4b70dae636",
+        "materials": "2f8ffb767fc6302518cdeb12a409b0ea2d45455ecd60c8649b269a903ba33ea8",
+        "pose": "ed37ec5e7f699e2cdd9f5831de97ef649e2eb23ca5c4e0275894f5583ea4a4b3",
+        "animation": "29318d75fc4cf18bf21636ba22b4138d8d06b4632860509e32189087edb60762"
+      }
+    },
+    {
+      "i": 2,
+      "f": 570,
+      "hashes": {
+        "camera": "2f5f502b3ebeeaa506df0f673d48499f985604b990d9ae48d8c3d6ff58092b3f",
+        "projection": "ce13471622054f416b017eb1f1482115933ef6e20d5da0406b8dd9acf8b63dbc",
+        "world": "810188c531cde60a109b3f42a115fe35b9d8b087f961e1c38d3b8b68008361ea",
+        "materials": "d84fbe54590d024a69df3c0dfed55675c20d03f2aebe07fabef6a8eab79d2af3",
+        "pose": "71c4c687bb379b7659f5a763fad51f72f8bf49022ec8b64b1ce21224cae39c5e",
+        "animation": "502f65718fa49bae83275e7f1393223cb4b048532458dd42c9652fc5b38eaeba"
+      }
+    },
+    {
+      "i": 2,
+      "f": 390,
+      "hashes": {
+        "camera": "16bb3d02134b86f452690a94c510438a6036d3c049cc7c1ecb0247f5782333c2",
+        "projection": "1e6f9f22538d89f4e755591eae1f8aa2aea26826ab7ed79acd1b6bafa27fc879",
+        "world": "0d3eb1d855d898f4871fc6e1e3c4e3b0c336b7e0f9a447c82c319ea55c903389",
+        "materials": "b077e72459772a7da7d92418cf3985d6d9b9ab5979c6d1e54f2266661e014db2",
+        "pose": "3f06180a5830af30b4f79d7033ec7b892dc403a54e1b50dbbc1c2b918115afed",
+        "animation": "f1ebd00b12e3ccc2e4a1a0077f2a553bfc880dfecd17040bde146fdb967421fc"
+      }
+    },
+    {
+      "i": 2,
+      "f": 450,
+      "hashes": {
+        "camera": "2d27e81bd0941c8fc8193caafc2ff19efa6f017e83ecde7b4c55085e29c874ec",
+        "projection": "55f403f80dccf18fa0ed3892d14000574037b745b93cd9c311aa44108be2cbdc",
+        "world": "db47cd36d9f0622940c46cf5174a35c03c6376e3d0337ccdd365c42b6bd2f3ac",
+        "materials": "6d276360a911428aa2eac0f7a909ba65787ac6c29cf4eb2952f9265966d6165e",
+        "pose": "8787983a743ac64aabb972775d6f51fd7ecd5f8617f95d72491fb1d6b1039ff5",
+        "animation": "61098a29e3a7122b1cfa8fa75248144a554684ba2773802978e7aad631a2d0df"
+      }
+    },
+    {
+      "i": 2,
+      "f": 210,
+      "hashes": {
+        "camera": "e5ae5daeaffda637b120035694982c046e7c69921800e06758fdd2fbaf883094",
+        "projection": "387ce499f5b9d5e78146e34f5cecb0a9e1ec9306c4cb9946344c2cf384e28386",
+        "world": "f592ee4c3733d32df86f4cc61a8c4fd41b0247a33aac1b9d44f2dd3dc91a402c",
+        "materials": "504b7fc7b6573e7f46a7fdde7f920c3795cef51e524bda92aa081f92a273a13f",
+        "pose": "032a5482d283905015637a09ddc663e9cc54d24ba47f8c82fa8b92a77c6f17b2",
+        "animation": "7e21e7a0ca5cd5193accb666d6a2a5652523968230916ce55d241007235a02e6"
+      }
+    },
+    {
+      "i": 2,
+      "f": 150,
+      "hashes": {
+        "camera": "6b0602680059400b2d1b8a2e3db7df1f705db25007a92e9e1acb1216bb358fa2",
+        "projection": "c94d6a110c6a04ef4cbb26c0854a3a98037d0973543bd23e4ae426001ef14f11",
+        "world": "5f44916096355f9c782dc9ebf13eb84c83d5cd8651cf7dbece8bb2ea46d127ed",
+        "materials": "dcc9f07a52814e6683d0cbd20bb8e628e850d91684c46172526df5591cef90bf",
+        "pose": "3d8a5b5fe8ed1aa707de1049948b646082573261e7d05c2accacb9c38dbc5ff9",
+        "animation": "54b49f6a7cd10c7bfe991c48a1582bca7a26cf022557b92693e121a60b6f6960"
+      }
+    },
+    {
+      "i": 2,
+      "f": 325,
+      "hashes": {
+        "camera": "df132e3ec694a701de079afd04f46e68b43e4eff42c258f426c1045f96ac3f47",
+        "projection": "23e836f071aaf44e3636724b285f1187b290634848848c52a312c8cfd9f75d2b",
+        "world": "a6cb944d3df1a3715215ca71178c735630fbed06976f8c1f18c112ec124014d3",
+        "materials": "2559a55ef5c18d280eaa445718b4045ab1677f5594622e3bc29414ac6aa5072b",
+        "pose": "9c1cc50ce98c7390464b604ca2bbdd2ebc205677376dfb84c110a9bc58c408b8",
+        "animation": "850ea542d6400db55318e1fcf4d7571cfc82f3c1525542695607442d192fc68a"
+      }
+    }
+  ],
+  "orders": [
+    [
+      30,
+      90,
+      150,
+      210,
+      270,
+      325,
+      390,
+      450,
+      510,
+      570
+    ],
+    [
+      570,
+      510,
+      450,
+      390,
+      325,
+      270,
+      210,
+      150,
+      90,
+      30
+    ],
+    [
+      90,
+      510,
+      30,
+      270,
+      570,
+      390,
+      450,
+      210,
+      150,
+      325
+    ]
+  ],
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ]
+}

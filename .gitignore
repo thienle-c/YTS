@@ -25,3 +25,13 @@ tts-local/
 .venv-tts/
 tts-models/
 /out/tts_test/
+
+# Minute Twist visual benchmark. Keep configs, manifests, QA and metrics.
+/benchmarks/visual-v2/**/frames/
+/benchmarks/visual-v2/**/stills/
+/benchmarks/visual-v2/**/out/*.jpg
+/benchmarks/visual-v2/**/out/*.png
+/benchmarks/visual-v2/**/*.mp4
+/benchmarks/visual-v2/**/.cache/
+/benchmarks/visual-v2/**/runtime/
+/benchmarks/visual-v2/**/*.tmp

@@ -1,0 +1,297 @@
+{
+  "id": "repeat-RTX",
+  "argv": [
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "--disable-field-trial-config",
+    "--disable-background-networking",
+    "--disable-background-timer-throttling",
+    "--disable-backgrounding-occluded-windows",
+    "--disable-back-forward-cache",
+    "--disable-breakpad",
+    "--disable-component-extensions-with-background-pages",
+    "--disable-component-update",
+    "--no-default-browser-check",
+    "--disable-default-apps",
+    "--disable-dev-shm-usage",
+    "--disable-edgeupdater",
+    "--disable-extensions",
+    "--disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion",
+    "--enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies",
+    "--allow-pre-commit-input",
+    "--disable-prompt-on-repost",
+    "--disable-renderer-backgrounding",
+    "--disable-updater-scheduler",
+    "--force-color-profile=srgb",
+    "--metrics-recording-only",
+    "--optimization-guide-performance-class=8",
+    "--no-first-run",
+    "--password-store=basic",
+    "--use-mock-keychain",
+    "--no-service-autorun",
+    "--disable-search-engine-choice-screen",
+    "--edge-skip-compat-layer-relaunch",
+    "--disable-stack-profiler",
+    "--disable-infobars",
+    "--disable-sync",
+    "--do-not-de-elevate",
+    "--headless",
+    "--hide-scrollbars",
+    "--mute-audio",
+    "--blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4",
+    "--enable-automation",
+    "--ignore-gpu-blocklist",
+    "--enable-webgl",
+    "--enable-gpu-rasterization",
+    "--use-angle=d3d11",
+    "--use-adapter-luid=0,69928",
+    "--user-data-dir=C:\\Users\\thien\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-tCLwHc",
+    "--remote-debugging-pipe",
+    "--no-startup-window",
+    "--noerrdialogs",
+    "--flag-switches-begin",
+    "--flag-switches-end"
+  ],
+  "browser": "159.0.8154.108",
+  "pid": 20780,
+  "env": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "precision": {
+      "VERTEX_SHADER": {
+        "HIGH_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "MEDIUM_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "LOW_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        }
+      },
+      "FRAGMENT_SHADER": {
+        "HIGH_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "MEDIUM_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "LOW_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        }
+      }
+    },
+    "attributes": {
+      "alpha": true,
+      "antialias": false,
+      "depth": true,
+      "desynchronized": false,
+      "failIfMajorPerformanceCaveat": false,
+      "powerPreference": "default",
+      "premultipliedAlpha": true,
+      "preserveDrawingBuffer": true,
+      "stencil": true,
+      "xrCompatible": false
+    },
+    "three": "160"
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ],
+  "frames": [
+    {
+      "f": 30,
+      "order": 0,
+      "state": "d21bb2ac3154832f4c4028da733db5e8232562478c853b207cf5d6acfdbf5328",
+      "cards": []
+    },
+    {
+      "f": 90,
+      "order": 0,
+      "state": "eaf8a0ceb20c1fbd09dbe1b54d1a16da2929e11bf6ba0aa048a14ae3efc4ecec",
+      "cards": []
+    },
+    {
+      "f": 150,
+      "order": 0,
+      "state": "39de2af6d61bc9427643457160b6eafef6396a6db333809114f87964d9f2228e",
+      "cards": []
+    },
+    {
+      "f": 210,
+      "order": 0,
+      "state": "0d22d6798d019bd06a9a82fe60f278950d3998e059346f6067651c2c5502b4ca",
+      "cards": []
+    },
+    {
+      "f": 270,
+      "order": 0,
+      "state": "3bb370b7f5c15ae771b97b642628d421401acc5ce5eca9aa28df4e0ae0a8e0b3",
+      "cards": []
+    },
+    {
+      "f": 325,
+      "order": 0,
+      "state": "3157b823cbdb149453704d12cf1c0a4d68b99ea7a75b68e64119c85bfaa656c4",
+      "cards": []
+    },
+    {
+      "f": 390,
+      "order": 0,
+      "state": "cef0245805c52632c9187c67478a5c8054bc7175a6c5da8d7afdccab25afe628",
+      "cards": []
+    },
+    {
+      "f": 450,
+      "order": 0,
+      "state": "aa0f1dff141d3fec2bc571f33b485970291b112d7bf6590646246b8e36bb94c6",
+      "cards": []
+    },
+    {
+      "f": 510,
+      "order": 0,
+      "state": "61c2317814be28600c79158676af62b8930f659d00c3905db6f582dc19f74c45",
+      "cards": []
+    },
+    {
+      "f": 570,
+      "order": 0,
+      "state": "45c723b0e9725ba5e7398edd72d706d03f48b1f76e334da5e39de46ba4ef089f",
+      "cards": []
+    },
+    {
+      "f": 570,
+      "order": 1,
+      "state": "45c723b0e9725ba5e7398edd72d706d03f48b1f76e334da5e39de46ba4ef089f",
+      "cards": []
+    },
+    {
+      "f": 510,
+      "order": 1,
+      "state": "61c2317814be28600c79158676af62b8930f659d00c3905db6f582dc19f74c45",
+      "cards": []
+    },
+    {
+      "f": 450,
+      "order": 1,
+      "state": "aa0f1dff141d3fec2bc571f33b485970291b112d7bf6590646246b8e36bb94c6",
+      "cards": []
+    },
+    {
+      "f": 390,
+      "order": 1,
+      "state": "cef0245805c52632c9187c67478a5c8054bc7175a6c5da8d7afdccab25afe628",
+      "cards": []
+    },
+    {
+      "f": 325,
+      "order": 1,
+      "state": "3157b823cbdb149453704d12cf1c0a4d68b99ea7a75b68e64119c85bfaa656c4",
+      "cards": []
+    },
+    {
+      "f": 270,
+      "order": 1,
+      "state": "3bb370b7f5c15ae771b97b642628d421401acc5ce5eca9aa28df4e0ae0a8e0b3",
+      "cards": []
+    },
+    {
+      "f": 210,
+      "order": 1,
+      "state": "0d22d6798d019bd06a9a82fe60f278950d3998e059346f6067651c2c5502b4ca",
+      "cards": []
+    },
+    {
+      "f": 150,
+      "order": 1,
+      "state": "39de2af6d61bc9427643457160b6eafef6396a6db333809114f87964d9f2228e",
+      "cards": []
+    },
+    {
+      "f": 90,
+      "order": 1,
+      "state": "eaf8a0ceb20c1fbd09dbe1b54d1a16da2929e11bf6ba0aa048a14ae3efc4ecec",
+      "cards": []
+    },
+    {
+      "f": 30,
+      "order": 1,
+      "state": "d21bb2ac3154832f4c4028da733db5e8232562478c853b207cf5d6acfdbf5328",
+      "cards": []
+    },
+    {
+      "f": 90,
+      "order": 2,
+      "state": "eaf8a0ceb20c1fbd09dbe1b54d1a16da2929e11bf6ba0aa048a14ae3efc4ecec",
+      "cards": []
+    },
+    {
+      "f": 510,
+      "order": 2,
+      "state": "61c2317814be28600c79158676af62b8930f659d00c3905db6f582dc19f74c45",
+      "cards": []
+    },
+    {
+      "f": 30,
+      "order": 2,
+      "state": "d21bb2ac3154832f4c4028da733db5e8232562478c853b207cf5d6acfdbf5328",
+      "cards": []
+    },
+    {
+      "f": 270,
+      "order": 2,
+      "state": "3bb370b7f5c15ae771b97b642628d421401acc5ce5eca9aa28df4e0ae0a8e0b3",
+      "cards": []
+    },
+    {
+      "f": 570,
+      "order": 2,
+      "state": "45c723b0e9725ba5e7398edd72d706d03f48b1f76e334da5e39de46ba4ef089f",
+      "cards": []
+    },
+    {
+      "f": 390,
+      "order": 2,
+      "state": "cef0245805c52632c9187c67478a5c8054bc7175a6c5da8d7afdccab25afe628",
+      "cards": []
+    },
+    {
+      "f": 450,
+      "order": 2,
+      "state": "aa0f1dff141d3fec2bc571f33b485970291b112d7bf6590646246b8e36bb94c6",
+      "cards": []
+    },
+    {
+      "f": 210,
+      "order": 2,
+      "state": "0d22d6798d019bd06a9a82fe60f278950d3998e059346f6067651c2c5502b4ca",
+      "cards": []
+    },
+    {
+      "f": 150,
+      "order": 2,
+      "state": "39de2af6d61bc9427643457160b6eafef6396a6db333809114f87964d9f2228e",
+      "cards": []
+    },
+    {
+      "f": 325,
+      "order": 2,
+      "state": "3157b823cbdb149453704d12cf1c0a4d68b99ea7a75b68e64119c85bfaa656c4",
+      "cards": []
+    }
+  ],
+  "contextLost": 0
+}

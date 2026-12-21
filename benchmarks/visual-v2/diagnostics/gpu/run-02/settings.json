@@ -1,0 +1,179 @@
+{
+  "adapters": [
+    {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "vendor": "0x10de",
+      "device": "0x2520",
+      "luid": "0,69928",
+      "counter": "0x00000000_0x00011128",
+      "dedicated_mib": 5994
+    },
+    {
+      "name": "Intel(R) UHD Graphics",
+      "vendor": "0x8086",
+      "device": "0x9a68",
+      "luid": "0,68851",
+      "counter": "0x00000000_0x00010CF3",
+      "dedicated_mib": 128
+    },
+    {
+      "name": "Microsoft Basic Render Driver",
+      "vendor": "0x1414",
+      "device": "0x8c",
+      "luid": "0,69798",
+      "counter": "0x00000000_0x000110A6",
+      "dedicated_mib": 0
+    }
+  ],
+  "node": "v24.13.0",
+  "bundled": "C:\\Users\\thien\\AppData\\Local\\ms-playwright\\chromium-1260\\chrome-win64\\chrome.exe",
+  "hasBundled": false,
+  "local": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "hashes": {
+    "benchmarks/visual-v2/config/benchmark.json": "d3c665fa4fce0cbb90f7243916eb35d794e5ddb028fdad175cc1ad905b42f4b7",
+    "benchmarks/visual-v2/config/shots.json": "1e1f125f5d8a819a73eb8ff8a08179993fa85667e5cbc9576e69dc6c89c9b9b8",
+    "Stickman Skill/kit/engine/main.js": "d1c4fe32f6aa245e7334e6ac014a32fbda055cbdba4684a494bfb7b1c5adc134",
+    "Stickman Skill/kit/engine/roman.js": "4b4444a4242c4655e5aa6bd757c23e679d20dcd37f93f5614c62eef36305fbbb",
+    "benchmarks/visual-v2/web/presets.js": "cd2406288566c50fd4a843579718d55d4620b2966e5a608b0fa23bfe1db61a96",
+    "Stickman Skill/kit/engine/index.html": "1f0bf31a7ac6b8768d308e076b0f08bbd2135287b535cf3a535c786c0c06812b",
+    "Stickman Skill/kit/engine/motion.js": "d895b4d0531fbd1126596e8a558801660edab305c7bfd2d0544dcb64c4e4ffcd",
+    "Stickman Skill/kit/engine/paint.js": "90b342fc03a632aa192dc98debf2bcc2d6f8e33f5d3ffc2093360c1a90d65a71",
+    "Stickman Skill/kit/vendor/three.module.js": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+    "Stickman Skill/kit/vendor/toon.ts": "ed6823daad4cc5cdb88a7215502af545fe621efc18d58ea175f7464cc02fd725",
+    "benchmarks/visual-v2/web/story.js": "5a3c921d7e903b508aaf5b487a4f93e8bfdf31b956c4a8d80e0dcf7cf2cb2746",
+    "benchmarks/visual-v2/web/benchmark.js": "8ed49605e3b5186aa00addad7c9512f8466386ff882f75e579f1600b6b632da3",
+    "benchmarks/visual-v2/tools/fixture.mjs": "5a737c3111b5e080db474bb1aa5b4a1f94f22fb29e74dde23e93b34a102a7b98"
+  },
+  "config": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 20,
+    "frames": 600,
+    "shotLength": 60,
+    "seed": 20261221,
+    "jpeg": 0.96,
+    "three": "160",
+    "audio": false,
+    "tts": false,
+    "captions": false,
+    "offsets": [
+      0,
+      15,
+      30,
+      45,
+      59
+    ],
+    "extra": [
+      322,
+      325,
+      327,
+      332
+    ],
+    "cast": [
+      {
+        "name": "Hero",
+        "seed": 11,
+        "tunic": "#307bc1",
+        "hair": "#63402b",
+        "skin": "#f5c9a0",
+        "pants": "#87502d"
+      },
+      {
+        "name": "Guard",
+        "seed": 8,
+        "tunic": "#9e3038",
+        "helmet": true,
+        "belt": "#69412a",
+        "skin": "#ecd0b6"
+      },
+      {
+        "name": "Villager",
+        "seed": 17,
+        "tunic": "#edc379",
+        "cap": "#ad6634",
+        "skin": "#c99067"
+      }
+    ]
+  },
+  "playwright": "1.66.1",
+  "args": [
+    "--ignore-gpu-blocklist",
+    "--enable-webgl",
+    "--enable-gpu-rasterization",
+    "--use-angle=d3d11"
+  ],
+  "orders": [
+    [
+      30,
+      90,
+      150,
+      210,
+      270,
+      325,
+      390,
+      450,
+      510,
+      570
+    ],
+    [
+      570,
+      510,
+      450,
+      390,
+      325,
+      270,
+      210,
+      150,
+      90,
+      30
+    ],
+    [
+      90,
+      510,
+      30,
+      270,
+      570,
+      390,
+      450,
+      210,
+      150,
+      325
+    ]
+  ],
+  "warm": [
+    0,
+    15,
+    360,
+    375,
+    420,
+    435,
+    540,
+    555,
+    30,
+    390
+  ],
+  "measured": [
+    0,
+    15,
+    30,
+    45,
+    59,
+    360,
+    375,
+    390,
+    405,
+    419,
+    420,
+    435,
+    450,
+    465,
+    479,
+    540,
+    555,
+    570,
+    585,
+    599
+  ],
+  "before": "NVIDIA GeForce RTX 3060 Laptop GPU, 621.24, 6144, 5754, 241, 0"
+}

@@ -1,0 +1,1049 @@
+{
+  "modes": {},
+  "repeat": {
+    "RTX": {
+      "30": {
+        "png_sha256": [
+          "0d6a65873cbb3b80dccf3c04e2ae26ffe77606ebe4fa67c90e6009dcb137faa8",
+          "0d6a65873cbb3b80dccf3c04e2ae26ffe77606ebe4fa67c90e6009dcb137faa8",
+          "0d6a65873cbb3b80dccf3c04e2ae26ffe77606ebe4fa67c90e6009dcb137faa8"
+        ],
+        "rgba_sha256": [
+          "e642297e753543f4b4590c1a94149edd892dbf886e637696762084086d297629",
+          "e642297e753543f4b4590c1a94149edd892dbf886e637696762084086d297629",
+          "e642297e753543f4b4590c1a94149edd892dbf886e637696762084086d297629"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "90": {
+        "png_sha256": [
+          "bdbc5e8081897c09a2eec98723af0869b029a17cf4a85a854fc37467bd24dd78",
+          "bdbc5e8081897c09a2eec98723af0869b029a17cf4a85a854fc37467bd24dd78",
+          "bdbc5e8081897c09a2eec98723af0869b029a17cf4a85a854fc37467bd24dd78"
+        ],
+        "rgba_sha256": [
+          "fcc8697ed274e1bce4eb8c0585d68bca71851e0f4b01e8763ebcfd2910e43e2a",
+          "fcc8697ed274e1bce4eb8c0585d68bca71851e0f4b01e8763ebcfd2910e43e2a",
+          "fcc8697ed274e1bce4eb8c0585d68bca71851e0f4b01e8763ebcfd2910e43e2a"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "150": {
+        "png_sha256": [
+          "1df805d5bba9251c483cad1ff34ab0f41f286071c8d525d1eca3f86d347efd20",
+          "1df805d5bba9251c483cad1ff34ab0f41f286071c8d525d1eca3f86d347efd20",
+          "1df805d5bba9251c483cad1ff34ab0f41f286071c8d525d1eca3f86d347efd20"
+        ],
+        "rgba_sha256": [
+          "0a382ef7218750a9d161692ca20596cddf628ec99c879fca54b16f895531c305",
+          "0a382ef7218750a9d161692ca20596cddf628ec99c879fca54b16f895531c305",
+          "0a382ef7218750a9d161692ca20596cddf628ec99c879fca54b16f895531c305"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "210": {
+        "png_sha256": [
+          "57c2a80ee4d098103de2ef236e25574e7484a04e7a5905e2f7eab978cfbc80de",
+          "39cb690aa11f43f1a72e523bf965af22038c9acc951946766750d59ccc084f2e",
+          "57c2a80ee4d098103de2ef236e25574e7484a04e7a5905e2f7eab978cfbc80de"
+        ],
+        "rgba_sha256": [
+          "e0f6503a004956fdc36e7580de7fd99c005ae15125e2d60fb7cb1bf63a83f0a0",
+          "043cebfbff36184f54e7705d80c66b02fbf5982c4dedcd00934a23eeb396a1c2",
+          "e0f6503a004956fdc36e7580de7fd99c005ae15125e2d60fb7cb1bf63a83f0a0"
+        ],
+        "diffs": [
+          {
+            "changed": 5,
+            "percent": 0.00024112654320987653,
+            "max": 1,
+            "mean_rgb": 8.037551440329218e-07,
+            "mean_shift_rgb": [
+              4.822530864197531e-07,
+              4.822530864197531e-07,
+              1.4467592592592592e-06
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 5,
+            "percent": 0.00024112654320987653,
+            "max": 1,
+            "mean_rgb": 8.037551440329218e-07,
+            "mean_shift_rgb": [
+              -4.822530864197531e-07,
+              -4.822530864197531e-07,
+              -1.4467592592592592e-06
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "270": {
+        "png_sha256": [
+          "e2ba829557162bf64f4c769f010622ff9f37f8c794436e9dfad06b636575a129",
+          "e2ba829557162bf64f4c769f010622ff9f37f8c794436e9dfad06b636575a129",
+          "e2ba829557162bf64f4c769f010622ff9f37f8c794436e9dfad06b636575a129"
+        ],
+        "rgba_sha256": [
+          "6b27194c4755202bb995df7d5134976a22f357af948c4da8747b85e60c9bbb04",
+          "6b27194c4755202bb995df7d5134976a22f357af948c4da8747b85e60c9bbb04",
+          "6b27194c4755202bb995df7d5134976a22f357af948c4da8747b85e60c9bbb04"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "325": {
+        "png_sha256": [
+          "42f117db053f9af9a2afc4e6db0fe73fd8e8372ebe03a97d766dcad3b7f90515",
+          "f655e3f06dc410be81de116f3eadb1be66d5c6c3c46ad5b8dd400c7bcfd92f31",
+          "894ca3a9241b1d7b4a60ee99b742310d40fcf2c4514cfdc6c056850e398b5b56"
+        ],
+        "rgba_sha256": [
+          "116264ad1446c9913f67650f94d237f19d61cb340fc161fd02059a75d2f43036",
+          "45100f81193d6435eddabeb4a2ab654cc70202ccbfd5401b637c97486e79df8f",
+          "35976d5ceed68864a451d992a60248f9c57e0413df9ce12ed4253a0f303562d3"
+        ],
+        "diffs": [
+          {
+            "changed": 3,
+            "percent": 0.00014467592592592592,
+            "max": 1,
+            "mean_rgb": 4.822530864197531e-07,
+            "mean_shift_rgb": [
+              9.645061728395062e-07,
+              0.0,
+              -4.822530864197531e-07
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 40,
+            "percent": 0.0019290123456790122,
+            "max": 2,
+            "mean_rgb": 8.519804526748972e-06,
+            "mean_shift_rgb": [
+              5.787037037037037e-06,
+              4.340277777777778e-06,
+              1.253858024691358e-05
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 43,
+            "percent": 0.0020736882716049384,
+            "max": 2,
+            "mean_rgb": 9.002057613168725e-06,
+            "mean_shift_rgb": [
+              4.822530864197531e-06,
+              4.340277777777778e-06,
+              1.3020833333333334e-05
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "390": {
+        "png_sha256": [
+          "a7884352d2e25eb1315a1e0626cc813b3c707494201656e9a0ab37be51eb6352",
+          "f4a528eca9e319e0523a0568bab462d747d332c5c49c3c71911b36f226fa0de2",
+          "f4a528eca9e319e0523a0568bab462d747d332c5c49c3c71911b36f226fa0de2"
+        ],
+        "rgba_sha256": [
+          "99a9a3e4248be06db6d196fe983031f4f8786443df33b4d17a4d60800ed39fb1",
+          "6613947b412622b9f30b0eab19f294206eb8a46582e7873fe1a61a5d18d2df5a",
+          "6613947b412622b9f30b0eab19f294206eb8a46582e7873fe1a61a5d18d2df5a"
+        ],
+        "diffs": [
+          {
+            "changed": 1,
+            "percent": 4.8225308641975306e-05,
+            "max": 1,
+            "mean_rgb": 1.6075102880658437e-07,
+            "mean_shift_rgb": [
+              0.0,
+              4.822530864197531e-07,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 1,
+            "percent": 4.8225308641975306e-05,
+            "max": 1,
+            "mean_rgb": 1.6075102880658437e-07,
+            "mean_shift_rgb": [
+              0.0,
+              4.822530864197531e-07,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "450": {
+        "png_sha256": [
+          "88644a77effb467b6d06dc05dcc482df2db55131b596a770c1efbe9ca5881543",
+          "88644a77effb467b6d06dc05dcc482df2db55131b596a770c1efbe9ca5881543",
+          "88644a77effb467b6d06dc05dcc482df2db55131b596a770c1efbe9ca5881543"
+        ],
+        "rgba_sha256": [
+          "1d398c0320d5741ea4f18a6eec73b8dd9fdef8b73cae35978986e3e284651767",
+          "1d398c0320d5741ea4f18a6eec73b8dd9fdef8b73cae35978986e3e284651767",
+          "1d398c0320d5741ea4f18a6eec73b8dd9fdef8b73cae35978986e3e284651767"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "510": {
+        "png_sha256": [
+          "0f6a1fed426ab69e8c66fa4bba63d6cf9590baaf277884ae4521bebc5a6d2d9d",
+          "ff6c81f4ae515b7b4b918ec496eeaa58c4a00473e5c4bf8297fd97dc60c0c9f2",
+          "6971fc180ebdfd635bdd9fc1068caa6665dd9091800df94c7d647542bbc293fb"
+        ],
+        "rgba_sha256": [
+          "8cf1f4978e1d41b7fac206b85ebd09924754e7c05ccbd7f5c38e853776f4733c",
+          "2484762464ac48bfd8b3ad48c705ae3af610f8525778837d302de0eb05608dac",
+          "c63ad8dff17b7b7a0467735e419dc512ebf08d237430ecd5e416c773c70d5797"
+        ],
+        "diffs": [
+          {
+            "changed": 4,
+            "percent": 0.00019290123456790122,
+            "max": 1,
+            "mean_rgb": 6.430041152263375e-07,
+            "mean_shift_rgb": [
+              0.0,
+              4.822530864197531e-07,
+              -4.822530864197531e-07
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 2,
+            "percent": 9.645061728395061e-05,
+            "max": 1,
+            "mean_rgb": 3.2150205761316875e-07,
+            "mean_shift_rgb": [
+              -4.822530864197531e-07,
+              0.0,
+              -4.822530864197531e-07
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 2,
+            "percent": 9.645061728395061e-05,
+            "max": 1,
+            "mean_rgb": 3.2150205761316875e-07,
+            "mean_shift_rgb": [
+              -4.822530864197531e-07,
+              -4.822530864197531e-07,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "570": {
+        "png_sha256": [
+          "3354baf207d505601d2e28f50bafed85e05cf68ae5248627edf93b30269a4eb9",
+          "3354baf207d505601d2e28f50bafed85e05cf68ae5248627edf93b30269a4eb9",
+          "969440c60ab0e4afca1f46cace757e0eb8b7754d32f5cab0fa9ba3c5ec5dde81"
+        ],
+        "rgba_sha256": [
+          "cd4f75ec0920af16f77aba2270ba6386c116dc9933bf59fee29cdf58607148ea",
+          "cd4f75ec0920af16f77aba2270ba6386c116dc9933bf59fee29cdf58607148ea",
+          "b02c380e74ed47f1e0493241f3652e4d549f0e7d081329dc96a1fd01aa967c2f"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 1,
+            "percent": 4.8225308641975306e-05,
+            "max": 1,
+            "mean_rgb": 1.6075102880658437e-07,
+            "mean_shift_rgb": [
+              0.0,
+              -4.822530864197531e-07,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 1,
+            "percent": 4.8225308641975306e-05,
+            "max": 1,
+            "mean_rgb": 1.6075102880658437e-07,
+            "mean_shift_rgb": [
+              0.0,
+              -4.822530864197531e-07,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      }
+    },
+    "Raster2D": {
+      "30": {
+        "png_sha256": [
+          "7ac24cb250acac227583cad114c5677e2ff6f984dd225575dfa5df2014ab65ce",
+          "7ac24cb250acac227583cad114c5677e2ff6f984dd225575dfa5df2014ab65ce",
+          "7ac24cb250acac227583cad114c5677e2ff6f984dd225575dfa5df2014ab65ce"
+        ],
+        "rgba_sha256": [
+          "b0aa67d445c65e008a29e08164b819c84094eb2fdbc4aa2d5ef7b52ff6bd1f27",
+          "b0aa67d445c65e008a29e08164b819c84094eb2fdbc4aa2d5ef7b52ff6bd1f27",
+          "b0aa67d445c65e008a29e08164b819c84094eb2fdbc4aa2d5ef7b52ff6bd1f27"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "90": {
+        "png_sha256": [
+          "1a71e18b5d9c9951ed388766bbfdc7e76b4964632daadae92515d7ab047ee902",
+          "1a71e18b5d9c9951ed388766bbfdc7e76b4964632daadae92515d7ab047ee902",
+          "1a71e18b5d9c9951ed388766bbfdc7e76b4964632daadae92515d7ab047ee902"
+        ],
+        "rgba_sha256": [
+          "29e8157d7912c42ea4365394766a896457e62bb4495bbb9934bdf52e5273ef2e",
+          "29e8157d7912c42ea4365394766a896457e62bb4495bbb9934bdf52e5273ef2e",
+          "29e8157d7912c42ea4365394766a896457e62bb4495bbb9934bdf52e5273ef2e"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "150": {
+        "png_sha256": [
+          "ed5d8b670de36ce2bfe49c91792e86414399757cd2c2cd61a8e5a559daf56f17",
+          "ed5d8b670de36ce2bfe49c91792e86414399757cd2c2cd61a8e5a559daf56f17",
+          "ed5d8b670de36ce2bfe49c91792e86414399757cd2c2cd61a8e5a559daf56f17"
+        ],
+        "rgba_sha256": [
+          "62edb44e62c0be0f7d69bb91883af257615d0c43915d29c679eca208aca579e1",
+          "62edb44e62c0be0f7d69bb91883af257615d0c43915d29c679eca208aca579e1",
+          "62edb44e62c0be0f7d69bb91883af257615d0c43915d29c679eca208aca579e1"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "210": {
+        "png_sha256": [
+          "f6685c7aa10a72e9e7a60c60f801884d852cd577c8e70347cf8e81f20828a1ae",
+          "f6685c7aa10a72e9e7a60c60f801884d852cd577c8e70347cf8e81f20828a1ae",
+          "f6685c7aa10a72e9e7a60c60f801884d852cd577c8e70347cf8e81f20828a1ae"
+        ],
+        "rgba_sha256": [
+          "0249c4baa16d97ceb6520195d15e4f84a45c5f07c5d02b2d113aa597f9cdc9ee",
+          "0249c4baa16d97ceb6520195d15e4f84a45c5f07c5d02b2d113aa597f9cdc9ee",
+          "0249c4baa16d97ceb6520195d15e4f84a45c5f07c5d02b2d113aa597f9cdc9ee"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "270": {
+        "png_sha256": [
+          "ac6c53be62e9e63a3d0b414152f2f1ab9091fbe124fbc919bf7f8df2b3786cb6",
+          "ac6c53be62e9e63a3d0b414152f2f1ab9091fbe124fbc919bf7f8df2b3786cb6",
+          "ac6c53be62e9e63a3d0b414152f2f1ab9091fbe124fbc919bf7f8df2b3786cb6"
+        ],
+        "rgba_sha256": [
+          "9d4f78b3d0f978340a4e2c91f8b3ecf8e67074f0cf70b264653118b8f45f8342",
+          "9d4f78b3d0f978340a4e2c91f8b3ecf8e67074f0cf70b264653118b8f45f8342",
+          "9d4f78b3d0f978340a4e2c91f8b3ecf8e67074f0cf70b264653118b8f45f8342"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "325": {
+        "png_sha256": [
+          "43c9d6bd02114ad8f6e531bf1eabf5343e98d5382b15bd61537ce1486019cb94",
+          "43c9d6bd02114ad8f6e531bf1eabf5343e98d5382b15bd61537ce1486019cb94",
+          "43c9d6bd02114ad8f6e531bf1eabf5343e98d5382b15bd61537ce1486019cb94"
+        ],
+        "rgba_sha256": [
+          "73b838a4b495294d1912d5466ef4ee6d44b1f8326380fb54b316bc11785cd0aa",
+          "73b838a4b495294d1912d5466ef4ee6d44b1f8326380fb54b316bc11785cd0aa",
+          "73b838a4b495294d1912d5466ef4ee6d44b1f8326380fb54b316bc11785cd0aa"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "390": {
+        "png_sha256": [
+          "68ac5e93fe704f0912914235566199d690a00a7651ab9da77e5f26a2586f621a",
+          "3488fcb2988bf77779c2d1e7791f0c16b343c0f9b7e71ca3af2c7de334260d6f",
+          "3488fcb2988bf77779c2d1e7791f0c16b343c0f9b7e71ca3af2c7de334260d6f"
+        ],
+        "rgba_sha256": [
+          "db664900cbedd8611caccf69963cde2fb3dca9e60d137206f30ab2862d9e5fb8",
+          "660ce84855307fabcb8880f05cbfe79e6e913ba30b665d633332268bc0dfcb38",
+          "660ce84855307fabcb8880f05cbfe79e6e913ba30b665d633332268bc0dfcb38"
+        ],
+        "diffs": [
+          {
+            "changed": 27,
+            "percent": 0.0013020833333333333,
+            "max": 5,
+            "mean_rgb": 1.4306841563786008e-05,
+            "mean_shift_rgb": [
+              -2.218364197530864e-05,
+              -1.4467592592592593e-05,
+              -4.340277777777778e-06
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 27,
+            "percent": 0.0013020833333333333,
+            "max": 5,
+            "mean_rgb": 1.4306841563786008e-05,
+            "mean_shift_rgb": [
+              -2.218364197530864e-05,
+              -1.4467592592592593e-05,
+              -4.340277777777778e-06
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "450": {
+        "png_sha256": [
+          "de2e0026ab9b8542dd542f3dd5c0a57279cdef3d28d6e20aec12fa76d1179bdd",
+          "de2e0026ab9b8542dd542f3dd5c0a57279cdef3d28d6e20aec12fa76d1179bdd",
+          "de2e0026ab9b8542dd542f3dd5c0a57279cdef3d28d6e20aec12fa76d1179bdd"
+        ],
+        "rgba_sha256": [
+          "3eb6d1db0db10a0c782414df5ebb2080fdd66719de3aad5cd577c70ee5f362ce",
+          "3eb6d1db0db10a0c782414df5ebb2080fdd66719de3aad5cd577c70ee5f362ce",
+          "3eb6d1db0db10a0c782414df5ebb2080fdd66719de3aad5cd577c70ee5f362ce"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "510": {
+        "png_sha256": [
+          "ba16b4f123e764f83afeb8813b339629f0a03ab437f0a4af02be34f4b3883ddd",
+          "ba16b4f123e764f83afeb8813b339629f0a03ab437f0a4af02be34f4b3883ddd",
+          "ba16b4f123e764f83afeb8813b339629f0a03ab437f0a4af02be34f4b3883ddd"
+        ],
+        "rgba_sha256": [
+          "b35253c31f0ab1e977828da99ffe592c15f4d7ac7b666d354d4ef00533da9748",
+          "b35253c31f0ab1e977828da99ffe592c15f4d7ac7b666d354d4ef00533da9748",
+          "b35253c31f0ab1e977828da99ffe592c15f4d7ac7b666d354d4ef00533da9748"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      },
+      "570": {
+        "png_sha256": [
+          "e4bd5d8a158b7c507a7222e3ef24793ea466dcaa1f02a17bad5e845f411a0c0b",
+          "e4bd5d8a158b7c507a7222e3ef24793ea466dcaa1f02a17bad5e845f411a0c0b",
+          "e4bd5d8a158b7c507a7222e3ef24793ea466dcaa1f02a17bad5e845f411a0c0b"
+        ],
+        "rgba_sha256": [
+          "99568ce114723d9fb79d09219704052ada216c79055b8f5c563a30ca0ac4862c",
+          "99568ce114723d9fb79d09219704052ada216c79055b8f5c563a30ca0ac4862c",
+          "99568ce114723d9fb79d09219704052ada216c79055b8f5c563a30ca0ac4862c"
+        ],
+        "diffs": [
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          },
+          {
+            "changed": 0,
+            "percent": 0.0,
+            "max": 0,
+            "mean_rgb": 0.0,
+            "mean_shift_rgb": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "alpha_changed": 0
+          }
+        ],
+        "state_match": true,
+        "varying_cards": []
+      }
+    }
+  }
+}

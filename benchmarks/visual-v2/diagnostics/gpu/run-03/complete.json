@@ -1,0 +1,7 @@
+{
+  "modes": [],
+  "determinism": [
+    "RTX",
+    "Raster2D"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "modes": [
+    "Intel",
+    "RTX"
+  ],
+  "determinism": [
+    "Intel",
+    "RTX"
+  ]
+}

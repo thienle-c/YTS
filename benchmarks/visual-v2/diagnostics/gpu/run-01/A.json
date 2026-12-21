@@ -1,0 +1,1312 @@
+{
+  "id": "A",
+  "argv": [
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "--disable-field-trial-config",
+    "--disable-background-networking",
+    "--disable-background-timer-throttling",
+    "--disable-backgrounding-occluded-windows",
+    "--disable-back-forward-cache",
+    "--disable-breakpad",
+    "--disable-component-extensions-with-background-pages",
+    "--disable-component-update",
+    "--no-default-browser-check",
+    "--disable-default-apps",
+    "--disable-dev-shm-usage",
+    "--disable-edgeupdater",
+    "--disable-extensions",
+    "--disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion",
+    "--enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies",
+    "--allow-pre-commit-input",
+    "--disable-prompt-on-repost",
+    "--disable-renderer-backgrounding",
+    "--disable-updater-scheduler",
+    "--force-color-profile=srgb",
+    "--metrics-recording-only",
+    "--optimization-guide-performance-class=8",
+    "--no-first-run",
+    "--password-store=basic",
+    "--use-mock-keychain",
+    "--no-service-autorun",
+    "--disable-search-engine-choice-screen",
+    "--edge-skip-compat-layer-relaunch",
+    "--disable-stack-profiler",
+    "--disable-infobars",
+    "--disable-sync",
+    "--do-not-de-elevate",
+    "--headless",
+    "--hide-scrollbars",
+    "--mute-audio",
+    "--blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4",
+    "--enable-automation",
+    "--ignore-gpu-blocklist",
+    "--enable-webgl",
+    "--enable-gpu-rasterization",
+    "--use-angle=d3d11",
+    "--user-data-dir=C:\\Users\\thien\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-2QXaN3",
+    "--remote-debugging-pipe",
+    "--no-startup-window",
+    "--noerrdialogs",
+    "--flag-switches-begin",
+    "--flag-switches-end"
+  ],
+  "browser": "159.0.8154.108",
+  "pid": 22132,
+  "env": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "precision": {
+      "VERTEX_SHADER": {
+        "HIGH_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "MEDIUM_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "LOW_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        }
+      },
+      "FRAGMENT_SHADER": {
+        "HIGH_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "MEDIUM_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        },
+        "LOW_FLOAT": {
+          "rangeMin": 127,
+          "rangeMax": 127,
+          "bits": 23
+        }
+      }
+    },
+    "attributes": {
+      "alpha": true,
+      "antialias": false,
+      "depth": true,
+      "desynchronized": false,
+      "failIfMajorPerformanceCaveat": false,
+      "powerPreference": "default",
+      "premultipliedAlpha": true,
+      "preserveDrawingBuffer": true,
+      "stencil": true,
+      "xrCompatible": false
+    },
+    "three": "160"
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(62,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+  ],
+  "frames": [
+    {
+      "f": 0,
+      "ms": 48.31640000000061
+    },
+    {
+      "f": 15,
+      "ms": 46.735999999999876
+    },
+    {
+      "f": 30,
+      "ms": 45.44960000000083
+    },
+    {
+      "f": 45,
+      "ms": 49.95439999999962
+    },
+    {
+      "f": 59,
+      "ms": 46.88619999999992
+    },
+    {
+      "f": 360,
+      "ms": 741.9623000000001
+    },
+    {
+      "f": 375,
+      "ms": 743.8640999999998
+    },
+    {
+      "f": 390,
+      "ms": 753.0200999999997
+    },
+    {
+      "f": 405,
+      "ms": 835.8030999999992
+    },
+    {
+      "f": 419,
+      "ms": 802.0060999999987
+    },
+    {
+      "f": 420,
+      "ms": 48.69419999999991
+    },
+    {
+      "f": 435,
+      "ms": 46.30829999999878
+    },
+    {
+      "f": 450,
+      "ms": 46.867200000000594
+    },
+    {
+      "f": 465,
+      "ms": 50.67319999999927
+    },
+    {
+      "f": 479,
+      "ms": 47.059800000000905
+    },
+    {
+      "f": 540,
+      "ms": 99.83040000000074
+    },
+    {
+      "f": 555,
+      "ms": 102.05309999999918
+    },
+    {
+      "f": 570,
+      "ms": 103.65090000000055
+    },
+    {
+      "f": 585,
+      "ms": 106.0598000000009
+    },
+    {
+      "f": 599,
+      "ms": 103.86490000000049
+    }
+  ],
+  "start": 1797845266424,
+  "end": 1797845271531,
+  "telemetry": {
+    "counters": [
+      {
+        "time": 1797845263711,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 82780160,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 644694000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845263927,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108322816,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1009029120,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 3.58887577
+      },
+      {
+        "time": 1797845264039,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108347392,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1061736450,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 11.310771
+      },
+      {
+        "time": 1797845264151,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108347392,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1114447870,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.811174
+      },
+      {
+        "time": 1797845264262,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108347392,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1167155200,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.775771
+      },
+      {
+        "time": 1797845264374,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108347392,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1233039360,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 12.0793924
+      },
+      {
+        "time": 1797845264485,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108478464,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1285746690,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.711389
+      },
+      {
+        "time": 1797845264594,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.834695339,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 22.6105957
+      },
+      {
+        "time": 1797845264703,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.88176
+      },
+      {
+        "time": 1797845264830,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.91524363
+      },
+      {
+        "time": 1797845264941,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 2.58294415
+      },
+      {
+        "time": 1797845265053,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845265165,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.947934
+      },
+      {
+        "time": 1797845265277,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313677310,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.04974461
+      },
+      {
+        "time": 1797845265388,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 108609536,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1313620000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.8016798,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 13.8766308
+      },
+      {
+        "time": 1797845265500,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 107556864,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1312567300,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.569534,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.44125271
+      },
+      {
+        "time": 1797845265609,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 107700224,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1312567300,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7825553,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 7.196634
+      },
+      {
+        "time": 1797845265719,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 99594240,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306247170,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.686167,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 10.40668
+      },
+      {
+        "time": 1797845265831,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.527133
+      },
+      {
+        "time": 1797845265942,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.646767
+      },
+      {
+        "time": 1797845266054,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.824649
+      },
+      {
+        "time": 1797845266166,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.622175
+      },
+      {
+        "time": 1797845266278,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.555552
+      },
+      {
+        "time": 1797845266390,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 96931840,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1306239000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.993243
+      },
+      {
+        "time": 1797845266501,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.78160071,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 10.5180416
+      },
+      {
+        "time": 1797845266611,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.617799,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 7.877205
+      },
+      {
+        "time": 1797845266722,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.8382616,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.93739939
+      },
+      {
+        "time": 1797845266834,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7892977,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.62655544
+      },
+      {
+        "time": 1797845266945,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 4.431639
+      },
+      {
+        "time": 1797845267057,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.701799
+      },
+      {
+        "time": 1797845267168,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.77580452
+      },
+      {
+        "time": 1797845267279,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.2330966
+      },
+      {
+        "time": 1797845267391,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.94928169
+      },
+      {
+        "time": 1797845267500,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7614271,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.042973
+      },
+      {
+        "time": 1797845267612,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291587580,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.82310772
+      },
+      {
+        "time": 1797845267723,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291456510,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.15225363
+      },
+      {
+        "time": 1797845267835,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291456510,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.81329155
+      },
+      {
+        "time": 1797845267963,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 87085060,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1291456510,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.946107
+      },
+      {
+        "time": 1797845268075,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86700030,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1258811390,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.75886
+      },
+      {
+        "time": 1797845268186,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1191952380,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 7.15540457
+      },
+      {
+        "time": 1797845268297,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1187098620,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.00746834,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.94195032
+      },
+      {
+        "time": 1797845268409,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1187098620,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 11.746932
+      },
+      {
+        "time": 1797845268520,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1187098620,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.37877309
+      },
+      {
+        "time": 1797845268632,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1187098620,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845268743,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1187098620,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 13.7612648
+      },
+      {
+        "time": 1797845268855,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.983169
+      },
+      {
+        "time": 1797845268967,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7498815,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 8.181597
+      },
+      {
+        "time": 1797845269078,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 3.549071
+      },
+      {
+        "time": 1797845269189,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 4.08351326
+      },
+      {
+        "time": 1797845269299,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 12.2998018
+      },
+      {
+        "time": 1797845269410,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845269522,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 13.6935062
+      },
+      {
+        "time": 1797845269648,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.250935
+      },
+      {
+        "time": 1797845269775,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 5.09003258
+      },
+      {
+        "time": 1797845269885,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.9085837,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 8.15867
+      },
+      {
+        "time": 1797845269997,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 4.665187
+      },
+      {
+        "time": 1797845270108,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.381066
+      },
+      {
+        "time": 1797845270219,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1178710000,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845270331,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 0
+      },
+      {
+        "time": 1797845270440,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 10.8134117
+      },
+      {
+        "time": 1797845270552,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 7.19498444
+      },
+      {
+        "time": 1797845270664,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 6.618306
+      },
+      {
+        "time": 1797845270790,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86147070,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 2.151522,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 11.5320511
+      },
+      {
+        "time": 1797845270902,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7240567,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 11.5163708
+      },
+      {
+        "time": 1797845271014,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.50314438,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 4.76694727
+      },
+      {
+        "time": 1797845271121,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.788867,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 12.8544626
+      },
+      {
+        "time": 1797845271231,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.7462153,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 7.511899
+      },
+      {
+        "time": 1797845271343,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 0.8261895,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 3.90899682
+      },
+      {
+        "time": 1797845271454,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Shared Usage": 86278140,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Dedicated Usage": 0,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0/Dedicated Usage": 1174515710,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0/Shared Usage": 43622400,
+        "pid_22132_luid_0x00000000_0x00010CF3_phys_0_eng_0_engtype_3D/Utilization Percentage": 1.01947045,
+        "pid_22132_luid_0x00000000_0x00011128_phys_0_eng_0_engtype_3D/Utilization Percentage": 9.525464
+      }
+    ],
+    "nvidia": [
+      {
+        "time": 1797845263064,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 5274,
+        "used": 721,
+        "util": 0
+      },
+      {
+        "time": 1797845263221,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 5272,
+        "used": 723,
+        "util": 0
+      },
+      {
+        "time": 1797845263379,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 5144,
+        "used": 851,
+        "util": 5
+      },
+      {
+        "time": 1797845263536,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 5070,
+        "used": 925,
+        "util": 5
+      },
+      {
+        "time": 1797845263692,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 5001,
+        "used": 994,
+        "util": 2
+      },
+      {
+        "time": 1797845263847,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4704,
+        "used": 1291,
+        "util": 16
+      },
+      {
+        "time": 1797845264007,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4628,
+        "used": 1367,
+        "util": 16
+      },
+      {
+        "time": 1797845264167,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4540,
+        "used": 1455,
+        "util": 10
+      },
+      {
+        "time": 1797845264326,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4465,
+        "used": 1530,
+        "util": 13
+      },
+      {
+        "time": 1797845264485,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4390,
+        "used": 1605,
+        "util": 13
+      },
+      {
+        "time": 1797845264640,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4405,
+        "used": 1590,
+        "util": 13
+      },
+      {
+        "time": 1797845264799,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4456,
+        "used": 1539,
+        "util": 13
+      },
+      {
+        "time": 1797845264957,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4478,
+        "used": 1517,
+        "util": 15
+      },
+      {
+        "time": 1797845265117,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4478,
+        "used": 1517,
+        "util": 7
+      },
+      {
+        "time": 1797845265277,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4478,
+        "used": 1517,
+        "util": 7
+      },
+      {
+        "time": 1797845265436,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4478,
+        "used": 1517,
+        "util": 6
+      },
+      {
+        "time": 1797845265594,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4479,
+        "used": 1516,
+        "util": 9
+      },
+      {
+        "time": 1797845265751,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4485,
+        "used": 1510,
+        "util": 9
+      },
+      {
+        "time": 1797845265909,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4485,
+        "used": 1510,
+        "util": 6
+      },
+      {
+        "time": 1797845266069,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4485,
+        "used": 1510,
+        "util": 6
+      },
+      {
+        "time": 1797845266230,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4485,
+        "used": 1510,
+        "util": 6
+      },
+      {
+        "time": 1797845266390,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4485,
+        "used": 1510,
+        "util": 8
+      },
+      {
+        "time": 1797845266548,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 8
+      },
+      {
+        "time": 1797845266706,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 10
+      },
+      {
+        "time": 1797845266866,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 8
+      },
+      {
+        "time": 1797845267025,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 8
+      },
+      {
+        "time": 1797845267184,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 6
+      },
+      {
+        "time": 1797845267343,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 8
+      },
+      {
+        "time": 1797845267500,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 8
+      },
+      {
+        "time": 1797845267660,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 9
+      },
+      {
+        "time": 1797845267819,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 9
+      },
+      {
+        "time": 1797845267978,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4499,
+        "used": 1496,
+        "util": 6
+      },
+      {
+        "time": 1797845268137,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4551,
+        "used": 1444,
+        "util": 6
+      },
+      {
+        "time": 1797845268297,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4598,
+        "used": 1397,
+        "util": 6
+      },
+      {
+        "time": 1797845268456,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4598,
+        "used": 1397,
+        "util": 9
+      },
+      {
+        "time": 1797845268616,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4598,
+        "used": 1397,
+        "util": 6
+      },
+      {
+        "time": 1797845268775,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4606,
+        "used": 1389,
+        "util": 6
+      },
+      {
+        "time": 1797845268935,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4606,
+        "used": 1389,
+        "util": 8
+      },
+      {
+        "time": 1797845269094,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4606,
+        "used": 1389,
+        "util": 8
+      },
+      {
+        "time": 1797845269252,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4596,
+        "used": 1399,
+        "util": 8
+      },
+      {
+        "time": 1797845269410,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4596,
+        "used": 1399,
+        "util": 10
+      },
+      {
+        "time": 1797845269570,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4557,
+        "used": 1438,
+        "util": 10
+      },
+      {
+        "time": 1797845269727,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4570,
+        "used": 1425,
+        "util": 6
+      },
+      {
+        "time": 1797845269885,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4570,
+        "used": 1425,
+        "util": 13
+      },
+      {
+        "time": 1797845270045,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4570,
+        "used": 1425,
+        "util": 13
+      },
+      {
+        "time": 1797845270204,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4570,
+        "used": 1425,
+        "util": 16
+      },
+      {
+        "time": 1797845270363,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 6
+      },
+      {
+        "time": 1797845270520,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 6
+      },
+      {
+        "time": 1797845270680,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 6
+      },
+      {
+        "time": 1797845270838,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 11
+      },
+      {
+        "time": 1797845270998,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 11
+      },
+      {
+        "time": 1797845271152,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 11
+      },
+      {
+        "time": 1797845271311,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 11
+      },
+      {
+        "time": 1797845271470,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "driver": "621.24",
+        "total": 6144,
+        "free": 4574,
+        "used": 1421,
+        "util": 17
+      }
+    ],
+    "warnings": []
+  },
+  "contextLost": 0
+}

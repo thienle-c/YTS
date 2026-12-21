@@ -1,0 +1,11 @@
+{
+  "width":1080, "height":1920, "fps":30, "duration":20, "frames":600,
+  "shotLength":60, "seed":20261221, "jpeg":0.96, "three":"160",
+  "audio":false, "tts":false, "captions":false,
+  "offsets":[0,15,30,45,59], "extra":[322,325,327,332],
+  "cast":[
+    {"name":"Hero","seed":11,"tunic":"#307bc1","hair":"#63402b","skin":"#f5c9a0","pants":"#87502d"},
+    {"name":"Guard","seed":8,"tunic":"#9e3038","helmet":true,"belt":"#69412a","skin":"#ecd0b6"},
+    {"name":"Villager","seed":17,"tunic":"#edc379","cap":"#ad6634","skin":"#c99067"}
+  ]
+}

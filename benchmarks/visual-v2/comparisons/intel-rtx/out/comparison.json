@@ -1,0 +1,37 @@
+{
+  "versions": [
+    "v1.1",
+    "v1.1-rtx3060"
+  ],
+  "verified": [
+    145,
+    792
+  ],
+  "inputs": [
+    "stills/f0030.png",
+    "stills/f0090.png",
+    "stills/f0150.png",
+    "stills/f0210.png",
+    "stills/f0270.png",
+    "stills/f0325.png",
+    "stills/f0390.png",
+    "stills/f0450.png",
+    "stills/f0525.png",
+    "stills/f0539.png",
+    "stills/f0570.png"
+  ],
+  "warnings": [
+    "check camera, pose and animation source benchmarks/visual-v2/tools/fixture.mjs",
+    "environment/attributes",
+    "environment/renderer",
+    "environment/samples",
+    "environment/shadowMap",
+    "runtime camera/pose/animation coverage incomplete",
+    "shot or lighting metadata different/incomplete",
+    "software or driver version different/incomplete"
+  ],
+  "commonStateFrames": [],
+  "performance": {
+    "status": "N/A (missing metrics)"
+  }
+}
