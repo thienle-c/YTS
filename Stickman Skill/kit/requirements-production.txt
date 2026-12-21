@@ -1,0 +1,5 @@
+numpy==2.4.6
+Pillow==13.0.0
+imageio-ffmpeg==0.8.2
+playwright==1.66.1
+pycaps @ https://github.com/francozanardi/pycaps/archive/e2d36edfa08e3307d65b15bb20f17399dc2c9b40.zip

@@ -1,5 +1,6 @@
 // One-time geometry and material allocation. No frame-to-frame integration.
 export function landscape({T,world,M,clouds,particles,camera}){
+ if(world.userData.customSet)return {update(){},dispose(){}}
  const layer=new T.Group(),trees=[],cloudX=clouds.map(c=>c.position.x),roofs=[]
  world.traverse(o=>{
   if(o.material===M.cypress||o.material===M.pine)trees.push(o)

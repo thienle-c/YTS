@@ -54,6 +54,9 @@ export function prepare(scene,T,world,M,particles,clouds,camera){
    for(const c of window.probe.cards){
     for(const level of c.levels?.values()||[])level.tex.dispose()
     c.mesh.customDepthMaterial.dispose();c.mesh.userData.nd.dispose()
+    c.mat.dispose();c.blob.material.dispose();c.blob.geometry.dispose()
+    if(!c.levels)c.t.dispose()
+    c.levels?.clear()
    }
   }
  }

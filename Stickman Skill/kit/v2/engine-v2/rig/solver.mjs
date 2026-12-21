@@ -26,7 +26,7 @@ export function rig(o){
   const p=(phase+(s<0?.5:0))%1,stance=fast?.34:.5
   const hip=[300+dx+s*(49-29*side+5*Math.sin((o.hipYaw||0)*.01745)),675+dy]
   const shoulder=[300+dx+s*(89-44*side+7*Math.sin((o.shoulderYaw||0)*.01745)),465+dy]
-  let foot=[300+s*(61-side*37),940],hand=[300+s*145+dx,670+dy]
+  let foot=[300+s*(61-side*24),940],hand=[300+s*145+dx,670+dy]
   let contact=true
   if(moving){
    contact=p<stance

@@ -34,9 +34,9 @@ export function portrait(g,id,o,suit,style){
  else path('M-21 98 Q0 94 22 96',null,10)
  g.restore()
  }
- if(v.side>.61&&v.cos>-.35){
-   const n=v.sin*205;g.save();g.globalAlpha=Math.min(1,(v.side-.61)*5,Math.max(0,(v.cos+.35)*5))
-   path('M'+(n*.82)+' 0 Q'+n+' 28 '+(n*.82)+' 42',skin,8);g.restore()
+ if(v.side>.88&&v.cos>-.35){
+   const n=v.sin*184;g.save();g.globalAlpha=Math.min(1,(v.side-.88)*9,Math.max(0,(v.cos+.35)*5))
+   path('M'+(n*.75)+' 0 Q'+(n*1.15)+' 28 '+(n*.75)+' 42',skin,8);g.restore()
  }
  }
  const back=Math.max(0,Math.min(1,(-.02-v.cos)*2.85))

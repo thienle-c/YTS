@@ -290,6 +290,19 @@ import {prepare,opt} from './engine-v2/core/runtime.mjs'
   return true;
 };
 window.TOTAL = TOTAL;
+window.closeScene=()=>{
+ runtime.dispose()
+ const owned=new Set([rtColor,rtNd,rtInk,sun.shadow])
+ for(const graph of [scene,inkScene,dofScene])graph.traverse(o=>{
+  if(o.geometry)owned.add(o.geometry)
+  if(o.material){
+   owned.add(o.material)
+   for(const value of Object.values(o.material))if(value?.isTexture)owned.add(value)
+  }
+ })
+ for(const resource of owned)resource.dispose()
+ renderer.dispose()
+}
 window.ready = true;
 window.probe={renderer,scene,cards,revision:THREE.REVISION};Object.assign(window.probe,{T3:THREE,focus:dofU.focus,opt,runtime,world,camAt,dofAt,actorsAt,worldAt,T,fxAt});Object.assign(opt,{"style":"B","light":"B"});
 import {options} from './engine-v2/profiles/options.mjs'; import {quality,cameraPreset} from './quality.js';Object.assign(opt,options(9,{quality,cameraV2:cameraPreset==='cinematic'}));
