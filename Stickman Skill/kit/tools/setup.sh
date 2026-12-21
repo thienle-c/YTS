@@ -3,6 +3,10 @@
 # Needs: node >= 22.6 (type stripping), python3 + numpy, ffmpeg, git, Playwright Chromium (npx playwright install chromium if missing).
 set -e
 KIT="$(cd "$(dirname "$0")/.." && pwd)"; P="${1:?project dir}"
+engine="${2:-v1}"
+quality="${3:-balanced}"
+case "$engine:$quality" in v1:balanced|v1:quality|v2:balanced|v2:quality) ;; *) echo "Expected v1|v2 and balanced|quality" >&2; exit 2;; esac
+if [ -e "$P/web-v2" ] || [ -e "$P/visual.json" ]; then echo "Use a new project" >&2; exit 1; fi
 if [ -e "$P/finish.sh" ] || [ -e "$P/web/story.js" ] || [ -e "$P/finish_video.py" ]; then
   echo "Use a new project directory. Existing project: $P" >&2
   exit 1
@@ -31,5 +35,11 @@ cat "$P/web/toonbase.js" "$P/web/roman.js" > "$P/web/toon.js"
 # Avoid dangling global symlinks on Windows. Reuse installed Playwright.
 if ! (cd "$P" && node -e "try{require.resolve('playwright')}catch{require.resolve('playwright-core')}") 2>/dev/null; then
   npm install --prefix "$P" --prefer-offline --no-audit --no-fund --no-save playwright-core@1.66.1
+fi
+if [ "$engine" = v2 ]; then
+  cp -R "$P/web" "$P/web-v2"
+  cp -R "$KIT/v2/engine-v2" "$P/web-v2/"
+  cp "$KIT"/v2/scene/*.js "$P/web-v2/"
+  printf '{"visualEngine":"v2","quality":"%s"}\n' "$quality" > "$P/visual.json"
 fi
 echo "ready: $P   (after editing cast code run: cat web/toonbase.js web/roman.js > web/toon.js)"

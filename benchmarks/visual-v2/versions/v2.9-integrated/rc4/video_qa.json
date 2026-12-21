@@ -1,0 +1,133 @@
+{
+  "minute_twist_rc4_balanced": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5892 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.34929591049382713,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 20.17200000000048
+  },
+  "minute_twist_rc4_quality": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5895 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.34794560185185186,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 16.188000000000102
+  },
+  "minute_twist_rc4_cinematic": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 6122 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3655960648148148,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 15.953999999999724
+  },
+  "minute_twist_v1_vs_rc4": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 11384 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.33892746913580246,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.35021219135802467,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 28.686999999999898
+  },
+  "minute_twist_rc3_vs_rc4": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 12009 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.35889274691358025,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.3489583333333333,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 27.342999999999847
+  },
+  "minute_twist_balanced_vs_quality": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 2160x2000 [SAR 1:1 DAR 27:25], 12013 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "frames": 600,
+    "first": 0,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.3450520833333333,
+        "closerNeighbor": []
+      },
+      {
+        "maxError": 0.34346064814814814,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 30.71900000000005
+  },
+  "minute_twist_rc4_slowmotion": {
+    "stream": "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 4801 kb/s, 15 fps, 15 tbr, 15360 tbn (default)",
+    "frames": 300,
+    "first": 240,
+    "seconds": 20.0,
+    "orderedPTS": true,
+    "faststart": true,
+    "duplicates": 0,
+    "spans": [],
+    "panes": [
+      {
+        "maxError": 0.31495949074074076,
+        "closerNeighbor": []
+      }
+    ],
+    "encodeSec": 7.436999999999898
+  }
+}

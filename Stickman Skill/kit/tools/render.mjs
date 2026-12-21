@@ -43,9 +43,17 @@ const MIME = {
   '.svg': 'image/svg+xml',
 };
 
-const root = path.resolve(process.env.WEB || 'web');
+const visual = fs.existsSync('visual.json') ? JSON.parse(fs.readFileSync('visual.json','utf8')) : {};
+const engine = visual.visualEngine ?? 'v1', quality = visual.quality ?? 'balanced';
+if (!['v1','v2'].includes(engine) || !['balanced','quality'].includes(quality)) throw Error('Invalid visual.json');
+const root = path.resolve(process.env.WEB || (engine==='v2' ? 'web-v2' : 'web'));
+if (!fs.existsSync(path.join(root,'index.html'))) throw Error('Missing web entry '+root);
 const srv = http.createServer((req, res) => {
   const rel = decodeURIComponent((req.url || '/').split('?')[0]).replace(/^\/+/, '');
+  if(engine==='v2' && rel==='quality.js'){
+    res.writeHead(200,{'Content-Type':MIME['.js']});
+    return res.end("export const quality='"+(quality==='balanced'?'Balanced':'Quality')+"'");
+  }
   const p = path.resolve(root, rel || 'index.html');
   if (!p.startsWith(root) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) {
     res.writeHead(404);

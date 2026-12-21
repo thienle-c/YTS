@@ -1,0 +1,200 @@
+{
+  "gpu": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "attributes": {
+      "alpha": true,
+      "antialias": false,
+      "depth": true,
+      "desynchronized": false,
+      "failIfMajorPerformanceCaveat": false,
+      "powerPreference": "default",
+      "premultipliedAlpha": true,
+      "preserveDrawingBuffer": true,
+      "stencil": true,
+      "xrCompatible": false
+    },
+    "three": "160",
+    "width": 1080,
+    "height": 1920,
+    "samples": 4,
+    "shadowMap": 2,
+    "timer": true
+  },
+  "cases": [
+    {
+      "name": "legacy",
+      "f": 30,
+      "hash": "0d6a65873cbb3b80dccf3c04e2ae26ffe77606ebe4fa67c90e6009dcb137faa8",
+      "textures": 15,
+      "count": 1
+    },
+    {
+      "name": "lightingV2",
+      "f": 150,
+      "hash": "3852fa7e90c6acb189770d23b3a5a8c827d7cc07df626453b264731242537e3d",
+      "textures": 17,
+      "count": 1
+    },
+    {
+      "name": "lightingV2 off",
+      "f": 150,
+      "hash": "29c3b95877bb3a541b606962d79847170587b67c86cade5b55fe18d0bbe6754c",
+      "textures": 17,
+      "count": 1
+    },
+    {
+      "name": "characterDesignV2",
+      "f": 30,
+      "hash": "847235475d7494aaef82f6ed543c27d1a5a695672eccce34e122a8904d6ab265",
+      "textures": 17,
+      "count": 1
+    },
+    {
+      "name": "characterDesignV2 off",
+      "f": 30,
+      "hash": "0922fe815a899f15825020db64f4e6161af30defa3c9d782520ed36d5756284a",
+      "textures": 17,
+      "count": 1
+    },
+    {
+      "name": "multiAngleV2",
+      "f": 210,
+      "hash": "4ec5261cbf6d874f5a9b02fce5985a9d31ba42bdbbd15fb12217627821e43f4e",
+      "textures": 19,
+      "count": 2
+    },
+    {
+      "name": "multiAngleV2 off",
+      "f": 210,
+      "hash": "797f84e8400bcb2ee96a2221cae7b91c25424ad39bb0b75baa008715d4ef9221",
+      "textures": 19,
+      "count": 2
+    },
+    {
+      "name": "facialAnimationV2",
+      "f": 150,
+      "hash": "3852fa7e90c6acb189770d23b3a5a8c827d7cc07df626453b264731242537e3d",
+      "textures": 19,
+      "count": 1
+    },
+    {
+      "name": "facialAnimationV2 off",
+      "f": 150,
+      "hash": "ca3c0f349e24e23654c0b579ae550009bacfb6f5c3896a7d98ba4ea37637132a",
+      "textures": 19,
+      "count": 1
+    },
+    {
+      "name": "bodyRigV2",
+      "f": 270,
+      "hash": "5a1a4b793ffbeed5e378e0074c164b0bf1973898280c32cde179a413ee5ae989",
+      "textures": 20,
+      "count": 2
+    },
+    {
+      "name": "bodyRigV2 off",
+      "f": 270,
+      "hash": "7f0c1c75472f40dc20fc2304230c0c0e21cc60df94cd8d688ed89cb026a44a33",
+      "textures": 20,
+      "count": 2
+    },
+    {
+      "name": "secondaryMotionV2",
+      "f": 332,
+      "hash": "1da7f39ad2aaaaa0ba293c4416660250c668ca4e3b69126c2008a705af00c52a",
+      "textures": 22,
+      "count": 2
+    },
+    {
+      "name": "secondaryMotionV2 off",
+      "f": 332,
+      "hash": "bd35e795b6325665a01b6f1367ec4334fc5db5c314c5f45a86b4a772324b8cf1",
+      "textures": 22,
+      "count": 2
+    },
+    {
+      "name": "environmentV2",
+      "f": 450,
+      "hash": "0429b23af3ce24afa377b281c63d28d856efeacdebc9b57759ccd172865f0acd",
+      "textures": 22,
+      "count": 1
+    },
+    {
+      "name": "environmentV2 off",
+      "f": 450,
+      "hash": "e8b601fdf0c785cbbae8bed0ff9c4c3a77a875bfda1298d85160570b83ee8042",
+      "textures": 22,
+      "count": 1
+    },
+    {
+      "name": "particlesV2",
+      "f": 390,
+      "hash": "e5c14c89b1bd20cb9aebc41664f235d60f8916ac4b51abe2b4c9630266f9f752",
+      "textures": 51,
+      "count": 30
+    },
+    {
+      "name": "particlesV2 off",
+      "f": 390,
+      "hash": "a9e37635e86a0a00fb2d5446eb2667419a64cd3a9c5da545252fbd5231325722",
+      "textures": 51,
+      "count": 30
+    },
+    {
+      "name": "cameraV2",
+      "f": 450,
+      "hash": "0429b23af3ce24afa377b281c63d28d856efeacdebc9b57759ccd172865f0acd",
+      "textures": 51,
+      "count": 1
+    },
+    {
+      "name": "cameraV2 off",
+      "f": 450,
+      "hash": "7c482f3046fc67065e573b1f024499d35a591577dc9e4837b972d31b72fc060a",
+      "textures": 51,
+      "count": 1
+    },
+    {
+      "name": "performanceV2",
+      "f": 390,
+      "hash": "33d481170f38b556dc75da612f5fc5ddd554222d62cbc73cd62590a95ebe7202",
+      "textures": 51,
+      "count": 30
+    },
+    {
+      "name": "performanceV2 off",
+      "f": 390,
+      "hash": "74a9110ee5c4ed7dfa2b45c2d225fc37af095045ff7efc5cecef9508a05c408a",
+      "textures": 79,
+      "count": 30
+    },
+    {
+      "name": "reset",
+      "f": 30,
+      "hash": "0d6a65873cbb3b80dccf3c04e2ae26ffe77606ebe4fa67c90e6009dcb137faa8",
+      "textures": 79,
+      "count": 1
+    }
+  ],
+  "cycles": [
+    {
+      "geometries": 165,
+      "textures": 81
+    },
+    {
+      "geometries": 165,
+      "textures": 81
+    },
+    {
+      "geometries": 165,
+      "textures": 81
+    },
+    {
+      "geometries": 165,
+      "textures": 81
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

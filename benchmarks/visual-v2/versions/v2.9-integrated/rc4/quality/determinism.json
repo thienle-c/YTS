@@ -1,0 +1,1696 @@
+{
+  "0": {
+    "png": [
+      "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc",
+      "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc",
+      "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc",
+      "45ecf7ad3279a39c722d7e55f7d5ad4e51233786ccc6889e2cae088830d1acbc"
+    ],
+    "rgba": [
+      "01e1774eb81fb9085e4d41f01288044c55755c955a7c9024ee41feac7e77b54e",
+      "01e1774eb81fb9085e4d41f01288044c55755c955a7c9024ee41feac7e77b54e",
+      "01e1774eb81fb9085e4d41f01288044c55755c955a7c9024ee41feac7e77b54e",
+      "01e1774eb81fb9085e4d41f01288044c55755c955a7c9024ee41feac7e77b54e"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "30": {
+    "png": [
+      "b3fb93d9781dd1e93ad0e4cb7e34ea7e4fd95460d45d80a5cfc271c4bbffff1e",
+      "b3fb93d9781dd1e93ad0e4cb7e34ea7e4fd95460d45d80a5cfc271c4bbffff1e",
+      "b3fb93d9781dd1e93ad0e4cb7e34ea7e4fd95460d45d80a5cfc271c4bbffff1e",
+      "b3fb93d9781dd1e93ad0e4cb7e34ea7e4fd95460d45d80a5cfc271c4bbffff1e"
+    ],
+    "rgba": [
+      "75f396609305540dcabdf420c51bc28182e878d70b4f27bea922c4058d726f31",
+      "75f396609305540dcabdf420c51bc28182e878d70b4f27bea922c4058d726f31",
+      "75f396609305540dcabdf420c51bc28182e878d70b4f27bea922c4058d726f31",
+      "75f396609305540dcabdf420c51bc28182e878d70b4f27bea922c4058d726f31"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "59": {
+    "png": [
+      "88f9c5fca107bcf4a5ae13ba9e57b9c6beaf80dad3bb1e29b0a3b3536e1e4c3e",
+      "88f9c5fca107bcf4a5ae13ba9e57b9c6beaf80dad3bb1e29b0a3b3536e1e4c3e",
+      "88f9c5fca107bcf4a5ae13ba9e57b9c6beaf80dad3bb1e29b0a3b3536e1e4c3e",
+      "88f9c5fca107bcf4a5ae13ba9e57b9c6beaf80dad3bb1e29b0a3b3536e1e4c3e"
+    ],
+    "rgba": [
+      "a2e7e8f6745528bad21ea4ea3d531a388e5d42bc081d715e742d4aba1971c8d4",
+      "a2e7e8f6745528bad21ea4ea3d531a388e5d42bc081d715e742d4aba1971c8d4",
+      "a2e7e8f6745528bad21ea4ea3d531a388e5d42bc081d715e742d4aba1971c8d4",
+      "a2e7e8f6745528bad21ea4ea3d531a388e5d42bc081d715e742d4aba1971c8d4"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "60": {
+    "png": [
+      "e801ebd9a5370374c89997224058178e59a04cf4141eccce181de7a107648f79",
+      "e801ebd9a5370374c89997224058178e59a04cf4141eccce181de7a107648f79",
+      "e801ebd9a5370374c89997224058178e59a04cf4141eccce181de7a107648f79",
+      "e801ebd9a5370374c89997224058178e59a04cf4141eccce181de7a107648f79"
+    ],
+    "rgba": [
+      "dbfbb21920ebf0edc47a82b0329f1ca5c4bcd7d1eaa7ea3662c58e4eb807e551",
+      "dbfbb21920ebf0edc47a82b0329f1ca5c4bcd7d1eaa7ea3662c58e4eb807e551",
+      "dbfbb21920ebf0edc47a82b0329f1ca5c4bcd7d1eaa7ea3662c58e4eb807e551",
+      "dbfbb21920ebf0edc47a82b0329f1ca5c4bcd7d1eaa7ea3662c58e4eb807e551"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "90": {
+    "png": [
+      "e0c19e9d5dde16820cdbf84738a1f575457265b2a16fb7c7f9274d8339902b7f",
+      "e0c19e9d5dde16820cdbf84738a1f575457265b2a16fb7c7f9274d8339902b7f",
+      "e0c19e9d5dde16820cdbf84738a1f575457265b2a16fb7c7f9274d8339902b7f",
+      "e0c19e9d5dde16820cdbf84738a1f575457265b2a16fb7c7f9274d8339902b7f"
+    ],
+    "rgba": [
+      "a0737c0052b64d581b172a51a436f44a86b9b3fdacc9a1cf858365384861285f",
+      "a0737c0052b64d581b172a51a436f44a86b9b3fdacc9a1cf858365384861285f",
+      "a0737c0052b64d581b172a51a436f44a86b9b3fdacc9a1cf858365384861285f",
+      "a0737c0052b64d581b172a51a436f44a86b9b3fdacc9a1cf858365384861285f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "119": {
+    "png": [
+      "757ccfd3a6851f5427230d0e121633c0ef6b6339ebe50704ccd97e294be29c38",
+      "757ccfd3a6851f5427230d0e121633c0ef6b6339ebe50704ccd97e294be29c38",
+      "757ccfd3a6851f5427230d0e121633c0ef6b6339ebe50704ccd97e294be29c38",
+      "757ccfd3a6851f5427230d0e121633c0ef6b6339ebe50704ccd97e294be29c38"
+    ],
+    "rgba": [
+      "54150768af0f8495e064ee2b83ee503100fb3499071ed7a72a6e6a02feca1504",
+      "54150768af0f8495e064ee2b83ee503100fb3499071ed7a72a6e6a02feca1504",
+      "54150768af0f8495e064ee2b83ee503100fb3499071ed7a72a6e6a02feca1504",
+      "54150768af0f8495e064ee2b83ee503100fb3499071ed7a72a6e6a02feca1504"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "120": {
+    "png": [
+      "e6375a453c83b2326cfc56dccad7e19e9539a3f3f7a456573843555b9bcda156",
+      "e6375a453c83b2326cfc56dccad7e19e9539a3f3f7a456573843555b9bcda156",
+      "e6375a453c83b2326cfc56dccad7e19e9539a3f3f7a456573843555b9bcda156",
+      "e6375a453c83b2326cfc56dccad7e19e9539a3f3f7a456573843555b9bcda156"
+    ],
+    "rgba": [
+      "cdf9e6bd3e40d0ab4c9e121ef8fda7ea00e001093fae3248d02426f9bd20ae13",
+      "cdf9e6bd3e40d0ab4c9e121ef8fda7ea00e001093fae3248d02426f9bd20ae13",
+      "cdf9e6bd3e40d0ab4c9e121ef8fda7ea00e001093fae3248d02426f9bd20ae13",
+      "cdf9e6bd3e40d0ab4c9e121ef8fda7ea00e001093fae3248d02426f9bd20ae13"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "150": {
+    "png": [
+      "e00d5ea6dd8ef8ac749ac8e61f01f2e39cf8cead4daa1b7e2aa4af6164bbe314",
+      "e00d5ea6dd8ef8ac749ac8e61f01f2e39cf8cead4daa1b7e2aa4af6164bbe314",
+      "e00d5ea6dd8ef8ac749ac8e61f01f2e39cf8cead4daa1b7e2aa4af6164bbe314",
+      "e00d5ea6dd8ef8ac749ac8e61f01f2e39cf8cead4daa1b7e2aa4af6164bbe314"
+    ],
+    "rgba": [
+      "6f01dd99b605f8489d60686bcbc2972ffdafb207e5f433964db0ad0d5f743855",
+      "6f01dd99b605f8489d60686bcbc2972ffdafb207e5f433964db0ad0d5f743855",
+      "6f01dd99b605f8489d60686bcbc2972ffdafb207e5f433964db0ad0d5f743855",
+      "6f01dd99b605f8489d60686bcbc2972ffdafb207e5f433964db0ad0d5f743855"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "179": {
+    "png": [
+      "73242d8a24ac0a22e30edd84f34a039063c234709721bb7c7eafef7e1f89c3cf",
+      "73242d8a24ac0a22e30edd84f34a039063c234709721bb7c7eafef7e1f89c3cf",
+      "73242d8a24ac0a22e30edd84f34a039063c234709721bb7c7eafef7e1f89c3cf",
+      "73242d8a24ac0a22e30edd84f34a039063c234709721bb7c7eafef7e1f89c3cf"
+    ],
+    "rgba": [
+      "df28c860ca0e70074f3ee08f993be1c1eee9b997f78915e78a007e351d2222ee",
+      "df28c860ca0e70074f3ee08f993be1c1eee9b997f78915e78a007e351d2222ee",
+      "df28c860ca0e70074f3ee08f993be1c1eee9b997f78915e78a007e351d2222ee",
+      "df28c860ca0e70074f3ee08f993be1c1eee9b997f78915e78a007e351d2222ee"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "180": {
+    "png": [
+      "c6fea6e2243bf0960376d4dc5358c951e11ef863e5d3f8e5404a5b8b233c7e9e",
+      "c6fea6e2243bf0960376d4dc5358c951e11ef863e5d3f8e5404a5b8b233c7e9e",
+      "c6fea6e2243bf0960376d4dc5358c951e11ef863e5d3f8e5404a5b8b233c7e9e",
+      "c6fea6e2243bf0960376d4dc5358c951e11ef863e5d3f8e5404a5b8b233c7e9e"
+    ],
+    "rgba": [
+      "3585e83fd9fefb6890954be6b45ef33224af52cccb3dacf7b3635ba8cbfe1923",
+      "3585e83fd9fefb6890954be6b45ef33224af52cccb3dacf7b3635ba8cbfe1923",
+      "3585e83fd9fefb6890954be6b45ef33224af52cccb3dacf7b3635ba8cbfe1923",
+      "3585e83fd9fefb6890954be6b45ef33224af52cccb3dacf7b3635ba8cbfe1923"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "210": {
+    "png": [
+      "c6b02898794885f89089f8d4dd85f3846792a8142de91cb6b99ce5be215746f8",
+      "c6b02898794885f89089f8d4dd85f3846792a8142de91cb6b99ce5be215746f8",
+      "c6b02898794885f89089f8d4dd85f3846792a8142de91cb6b99ce5be215746f8",
+      "c6b02898794885f89089f8d4dd85f3846792a8142de91cb6b99ce5be215746f8"
+    ],
+    "rgba": [
+      "56bb950aea8a763f723aeb856c6861a791b2e7def6a69c19005a986bb4586c3d",
+      "56bb950aea8a763f723aeb856c6861a791b2e7def6a69c19005a986bb4586c3d",
+      "56bb950aea8a763f723aeb856c6861a791b2e7def6a69c19005a986bb4586c3d",
+      "56bb950aea8a763f723aeb856c6861a791b2e7def6a69c19005a986bb4586c3d"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "239": {
+    "png": [
+      "f13f896c42efa5bf0b7cd9f38bb468a7dd9d54ccdf6c03a6ba0ee1671acb9cc1",
+      "f13f896c42efa5bf0b7cd9f38bb468a7dd9d54ccdf6c03a6ba0ee1671acb9cc1",
+      "f13f896c42efa5bf0b7cd9f38bb468a7dd9d54ccdf6c03a6ba0ee1671acb9cc1",
+      "f13f896c42efa5bf0b7cd9f38bb468a7dd9d54ccdf6c03a6ba0ee1671acb9cc1"
+    ],
+    "rgba": [
+      "4d3147e5dfe18caeda6fd0882c26cff10296dea0b2e90778be665881d8d6dfbb",
+      "4d3147e5dfe18caeda6fd0882c26cff10296dea0b2e90778be665881d8d6dfbb",
+      "4d3147e5dfe18caeda6fd0882c26cff10296dea0b2e90778be665881d8d6dfbb",
+      "4d3147e5dfe18caeda6fd0882c26cff10296dea0b2e90778be665881d8d6dfbb"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "240": {
+    "png": [
+      "5eae37b10442ee8ad978dd17508e1e85ee2866cc20525f96d2e12b1f6e55863b",
+      "5eae37b10442ee8ad978dd17508e1e85ee2866cc20525f96d2e12b1f6e55863b",
+      "5eae37b10442ee8ad978dd17508e1e85ee2866cc20525f96d2e12b1f6e55863b",
+      "5eae37b10442ee8ad978dd17508e1e85ee2866cc20525f96d2e12b1f6e55863b"
+    ],
+    "rgba": [
+      "373f9c2e66b17f1eace46c40830db63e6463250d0e08d631243627da58d1a431",
+      "373f9c2e66b17f1eace46c40830db63e6463250d0e08d631243627da58d1a431",
+      "373f9c2e66b17f1eace46c40830db63e6463250d0e08d631243627da58d1a431",
+      "373f9c2e66b17f1eace46c40830db63e6463250d0e08d631243627da58d1a431"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "270": {
+    "png": [
+      "8797d0bd69b9c46fa4ada73ca674c62cae1a60358ed8e48b05a257f86398f74e",
+      "8797d0bd69b9c46fa4ada73ca674c62cae1a60358ed8e48b05a257f86398f74e",
+      "8797d0bd69b9c46fa4ada73ca674c62cae1a60358ed8e48b05a257f86398f74e",
+      "8797d0bd69b9c46fa4ada73ca674c62cae1a60358ed8e48b05a257f86398f74e"
+    ],
+    "rgba": [
+      "0e42dfec45cd3faf122b8b7fc478f8abae8a00fa324062e6a61ca7a1196e713f",
+      "0e42dfec45cd3faf122b8b7fc478f8abae8a00fa324062e6a61ca7a1196e713f",
+      "0e42dfec45cd3faf122b8b7fc478f8abae8a00fa324062e6a61ca7a1196e713f",
+      "0e42dfec45cd3faf122b8b7fc478f8abae8a00fa324062e6a61ca7a1196e713f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "299": {
+    "png": [
+      "d941c13697364b4f2ac05edea37e73afd2e68af715bcb90e832ee21ca7df6a50",
+      "d941c13697364b4f2ac05edea37e73afd2e68af715bcb90e832ee21ca7df6a50",
+      "d941c13697364b4f2ac05edea37e73afd2e68af715bcb90e832ee21ca7df6a50",
+      "d941c13697364b4f2ac05edea37e73afd2e68af715bcb90e832ee21ca7df6a50"
+    ],
+    "rgba": [
+      "3782e401f4b351e0ea94d073bf464248fde20cebd664d7fee67311c75f81847e",
+      "3782e401f4b351e0ea94d073bf464248fde20cebd664d7fee67311c75f81847e",
+      "3782e401f4b351e0ea94d073bf464248fde20cebd664d7fee67311c75f81847e",
+      "3782e401f4b351e0ea94d073bf464248fde20cebd664d7fee67311c75f81847e"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "300": {
+    "png": [
+      "b159ee997acbff075d00013b31f84f71611228a79be06b935e185e3fdb3f6404",
+      "b159ee997acbff075d00013b31f84f71611228a79be06b935e185e3fdb3f6404",
+      "b159ee997acbff075d00013b31f84f71611228a79be06b935e185e3fdb3f6404",
+      "b159ee997acbff075d00013b31f84f71611228a79be06b935e185e3fdb3f6404"
+    ],
+    "rgba": [
+      "ec32bf0fe305ae99d3829f5de49c738e731ad1b82b333c123843070d98e98a67",
+      "ec32bf0fe305ae99d3829f5de49c738e731ad1b82b333c123843070d98e98a67",
+      "ec32bf0fe305ae99d3829f5de49c738e731ad1b82b333c123843070d98e98a67",
+      "ec32bf0fe305ae99d3829f5de49c738e731ad1b82b333c123843070d98e98a67"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "322": {
+    "png": [
+      "8d6c105511191bdb47afb8308d8bef062ef80a709ffb556018680f6c4aa0fc75",
+      "8d6c105511191bdb47afb8308d8bef062ef80a709ffb556018680f6c4aa0fc75",
+      "8d6c105511191bdb47afb8308d8bef062ef80a709ffb556018680f6c4aa0fc75",
+      "8d6c105511191bdb47afb8308d8bef062ef80a709ffb556018680f6c4aa0fc75"
+    ],
+    "rgba": [
+      "c7dbf4726b5472388ed9558c065c1889779fd37835ce478a58c4d28ad1f0724b",
+      "c7dbf4726b5472388ed9558c065c1889779fd37835ce478a58c4d28ad1f0724b",
+      "c7dbf4726b5472388ed9558c065c1889779fd37835ce478a58c4d28ad1f0724b",
+      "c7dbf4726b5472388ed9558c065c1889779fd37835ce478a58c4d28ad1f0724b"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "325": {
+    "png": [
+      "3c727134f69044de6b1c840d4990e01f122018109f7e9adda5f2e739c9fd98a0",
+      "3c727134f69044de6b1c840d4990e01f122018109f7e9adda5f2e739c9fd98a0",
+      "3c727134f69044de6b1c840d4990e01f122018109f7e9adda5f2e739c9fd98a0",
+      "3c727134f69044de6b1c840d4990e01f122018109f7e9adda5f2e739c9fd98a0"
+    ],
+    "rgba": [
+      "25f2aa5fcdba4e5a41a99f27f7fc925a4131a89d107437b5ae0b3232b01ec5c9",
+      "25f2aa5fcdba4e5a41a99f27f7fc925a4131a89d107437b5ae0b3232b01ec5c9",
+      "25f2aa5fcdba4e5a41a99f27f7fc925a4131a89d107437b5ae0b3232b01ec5c9",
+      "25f2aa5fcdba4e5a41a99f27f7fc925a4131a89d107437b5ae0b3232b01ec5c9"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "327": {
+    "png": [
+      "49a4e13f43cb414bf4e59dba335d2cd27a5cfecae667bc60b810d85ef2c9edcf",
+      "49a4e13f43cb414bf4e59dba335d2cd27a5cfecae667bc60b810d85ef2c9edcf",
+      "49a4e13f43cb414bf4e59dba335d2cd27a5cfecae667bc60b810d85ef2c9edcf",
+      "49a4e13f43cb414bf4e59dba335d2cd27a5cfecae667bc60b810d85ef2c9edcf"
+    ],
+    "rgba": [
+      "182a1f4a16908caaf85e06b85185ee17f62605bb74fff5c4015c61b91516a11f",
+      "182a1f4a16908caaf85e06b85185ee17f62605bb74fff5c4015c61b91516a11f",
+      "182a1f4a16908caaf85e06b85185ee17f62605bb74fff5c4015c61b91516a11f",
+      "182a1f4a16908caaf85e06b85185ee17f62605bb74fff5c4015c61b91516a11f"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "330": {
+    "png": [
+      "a397a1cb55beee73a5049871fcb9f0681ad50cd721c8ccbf2d53dc45b2e3becb",
+      "a397a1cb55beee73a5049871fcb9f0681ad50cd721c8ccbf2d53dc45b2e3becb",
+      "a397a1cb55beee73a5049871fcb9f0681ad50cd721c8ccbf2d53dc45b2e3becb",
+      "a397a1cb55beee73a5049871fcb9f0681ad50cd721c8ccbf2d53dc45b2e3becb"
+    ],
+    "rgba": [
+      "b2227e1ed1b673c04916879c0c311010c45685ad2216c7365ab22b48e7993616",
+      "b2227e1ed1b673c04916879c0c311010c45685ad2216c7365ab22b48e7993616",
+      "b2227e1ed1b673c04916879c0c311010c45685ad2216c7365ab22b48e7993616",
+      "b2227e1ed1b673c04916879c0c311010c45685ad2216c7365ab22b48e7993616"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "332": {
+    "png": [
+      "a3ff89c6283d81015ee73fed1aa36ea42f50ce8742e9cdd64bbd1cf8efa8cfff",
+      "a3ff89c6283d81015ee73fed1aa36ea42f50ce8742e9cdd64bbd1cf8efa8cfff",
+      "a3ff89c6283d81015ee73fed1aa36ea42f50ce8742e9cdd64bbd1cf8efa8cfff",
+      "a3ff89c6283d81015ee73fed1aa36ea42f50ce8742e9cdd64bbd1cf8efa8cfff"
+    ],
+    "rgba": [
+      "adb20e438510470c9c2ddf0b604996c2c49234c9734844d3a2ec1ae5357a5048",
+      "adb20e438510470c9c2ddf0b604996c2c49234c9734844d3a2ec1ae5357a5048",
+      "adb20e438510470c9c2ddf0b604996c2c49234c9734844d3a2ec1ae5357a5048",
+      "adb20e438510470c9c2ddf0b604996c2c49234c9734844d3a2ec1ae5357a5048"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "345": {
+    "png": [
+      "bffcf188f262f0c6a15f52c751a741f491d23549c0ebc74f8cda31f13c2af3f0",
+      "bffcf188f262f0c6a15f52c751a741f491d23549c0ebc74f8cda31f13c2af3f0",
+      "bffcf188f262f0c6a15f52c751a741f491d23549c0ebc74f8cda31f13c2af3f0",
+      "bffcf188f262f0c6a15f52c751a741f491d23549c0ebc74f8cda31f13c2af3f0"
+    ],
+    "rgba": [
+      "18d28d028c38ac300fdc20a2601c9cdaa8e4facf8f665149cdab629d73ae8502",
+      "18d28d028c38ac300fdc20a2601c9cdaa8e4facf8f665149cdab629d73ae8502",
+      "18d28d028c38ac300fdc20a2601c9cdaa8e4facf8f665149cdab629d73ae8502",
+      "18d28d028c38ac300fdc20a2601c9cdaa8e4facf8f665149cdab629d73ae8502"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "359": {
+    "png": [
+      "81c74e7fa2c052d1b3c6ac9425a8567bf14f0eb9b4b53dcc81cd30127654c88a",
+      "81c74e7fa2c052d1b3c6ac9425a8567bf14f0eb9b4b53dcc81cd30127654c88a",
+      "81c74e7fa2c052d1b3c6ac9425a8567bf14f0eb9b4b53dcc81cd30127654c88a",
+      "81c74e7fa2c052d1b3c6ac9425a8567bf14f0eb9b4b53dcc81cd30127654c88a"
+    ],
+    "rgba": [
+      "c740ea805eb7ff8cc678a87208273186cd423dfe5a64b01abba58dc9b6e66f35",
+      "c740ea805eb7ff8cc678a87208273186cd423dfe5a64b01abba58dc9b6e66f35",
+      "c740ea805eb7ff8cc678a87208273186cd423dfe5a64b01abba58dc9b6e66f35",
+      "c740ea805eb7ff8cc678a87208273186cd423dfe5a64b01abba58dc9b6e66f35"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "360": {
+    "png": [
+      "da3fe90ffa2b9758c2b83307d2c5c00aa6169c9424ca2435d72ce3cc22e54964",
+      "da3fe90ffa2b9758c2b83307d2c5c00aa6169c9424ca2435d72ce3cc22e54964",
+      "da3fe90ffa2b9758c2b83307d2c5c00aa6169c9424ca2435d72ce3cc22e54964",
+      "41d8ac9f013735994977f9f37b7406df1c10a6c4868a1bef9bada1d6311a4461"
+    ],
+    "rgba": [
+      "29171e29caa8f9b8b19f4d4d407cc23a0819391a1393f4c0c172b377420ba566",
+      "29171e29caa8f9b8b19f4d4d407cc23a0819391a1393f4c0c172b377420ba566",
+      "29171e29caa8f9b8b19f4d4d407cc23a0819391a1393f4c0c172b377420ba566",
+      "780cf02a99db6c164d0fe8d0ab8a2084d86a8ed5ecbb6c8024e1aa29f5d919b7"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "changed": 2,
+        "pct": 9.645061728395063e-05,
+        "maximum": 1,
+        "mean": 2.4112654320987655e-07,
+        "locationsYX": [
+          [
+            1188,
+            457
+          ],
+          [
+            1260,
+            898
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "changed": 2,
+        "pct": 9.645061728395063e-05,
+        "maximum": 1,
+        "mean": 2.4112654320987655e-07,
+        "locationsYX": [
+          [
+            1188,
+            457
+          ],
+          [
+            1260,
+            898
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "changed": 2,
+        "pct": 9.645061728395063e-05,
+        "maximum": 1,
+        "mean": 2.4112654320987655e-07,
+        "locationsYX": [
+          [
+            1188,
+            457
+          ],
+          [
+            1260,
+            898
+          ]
+        ]
+      }
+    ],
+    "exact": false,
+    "visual": true
+  },
+  "390": {
+    "png": [
+      "ab0db5abf5722d252e467e2c0787eea4fb30c328c8cef7171eccf5eac7bf01dd",
+      "ab0db5abf5722d252e467e2c0787eea4fb30c328c8cef7171eccf5eac7bf01dd",
+      "ab0db5abf5722d252e467e2c0787eea4fb30c328c8cef7171eccf5eac7bf01dd",
+      "2da278e94a6b74bc852d6c77166042c6969ef5ab42e6aa8068a779831d1e62b8"
+    ],
+    "rgba": [
+      "3842c798dcc445b802403ce896f89e33717c1dc127e18173369dfed2ff305107",
+      "3842c798dcc445b802403ce896f89e33717c1dc127e18173369dfed2ff305107",
+      "3842c798dcc445b802403ce896f89e33717c1dc127e18173369dfed2ff305107",
+      "4127d7a978b717c9c922cd8d380349fa17187401c6ec292d3734ad3b75672709"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "changed": 58,
+        "pct": 0.002797067901234568,
+        "maximum": 8,
+        "mean": 6.221064814814815e-05,
+        "locationsYX": [
+          [
+            1259,
+            373
+          ],
+          [
+            1259,
+            374
+          ],
+          [
+            1260,
+            371
+          ],
+          [
+            1260,
+            372
+          ],
+          [
+            1260,
+            373
+          ],
+          [
+            1260,
+            374
+          ],
+          [
+            1260,
+            375
+          ],
+          [
+            1260,
+            376
+          ],
+          [
+            1261,
+            370
+          ],
+          [
+            1261,
+            371
+          ],
+          [
+            1261,
+            372
+          ],
+          [
+            1261,
+            373
+          ],
+          [
+            1261,
+            374
+          ],
+          [
+            1261,
+            375
+          ],
+          [
+            1261,
+            376
+          ],
+          [
+            1261,
+            377
+          ],
+          [
+            1261,
+            378
+          ],
+          [
+            1261,
+            379
+          ],
+          [
+            1262,
+            369
+          ],
+          [
+            1262,
+            370
+          ],
+          [
+            1262,
+            371
+          ],
+          [
+            1262,
+            372
+          ],
+          [
+            1262,
+            373
+          ],
+          [
+            1262,
+            374
+          ],
+          [
+            1262,
+            375
+          ],
+          [
+            1262,
+            376
+          ],
+          [
+            1262,
+            377
+          ],
+          [
+            1262,
+            378
+          ],
+          [
+            1262,
+            379
+          ],
+          [
+            1262,
+            380
+          ],
+          [
+            1262,
+            381
+          ],
+          [
+            1263,
+            369
+          ],
+          [
+            1263,
+            370
+          ],
+          [
+            1263,
+            371
+          ],
+          [
+            1263,
+            372
+          ],
+          [
+            1263,
+            373
+          ],
+          [
+            1263,
+            374
+          ],
+          [
+            1263,
+            375
+          ],
+          [
+            1263,
+            376
+          ],
+          [
+            1263,
+            377
+          ],
+          [
+            1263,
+            378
+          ],
+          [
+            1263,
+            379
+          ],
+          [
+            1263,
+            380
+          ],
+          [
+            1263,
+            381
+          ],
+          [
+            1264,
+            371
+          ],
+          [
+            1264,
+            372
+          ],
+          [
+            1264,
+            373
+          ],
+          [
+            1264,
+            374
+          ],
+          [
+            1264,
+            375
+          ],
+          [
+            1264,
+            376
+          ],
+          [
+            1264,
+            377
+          ],
+          [
+            1264,
+            378
+          ],
+          [
+            1264,
+            379
+          ],
+          [
+            1265,
+            374
+          ],
+          [
+            1265,
+            375
+          ],
+          [
+            1265,
+            376
+          ],
+          [
+            1265,
+            377
+          ],
+          [
+            1265,
+            378
+          ]
+        ]
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "changed": 58,
+        "pct": 0.002797067901234568,
+        "maximum": 8,
+        "mean": 6.221064814814815e-05,
+        "locationsYX": [
+          [
+            1259,
+            373
+          ],
+          [
+            1259,
+            374
+          ],
+          [
+            1260,
+            371
+          ],
+          [
+            1260,
+            372
+          ],
+          [
+            1260,
+            373
+          ],
+          [
+            1260,
+            374
+          ],
+          [
+            1260,
+            375
+          ],
+          [
+            1260,
+            376
+          ],
+          [
+            1261,
+            370
+          ],
+          [
+            1261,
+            371
+          ],
+          [
+            1261,
+            372
+          ],
+          [
+            1261,
+            373
+          ],
+          [
+            1261,
+            374
+          ],
+          [
+            1261,
+            375
+          ],
+          [
+            1261,
+            376
+          ],
+          [
+            1261,
+            377
+          ],
+          [
+            1261,
+            378
+          ],
+          [
+            1261,
+            379
+          ],
+          [
+            1262,
+            369
+          ],
+          [
+            1262,
+            370
+          ],
+          [
+            1262,
+            371
+          ],
+          [
+            1262,
+            372
+          ],
+          [
+            1262,
+            373
+          ],
+          [
+            1262,
+            374
+          ],
+          [
+            1262,
+            375
+          ],
+          [
+            1262,
+            376
+          ],
+          [
+            1262,
+            377
+          ],
+          [
+            1262,
+            378
+          ],
+          [
+            1262,
+            379
+          ],
+          [
+            1262,
+            380
+          ],
+          [
+            1262,
+            381
+          ],
+          [
+            1263,
+            369
+          ],
+          [
+            1263,
+            370
+          ],
+          [
+            1263,
+            371
+          ],
+          [
+            1263,
+            372
+          ],
+          [
+            1263,
+            373
+          ],
+          [
+            1263,
+            374
+          ],
+          [
+            1263,
+            375
+          ],
+          [
+            1263,
+            376
+          ],
+          [
+            1263,
+            377
+          ],
+          [
+            1263,
+            378
+          ],
+          [
+            1263,
+            379
+          ],
+          [
+            1263,
+            380
+          ],
+          [
+            1263,
+            381
+          ],
+          [
+            1264,
+            371
+          ],
+          [
+            1264,
+            372
+          ],
+          [
+            1264,
+            373
+          ],
+          [
+            1264,
+            374
+          ],
+          [
+            1264,
+            375
+          ],
+          [
+            1264,
+            376
+          ],
+          [
+            1264,
+            377
+          ],
+          [
+            1264,
+            378
+          ],
+          [
+            1264,
+            379
+          ],
+          [
+            1265,
+            374
+          ],
+          [
+            1265,
+            375
+          ],
+          [
+            1265,
+            376
+          ],
+          [
+            1265,
+            377
+          ],
+          [
+            1265,
+            378
+          ]
+        ]
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "changed": 58,
+        "pct": 0.002797067901234568,
+        "maximum": 8,
+        "mean": 6.221064814814815e-05,
+        "locationsYX": [
+          [
+            1259,
+            373
+          ],
+          [
+            1259,
+            374
+          ],
+          [
+            1260,
+            371
+          ],
+          [
+            1260,
+            372
+          ],
+          [
+            1260,
+            373
+          ],
+          [
+            1260,
+            374
+          ],
+          [
+            1260,
+            375
+          ],
+          [
+            1260,
+            376
+          ],
+          [
+            1261,
+            370
+          ],
+          [
+            1261,
+            371
+          ],
+          [
+            1261,
+            372
+          ],
+          [
+            1261,
+            373
+          ],
+          [
+            1261,
+            374
+          ],
+          [
+            1261,
+            375
+          ],
+          [
+            1261,
+            376
+          ],
+          [
+            1261,
+            377
+          ],
+          [
+            1261,
+            378
+          ],
+          [
+            1261,
+            379
+          ],
+          [
+            1262,
+            369
+          ],
+          [
+            1262,
+            370
+          ],
+          [
+            1262,
+            371
+          ],
+          [
+            1262,
+            372
+          ],
+          [
+            1262,
+            373
+          ],
+          [
+            1262,
+            374
+          ],
+          [
+            1262,
+            375
+          ],
+          [
+            1262,
+            376
+          ],
+          [
+            1262,
+            377
+          ],
+          [
+            1262,
+            378
+          ],
+          [
+            1262,
+            379
+          ],
+          [
+            1262,
+            380
+          ],
+          [
+            1262,
+            381
+          ],
+          [
+            1263,
+            369
+          ],
+          [
+            1263,
+            370
+          ],
+          [
+            1263,
+            371
+          ],
+          [
+            1263,
+            372
+          ],
+          [
+            1263,
+            373
+          ],
+          [
+            1263,
+            374
+          ],
+          [
+            1263,
+            375
+          ],
+          [
+            1263,
+            376
+          ],
+          [
+            1263,
+            377
+          ],
+          [
+            1263,
+            378
+          ],
+          [
+            1263,
+            379
+          ],
+          [
+            1263,
+            380
+          ],
+          [
+            1263,
+            381
+          ],
+          [
+            1264,
+            371
+          ],
+          [
+            1264,
+            372
+          ],
+          [
+            1264,
+            373
+          ],
+          [
+            1264,
+            374
+          ],
+          [
+            1264,
+            375
+          ],
+          [
+            1264,
+            376
+          ],
+          [
+            1264,
+            377
+          ],
+          [
+            1264,
+            378
+          ],
+          [
+            1264,
+            379
+          ],
+          [
+            1265,
+            374
+          ],
+          [
+            1265,
+            375
+          ],
+          [
+            1265,
+            376
+          ],
+          [
+            1265,
+            377
+          ],
+          [
+            1265,
+            378
+          ]
+        ]
+      }
+    ],
+    "exact": false,
+    "visual": false
+  },
+  "419": {
+    "png": [
+      "649cc047920829a7999cfa3555ee7e6c2d115a864135a5c2c2bcf777717218f8",
+      "649cc047920829a7999cfa3555ee7e6c2d115a864135a5c2c2bcf777717218f8",
+      "649cc047920829a7999cfa3555ee7e6c2d115a864135a5c2c2bcf777717218f8",
+      "649cc047920829a7999cfa3555ee7e6c2d115a864135a5c2c2bcf777717218f8"
+    ],
+    "rgba": [
+      "1d6e69857ce3d25dc203e4076bfef07ba3aea0615b0a1558030ebc24523fa359",
+      "1d6e69857ce3d25dc203e4076bfef07ba3aea0615b0a1558030ebc24523fa359",
+      "1d6e69857ce3d25dc203e4076bfef07ba3aea0615b0a1558030ebc24523fa359",
+      "1d6e69857ce3d25dc203e4076bfef07ba3aea0615b0a1558030ebc24523fa359"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "420": {
+    "png": [
+      "c487494f0bc75c800f53bc5c4944bd9130f33ee7269572c0e1c70afce8e97d03",
+      "c487494f0bc75c800f53bc5c4944bd9130f33ee7269572c0e1c70afce8e97d03",
+      "c487494f0bc75c800f53bc5c4944bd9130f33ee7269572c0e1c70afce8e97d03",
+      "c487494f0bc75c800f53bc5c4944bd9130f33ee7269572c0e1c70afce8e97d03"
+    ],
+    "rgba": [
+      "2a7d5a7c06dff021b699b34106ff74abac8797b5fc7e820c5d76645ff426f2bd",
+      "2a7d5a7c06dff021b699b34106ff74abac8797b5fc7e820c5d76645ff426f2bd",
+      "2a7d5a7c06dff021b699b34106ff74abac8797b5fc7e820c5d76645ff426f2bd",
+      "2a7d5a7c06dff021b699b34106ff74abac8797b5fc7e820c5d76645ff426f2bd"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "450": {
+    "png": [
+      "24d935d203a36d177c1d7a74e260fa1853c811ffd32c6ea972c62fd876e5aa82",
+      "24d935d203a36d177c1d7a74e260fa1853c811ffd32c6ea972c62fd876e5aa82",
+      "24d935d203a36d177c1d7a74e260fa1853c811ffd32c6ea972c62fd876e5aa82",
+      "24d935d203a36d177c1d7a74e260fa1853c811ffd32c6ea972c62fd876e5aa82"
+    ],
+    "rgba": [
+      "b3ec07e42c059638a05532ae22ebeacc822a4db1dfae6dd63d06107db5e5e615",
+      "b3ec07e42c059638a05532ae22ebeacc822a4db1dfae6dd63d06107db5e5e615",
+      "b3ec07e42c059638a05532ae22ebeacc822a4db1dfae6dd63d06107db5e5e615",
+      "b3ec07e42c059638a05532ae22ebeacc822a4db1dfae6dd63d06107db5e5e615"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "479": {
+    "png": [
+      "ef2746bcf0701009df4afc9de7e17609613b8a5e365defbfda73363a459da09e",
+      "ef2746bcf0701009df4afc9de7e17609613b8a5e365defbfda73363a459da09e",
+      "ef2746bcf0701009df4afc9de7e17609613b8a5e365defbfda73363a459da09e",
+      "ef2746bcf0701009df4afc9de7e17609613b8a5e365defbfda73363a459da09e"
+    ],
+    "rgba": [
+      "220dbf7c6fe22a91d65fc220646ea1222ab3738c0090b9c6bafbea9c391177fa",
+      "220dbf7c6fe22a91d65fc220646ea1222ab3738c0090b9c6bafbea9c391177fa",
+      "220dbf7c6fe22a91d65fc220646ea1222ab3738c0090b9c6bafbea9c391177fa",
+      "220dbf7c6fe22a91d65fc220646ea1222ab3738c0090b9c6bafbea9c391177fa"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "480": {
+    "png": [
+      "76becaac6317bf8362ed364169b5f79290f8f594d41fd2c30cbad36949c8cc0b",
+      "76becaac6317bf8362ed364169b5f79290f8f594d41fd2c30cbad36949c8cc0b",
+      "76becaac6317bf8362ed364169b5f79290f8f594d41fd2c30cbad36949c8cc0b",
+      "76becaac6317bf8362ed364169b5f79290f8f594d41fd2c30cbad36949c8cc0b"
+    ],
+    "rgba": [
+      "4eca01eaf414e2f22bb0b12fc31dbddc88b69c053b4403b023e72245cbb7ec49",
+      "4eca01eaf414e2f22bb0b12fc31dbddc88b69c053b4403b023e72245cbb7ec49",
+      "4eca01eaf414e2f22bb0b12fc31dbddc88b69c053b4403b023e72245cbb7ec49",
+      "4eca01eaf414e2f22bb0b12fc31dbddc88b69c053b4403b023e72245cbb7ec49"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "510": {
+    "png": [
+      "745d5818cbec3067614f4051dd0361bc2818a8d385e2bb55c83e7d68cc130bcc",
+      "745d5818cbec3067614f4051dd0361bc2818a8d385e2bb55c83e7d68cc130bcc",
+      "745d5818cbec3067614f4051dd0361bc2818a8d385e2bb55c83e7d68cc130bcc",
+      "745d5818cbec3067614f4051dd0361bc2818a8d385e2bb55c83e7d68cc130bcc"
+    ],
+    "rgba": [
+      "faeed78e4fe1a98ae3a429742a6cceb1fb0fa9bb10304b859bc54308b997b052",
+      "faeed78e4fe1a98ae3a429742a6cceb1fb0fa9bb10304b859bc54308b997b052",
+      "faeed78e4fe1a98ae3a429742a6cceb1fb0fa9bb10304b859bc54308b997b052",
+      "faeed78e4fe1a98ae3a429742a6cceb1fb0fa9bb10304b859bc54308b997b052"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "525": {
+    "png": [
+      "3fb44934396dc95675203320cd75c59a4f9243148bef7d08d583cd9292f2d2f9",
+      "3fb44934396dc95675203320cd75c59a4f9243148bef7d08d583cd9292f2d2f9",
+      "3fb44934396dc95675203320cd75c59a4f9243148bef7d08d583cd9292f2d2f9",
+      "3fb44934396dc95675203320cd75c59a4f9243148bef7d08d583cd9292f2d2f9"
+    ],
+    "rgba": [
+      "334923a549ca819c38a3e5f9b3a733afe08d5a60bf7482251275baa2bc469c38",
+      "334923a549ca819c38a3e5f9b3a733afe08d5a60bf7482251275baa2bc469c38",
+      "334923a549ca819c38a3e5f9b3a733afe08d5a60bf7482251275baa2bc469c38",
+      "334923a549ca819c38a3e5f9b3a733afe08d5a60bf7482251275baa2bc469c38"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "539": {
+    "png": [
+      "5fc4bbdd77d3a96898958162cb51a94f13aaee68eeca3a8eaa6ea8a65ef810e1",
+      "5fc4bbdd77d3a96898958162cb51a94f13aaee68eeca3a8eaa6ea8a65ef810e1",
+      "5fc4bbdd77d3a96898958162cb51a94f13aaee68eeca3a8eaa6ea8a65ef810e1",
+      "5fc4bbdd77d3a96898958162cb51a94f13aaee68eeca3a8eaa6ea8a65ef810e1"
+    ],
+    "rgba": [
+      "43a0a261323e5cfa792c1cb8cb0371a120c8a6ca7a62e9b6a4ee6ed2b2ef5b79",
+      "43a0a261323e5cfa792c1cb8cb0371a120c8a6ca7a62e9b6a4ee6ed2b2ef5b79",
+      "43a0a261323e5cfa792c1cb8cb0371a120c8a6ca7a62e9b6a4ee6ed2b2ef5b79",
+      "43a0a261323e5cfa792c1cb8cb0371a120c8a6ca7a62e9b6a4ee6ed2b2ef5b79"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "540": {
+    "png": [
+      "4acf476f6664a6a37f47a893aa82bf2a3babe2074986c2d37e3aaa183fd56e12",
+      "4acf476f6664a6a37f47a893aa82bf2a3babe2074986c2d37e3aaa183fd56e12",
+      "4acf476f6664a6a37f47a893aa82bf2a3babe2074986c2d37e3aaa183fd56e12",
+      "4acf476f6664a6a37f47a893aa82bf2a3babe2074986c2d37e3aaa183fd56e12"
+    ],
+    "rgba": [
+      "cf8d3d4bb3d892de597b8a3b1a2a3762140509b151949541a86fd291759f1c4e",
+      "cf8d3d4bb3d892de597b8a3b1a2a3762140509b151949541a86fd291759f1c4e",
+      "cf8d3d4bb3d892de597b8a3b1a2a3762140509b151949541a86fd291759f1c4e",
+      "cf8d3d4bb3d892de597b8a3b1a2a3762140509b151949541a86fd291759f1c4e"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "570": {
+    "png": [
+      "bf34df3faa57416d64c093800e93f0900a4b7192adc977dcd378b5abb19948a4",
+      "bf34df3faa57416d64c093800e93f0900a4b7192adc977dcd378b5abb19948a4",
+      "bf34df3faa57416d64c093800e93f0900a4b7192adc977dcd378b5abb19948a4",
+      "bf34df3faa57416d64c093800e93f0900a4b7192adc977dcd378b5abb19948a4"
+    ],
+    "rgba": [
+      "65eecbabc9b9c10eb00f667e57aa1a740d95f6d4b305ae67b7f227e815b81b34",
+      "65eecbabc9b9c10eb00f667e57aa1a740d95f6d4b305ae67b7f227e815b81b34",
+      "65eecbabc9b9c10eb00f667e57aa1a740d95f6d4b305ae67b7f227e815b81b34",
+      "65eecbabc9b9c10eb00f667e57aa1a740d95f6d4b305ae67b7f227e815b81b34"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  },
+  "599": {
+    "png": [
+      "80dc8c70c93ebd8777ca139f4a5502386cd405fcac86bba0ca04ff444c478c61",
+      "80dc8c70c93ebd8777ca139f4a5502386cd405fcac86bba0ca04ff444c478c61",
+      "80dc8c70c93ebd8777ca139f4a5502386cd405fcac86bba0ca04ff444c478c61",
+      "80dc8c70c93ebd8777ca139f4a5502386cd405fcac86bba0ca04ff444c478c61"
+    ],
+    "rgba": [
+      "f02c11d5ff033aa6ae6a6079dc54fb0cd89ee8b51317fa38e76d0cc5aad7aa8a",
+      "f02c11d5ff033aa6ae6a6079dc54fb0cd89ee8b51317fa38e76d0cc5aad7aa8a",
+      "f02c11d5ff033aa6ae6a6079dc54fb0cd89ee8b51317fa38e76d0cc5aad7aa8a",
+      "f02c11d5ff033aa6ae6a6079dc54fb0cd89ee8b51317fa38e76d0cc5aad7aa8a"
+    ],
+    "state": {
+      "world": true,
+      "materials": true,
+      "pose": true,
+      "animation": true,
+      "camera": true,
+      "projection": true
+    },
+    "diffs": [],
+    "exact": true,
+    "visual": true
+  }
+}

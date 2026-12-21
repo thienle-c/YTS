@@ -53,7 +53,7 @@ def layout() -> None:
     assert caps.bounce(2, 10) == 1.1 and caps.bounce(0, 2) <= 1.04
 
 
-def checks() -> None:
+def checks(*, synthetic_ramp: bool = True) -> None:
     """Inject faults into copies and check the decoded output independently."""
     for engine in ("test", "classic"):
         pixels = subprocess.check_output(FF + ["-v", "error", "-i", f"out/{engine}.mp4",
@@ -88,7 +88,16 @@ def checks() -> None:
     assert len(indices) == 40 and {0, 610, 632, 659} <= set(indices)
     with Image.open("out/qa_sheet.jpg") as sheet:
         assert sheet.size == (1800, 1280)
-        assert sheet.getpixel((90, 50))[0] < 75 and sheet.getpixel((1710, 1010))[0] > 200
+        if not synthetic_ramp:
+            raw = subprocess.check_output(FF + ["-v", "error", "-i", "out/test.mp4",
+                "-vf", "scale=180:320", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"])
+            refs = np.frombuffer(raw, dtype=np.uint8).reshape(60, 320, 180, 3)
+            for tile, index in [((0, 0, 180, 320), 0), ((1620, 960, 1800, 1280), 59)]:
+                # Independent decode. JPEG chroma loss precludes byte equality.
+                errors = np.abs(np.asarray(sheet.crop(tile), dtype=np.float32) - refs).mean((1, 2, 3))
+                assert errors.argmin() == index, (index, errors.argmin())
+        else:
+            assert sheet.getpixel((90, 50))[0] < 75 and sheet.getpixel((1710, 1010))[0] > 200
     print("PASS 22s sheet", indices)
 
 

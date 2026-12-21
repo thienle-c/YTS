@@ -1,0 +1,134 @@
+{
+  "quality": {
+    "checks": [
+      "PASS setup",
+      "PASS invalid, boundary and legacy markers",
+      "PASS rejected missing words.json",
+      "PASS rejected invisible captions",
+      "PASS During the Austro-Prussian 742",
+      "PASS The Smithsonian's National 842",
+      "PASS Robert Conroy befriended 653",
+      "PASS American troops capture 760",
+      "PASS burned captions test",
+      "PASS burned captions classic",
+      "PASS rejected PyCaps unavailable",
+      "PASS rejected Missing frame",
+      "PASS rejected black_start",
+      "PASS rejected freeze_start",
+      "PASS rejected AV sync",
+      "PASS rejected LUFS",
+      "PASS rejected true peak",
+      "PASS rejected frames/resolution",
+      "PASS 22s sheet [0, 9, 19, 38, 57, 76, 95, 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 295, 305, 324, 343, 362, 381, 400, 419, 438, 457, 476, 495, 514, 533, 552, 571, 590, 600, 610, 621, 632, 645, 659]"
+    ],
+    "log": "3b550884f464565fa2ab7c2933820c97bea618216156c6208b95ba990b0a9c44",
+    "audio": {
+      "raw_stereo": {
+        "lufs": -15.09,
+        "true_peak_dbtp": -10.05
+      },
+      "attempts": [
+        {
+          "limiter_dbfs": -1.5,
+          "gain_db": 1.0899999999999999,
+          "pcm": {
+            "lufs": -14.07,
+            "true_peak_dbtp": -8.96
+          },
+          "aac": {
+            "lufs": -14.07,
+            "true_peak_dbtp": -8.99
+          }
+        }
+      ]
+    },
+    "test": {
+      "sha256": "c60773dc4b36c9446289079e60348424759aa4004593e7321ce0aac18a1261de",
+      "changedCaptionPixels": 70677
+    },
+    "classic": {
+      "sha256": "573320784a20f4bf714be9c0a58e6383d11020f336b03e168f7a56f2867a8711",
+      "changedCaptionPixels": 56747
+    }
+  },
+  "balanced": {
+    "checks": [
+      "PASS setup",
+      "PASS invalid, boundary and legacy markers",
+      "PASS rejected missing words.json",
+      "PASS rejected invisible captions",
+      "PASS During the Austro-Prussian 742",
+      "PASS The Smithsonian's National 842",
+      "PASS Robert Conroy befriended 653",
+      "PASS American troops capture 760",
+      "PASS burned captions test",
+      "PASS burned captions classic",
+      "PASS rejected PyCaps unavailable",
+      "PASS rejected Missing frame",
+      "PASS rejected black_start",
+      "PASS rejected freeze_start",
+      "PASS rejected AV sync",
+      "PASS rejected LUFS",
+      "PASS rejected true peak",
+      "PASS rejected frames/resolution",
+      "PASS 22s sheet [0, 9, 19, 38, 57, 76, 95, 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 295, 305, 324, 343, 362, 381, 400, 419, 438, 457, 476, 495, 514, 533, 552, 571, 590, 600, 610, 621, 632, 645, 659]"
+    ],
+    "log": "2fe6eb0c4ee7457af13f1afceafd6e3acaf5ad0d60aac0d912530451259bf673",
+    "audio": {
+      "raw_stereo": {
+        "lufs": -15.09,
+        "true_peak_dbtp": -10.05
+      },
+      "attempts": [
+        {
+          "limiter_dbfs": -1.5,
+          "gain_db": 1.0899999999999999,
+          "pcm": {
+            "lufs": -14.07,
+            "true_peak_dbtp": -8.96
+          },
+          "aac": {
+            "lufs": -14.07,
+            "true_peak_dbtp": -8.99
+          }
+        }
+      ]
+    },
+    "test": {
+      "sha256": "40feba111316f4983f4f6ef8b25a5fb5affda27afa9e9e4b5ee151da320369f2",
+      "changedCaptionPixels": 70677
+    },
+    "classic": {
+      "sha256": "573320784a20f4bf714be9c0a58e6383d11020f336b03e168f7a56f2867a8711",
+      "changedCaptionPixels": 56747
+    }
+  },
+  "v1": {
+    "checks": [
+      "PASS setup",
+      "PASS invalid, boundary and legacy markers",
+      "PASS rejected missing words.json",
+      "PASS rejected invisible captions",
+      "PASS During the Austro-Prussian 742",
+      "PASS The Smithsonian's National 842",
+      "PASS Robert Conroy befriended 653",
+      "PASS American troops capture 760",
+      "PASS burned captions test",
+      "PASS burned captions classic",
+      "PASS rejected PyCaps unavailable",
+      "PASS rejected Missing frame",
+      "PASS rejected black_start",
+      "PASS rejected freeze_start",
+      "PASS rejected AV sync",
+      "PASS rejected LUFS",
+      "PASS rejected true peak",
+      "PASS rejected frames/resolution",
+      "PASS 22s sheet [0, 9, 19, 38, 57, 76, 95, 114, 133, 152, 171, 190, 209, 228, 247, 266, 285, 295, 305, 324, 343, 362, 381, 400, 419, 438, 457, 476, 495, 514, 533, 552, 571, 590, 600, 610, 621, 632, 645, 659]",
+      "PASS transient 1",
+      "PASS impact 2",
+      "PASS near 2",
+      "PASS remuxed stress AAC -14.08 -2.02"
+    ],
+    "log": "d4b11573a5fa82135e93a1ccb54781b414edbf9d8776cb21031a15f8616af6d2"
+  }
+}
