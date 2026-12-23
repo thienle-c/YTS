@@ -18,6 +18,11 @@ episodes = root/'episodes'
 read = lambda f: json.loads(f.read_text(encoding='utf-8-sig'))
 cfg = read(root/'config/project.json')
 run = lambda *args, **kw: subprocess.run(args, check=True, **kw)
+if sys.argv[1:2]==['cleanup']:
+    sys.dont_write_bytecode = True
+    from cleanup import main
+    main(sys.argv[2:])
+    sys.exit()
 parser = argparse.ArgumentParser()
 parser.add_argument('action', choices='doctor setup test list-episodes new-episode preview render qa export cleanup'.split())
 parser.add_argument('-Number', '-Episode', type=int, default=0)
@@ -49,20 +54,19 @@ if action=='doctor':
 elif action=='test':
     run('node','--test','test.mjs','../visual-v2/tests/*.test.mjs','explainer/tests.mjs',cwd=bench)
     run(sys.executable,'test_time.py',cwd=bench)
-elif action=='cleanup':
-    candidates=[f for folder in ['engine','pipeline','tools','scripts','tests'] for f in Path(folder).rglob('*.pyc') if f.parent.name=='__pycache__' and f.parent.parent.joinpath(f.name.split('.')[0]+'.py').exists()]
-    for f in candidates:print(f,f.stat().st_size,'Python cache, rebuilt on import, low risk')
-    print('Dry run only. Bytes:',sum(f.stat().st_size for f in candidates))
 elif action=='list-episodes':
     for f in episodes.glob('*/episode.json'):
         m=read(f)
-        print(m['id'],m['status'],m['title'])
+        folder=f.parent
+        outputs=m['output'] if isinstance(m['output'],list) else [str(folder/m['output'])]
+        print(m['id'],m['slug'],m['title'],m['status'],folder.relative_to(root),m['engine'],
+              'script=',(folder/'script.txt').is_file(),'master=',any(Path(x).is_file() for x in outputs))
 else:
     if not 1<=a.Number<=999:raise SystemExit('Specify -Episode or -Number 1..999')
     prefix=f'{a.Number:03}-'
     matches=list(episodes.glob(prefix+'*'))
     if action=='new-episode':
-        if matches or not re.fullmatch('[a-z0-9]+(-[a-z0-9]+)*',a.Slug):raise SystemExit('Existing number or invalid slug')
+        if matches or (episodes/a.Slug).exists() or not re.fullmatch('[a-z0-9]+(-[a-z0-9]+)*',a.Slug):raise SystemExit('Existing number or invalid slug')
         folder=episodes/(prefix+a.Slug)
         folder.mkdir()
         for sub in 'work scene assets audio preview output metadata research script'.split():(folder/sub).mkdir()
@@ -87,6 +91,7 @@ else:
         entry=Path('scene')/(action+'.mjs')
         if not entry.exists():raise SystemExit('Prepare the episode-specific scene adapter first: '+str(entry))
         run('node',entry)
+        if action=='render':print('Frame bytes for review:',sum(f.stat().st_size for f in Path('frames').glob('*') if f.is_file()))
     else:
         import video_qa as qa
         import imageio_ffmpeg

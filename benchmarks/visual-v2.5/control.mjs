@@ -7,7 +7,7 @@ const [run,label,fps='30',duration='4',offset='3']=process.argv.slice(2)
 if(![run,label].every(s=>/^[\w-]+$/.test(s)))throw Error('run ID')
 const main=assemble()
 if(!label.startsWith('reference'))for(const file of ['story.js','benchmark.js','config.js']){
- files['/'+file]=fs.readFileSync('../../Stickman Skill/kit/example/dispatch/'+file,'utf8')
+ files['/'+file]=fs.readFileSync('../../engine/legacy/kit/example/dispatch/'+file,'utf8')
 }
 const root='runs/'+run+'/'+label
 fs.mkdirSync(root);fs.mkdirSync(root+'/frames')

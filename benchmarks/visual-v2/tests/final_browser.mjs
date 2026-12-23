@@ -1,6 +1,6 @@
 // Always launch the existing RTX-only fixture. Never reads an episode.
 import {session} from '../tools/final_fixture.mjs'
-import {flags,options} from '../../../Stickman Skill/kit/v2/engine-v2/profiles/options.mjs'
+import {flags,options} from '../../../engine/legacy/kit/v2/engine-v2/profiles/options.mjs'
 import {base,sha} from '../tools/fixture.mjs'
 import {decode} from '../tools/rtx_session.mjs'
 import fs from 'node:fs'

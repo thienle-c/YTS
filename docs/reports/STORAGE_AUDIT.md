@@ -1,3 +1,13 @@
+# Kiểm kê trước di chuyển
+
+178.971 tệp, 47.924.832.113 byte ở lần kiểm kê ban đầu. Kiểm kê theo định danh tệp và SHA-256 ngoài metadata Git chính. So sánh trước và sau phải tính riêng tài liệu mới, biên bản, kiểm thử và Git.
+
+Kiểm tra trùng theo kích thước, SHA-256 và vai trò. Không xóa source, media gốc, model, dependency hay asset vì trùng nội dung. Nhóm chưa xác minh gồm các bộ frame phụ thuộc chẩn đoán, baseline V2, dữ liệu F419, bộ thiếu metrics, cache ứng dụng, audio, installer và Blender. Giữ lại các nhóm này. Danh sách riêng theo đường dẫn, kích thước, extension và hash nằm trong hồ sơ kiểm kê cục bộ.
+
+---
+
+## Archive 2.6
+
 # Storage audit 2026-12-23
 171,562 files, 46,950,187,333 bytes. Counts use logical bytes before migration, excluding the audit scratch directory. First matching category wins. Git internals and credential candidates have sizes only.
 

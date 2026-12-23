@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {sequenceAt} from '../../../Stickman Skill/kit/v2/engine-v2/motion/transition.mjs'
-import {gripSites} from '../../../Stickman Skill/kit/v2/engine-v2/rig/grasp.mjs'
-import {sample} from '../../../Stickman Skill/kit/v2/engine-v2/motion/cycles.mjs'
+import {sequenceAt} from '../../../engine/legacy/kit/v2/engine-v2/motion/transition.mjs'
+import {gripSites} from '../../../engine/legacy/kit/v2/engine-v2/rig/grasp.mjs'
+import {sample} from '../../../engine/legacy/kit/v2/engine-v2/motion/cycles.mjs'
 
 for(const chain of ['idle walk run stop','idle jump land idle','idle fall recover idle','reach pickup carry drop','sit stand walk idle']){
  test(chain,()=>{

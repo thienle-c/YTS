@@ -1,6 +1,6 @@
-﻿import {acting} from '../../../Stickman Skill/kit/v2/engine-v2/motion/acting.mjs'
-import {rig} from '../../../Stickman Skill/kit/v2/engine-v2/rig/solver.mjs'
-import * as T from '../../../Stickman Skill/kit/vendor/three.module.js'
+﻿import {acting} from '../../../engine/legacy/kit/v2/engine-v2/motion/acting.mjs'
+import {rig} from '../../../engine/legacy/kit/v2/engine-v2/rig/solver.mjs'
+import * as T from '../../../engine/legacy/kit/vendor/three.module.js'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 const root=new URL('../versions/v2.9-integrated/rc4/',import.meta.url)

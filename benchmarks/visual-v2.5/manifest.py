@@ -6,8 +6,8 @@ import sys
 import subprocess
 
 base=Path.cwd()
-kit=(base/'../../Stickman Skill/kit').resolve()
-repo=kit.parents[1]
+kit=(base/'../../engine/legacy/kit').resolve()
+repo=kit.parents[2]
 run=base/'runs'/sys.argv[1]
 if run.resolve().parent!=base/'runs':
     raise ValueError('invalid run')

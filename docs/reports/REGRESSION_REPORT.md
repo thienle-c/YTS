@@ -1,3 +1,15 @@
+# Kiểm thử Phase 2.6.1
+
+Hai lần chạy fs261pre và fs261post trên Windows đều đạt doctor, 39 test Node, timebase, marker và bounce. Cài mới V1 fallback 30 FPS, V2 opt-in và V2.5 opt-in 60 FPS đều đạt. Blender background xuất press.glb, explainer đọc lại, 48 so sánh seek mỗi lần không có lỗi. GPU demo RTX 3060 Laptop. Cảnh thử procedural có 30/30 JPEG trùng SHA-256 giữa hai lượt.
+
+Smoke legacy và V2 kiểm tra PyCaps, ASS, FFmpeg, FFprobe, giới hạn âm thanh, trường hợp lỗi và contact sheet 22 giây. Stress AAC đạt −14,08 LUFS và −2,02 dBTP sau điều chỉnh headroom. Không nới ngưỡng.
+
+Kiểm tra cú pháp Python, Bash, PowerShell và sáu test cleanup đạt. Trường hợp symlink có nhánh mô phỏng nếu hệ điều hành từ chối tạo liên kết. Kết quả chỉ áp dụng cho mẫu đã chạy. V2 Quality F419 vẫn là vấn đề đã biết, chưa kiểm chứng lại toàn bộ baseline.
+
+---
+
+## Archive 2.6
+
 # Hồi quy Phase 2.6
 PASS trên Windows x64. git fsck, diff --cached --check, kiểm cú pháp Python, Bash và PowerShell, Node 39/39, test_time.py. Đã thử doctor, cleanup dry-run, list, tạo mới, chặn trùng và chặn render chưa duyệt. Checkout sạch bằng git checkout-index trong đường dẫn Unicode có khoảng trắng, gọi test từ ngoài checkout, setup Git Bash và Chrome RTX xuất 60 frame procedural ở 60 Hz. Dùng dependency Python có sẵn và npm cache, không giả định máy trắng.
 

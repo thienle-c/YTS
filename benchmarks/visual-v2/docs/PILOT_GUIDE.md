@@ -5,9 +5,9 @@ V1 vẫn mặc định. V2 dùng theo từng dự án đã duyệt. Bản mẫu 
 ```bash
 py -3.11 -m venv .venv-pilot
 export YTS_PYTHON="$PWD/.venv-pilot/Scripts/python.exe"
-"$YTS_PYTHON" -m pip install -r "Stickman Skill/kit/requirements-production.txt"
+"$YTS_PYTHON" -m pip install -r "engine/legacy/kit/requirements-production.txt"
 "$YTS_PYTHON" -m pip check
-bash "Stickman Skill/kit/tools/setup.sh" study v2 balanced cinematic dispatch
+bash "engine/legacy/kit/tools/setup.sh" study v2 balanced cinematic dispatch
 cd study
 node -p "require.resolve('playwright-core')"
 node render.mjs stills 0,125,219,320,402,501,558,630,719
@@ -39,7 +39,7 @@ Dùng checkout riêng không có runtime hoặc media pilot. Các lệnh này ch
 c=versions/pilot/runtime/clean
 mkdir -p "$c" versions/pilot/out
 py -3.11 -m venv "$c/env"
-"$c/env/Scripts/python.exe" -I -m pip install -r "../../Stickman Skill/kit/requirements-production.txt"
+"$c/env/Scripts/python.exe" -I -m pip install -r "../../engine/legacy/kit/requirements-production.txt"
 npm install --prefix "$c" --no-audit --no-fund playwright-core@1.66.1
 "$c/env/Scripts/python.exe" -I tools/pilot_clean.py
 node --test tests/*.test.mjs

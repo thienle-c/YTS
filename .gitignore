@@ -70,3 +70,7 @@ tts-models/
 **/simulation_cache/
 **/blender.exe
 **/blender-*-windows-x64.zip
+/episodes/*/work/*.wav
+/vendor/animation-engine/
+/vendor/motion-skills/
+/vendor/stickman-video-director/

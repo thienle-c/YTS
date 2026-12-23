@@ -11,8 +11,8 @@ from pycaps import CssSubtitleRenderer
 from pycaps.common import Line, Segment, Word, ElementState as State
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "bucket-war"
-OUT = ROOT / "out" / "test_pycaps_10s.mp4"
+SRC = ROOT / "episodes/bucket-war"
+OUT = ROOT / ".cache/diagnostics/root-out" / "test_pycaps_10s.mp4"
 FPS = 30
 CSS = """
 .word {font: 100px/1.25 Impact, 'Arial Black', sans-serif; color:white;

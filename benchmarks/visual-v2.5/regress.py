@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import sys
 
-kit=Path('../../Stickman Skill/kit').resolve()
+kit=Path('../../engine/legacy/kit').resolve()
 run=(Path('runs')/sys.argv[1]).resolve()
 bash=Path(shutil.which('git')).parents[1]/'bin/bash.exe'
 os.environ['YTS_PYTHON']=Path(sys.executable).as_posix()

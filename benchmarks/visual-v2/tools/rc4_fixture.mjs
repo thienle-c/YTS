@@ -2,13 +2,13 @@ import {files,base,sha,hashes} from './fixture.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import {withRTX} from './rtx_session.mjs'
-const kit=path.resolve(base,'../../Stickman Skill/kit/v2')
+const kit=path.resolve(base,'../../engine/legacy/kit/v2')
 export function assemble(){
  for(const n of fs.readdirSync(path.join(kit,'engine-v2'),{recursive:true})){
   if(!n.endsWith('.mjs'))continue
   const name='engine-v2/'+n.replaceAll('\\','/')
   files['/'+name]=fs.readFileSync(path.join(kit,name),'utf8')
-  hashes['Stickman Skill/kit/v2/'+name]=sha(files['/'+name])
+  hashes['engine/legacy/kit/v2/'+name]=sha(files['/'+name])
  }
  function hook(file,a,b){
   if(files[file].split(a).length!==2)throw Error('Invalid source anchor '+a)

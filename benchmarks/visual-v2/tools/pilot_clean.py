@@ -9,7 +9,7 @@ base=Path(__file__).resolve().parents[1]
 dest=base/"versions/pilot"
 root=dest/"runtime/clean"
 out=dest/"out"
-kit=root/"source/Stickman Skill/kit"
+kit=root/"source/engine/legacy/kit"
 bash=Path(shutil.which("git")).parents[1]/"bin/bash.exe"
 py=sys.executable
 assert Path(sys.prefix).resolve()==(root/"env").resolve()
@@ -70,10 +70,10 @@ def main():
         raise FileExistsError("Use a fresh checkout and empty pilot runtime")
     out.mkdir(exist_ok=True)
     if not kit.exists():
-        run(base.parents[1],"archive","git","archive","-o",str(root/"source.zip"),report["source"],"--","Stickman Skill/kit","pipeline","engine")
+        run(base.parents[1],"archive","git","archive","-o",str(root/"source.zip"),report["source"],"--","engine/legacy/kit","pipeline","engine")
         with zipfile.ZipFile(root/"source.zip") as z:z.extractall(root/"source")
     project=root/"dispatch"
-    if not project.exists():run(root,"setup",bash,"source/Stickman Skill/kit/tools/setup.sh","dispatch","v2","balanced","cinematic","dispatch")
+    if not project.exists():run(root,"setup",bash,"source/engine/legacy/kit/tools/setup.sh","dispatch","v2","balanced","cinematic","dispatch")
     node=Path(run(project,"resolution","node","-p","(()=>{try{return require.resolve('playwright')}catch{return require.resolve('playwright-core')}})()").strip())
     assert node.is_relative_to(root/"node_modules")
     run(root,"pip_check",py,"-I","-m","pip","check")
@@ -104,7 +104,7 @@ def main():
     run(project,"caption_only",py,"-c","import json,os,pycaps_frames as p; p.render(json.load(open('words.json')),720,open(os.devnull,'wb'))")
     run(project,"qa_only",py,"-c","import json,finish_video as m; from pathlib import Path; m.verify([m.ffmpeg_path(),'-nostdin','-nostats','-hide_banner','-xerror','-y'],Path('out/pilot_sandbox_with_captions.mp4'),720,json.load(open('work/phrases.json')))")
     for name,mode in [("quality",["v2","quality"]),("legacy",[])]:
-        run(root,name+"_setup",bash,"source/Stickman Skill/kit/tools/setup.sh",name,*mode)
+        run(root,name+"_setup",bash,"source/engine/legacy/kit/tools/setup.sh",name,*mode)
         if name=="legacy":run(root/name,"v1_frame","node","render.mjs","check","0")
         run(root/name,name+"_smoke",py,str(kit/"tests"/("smoke.py" if name=="legacy" else "smoke_v2.py")))
     report["completed"]=True

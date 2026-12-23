@@ -4,7 +4,7 @@ import json, os, shutil, subprocess, sys
 from final_video import rc, out, ff, base
 from PIL import Image
 
-kit = base.parents[1] / "Stickman Skill/kit"
+kit = base.parents[1] / "engine/legacy/kit"
 root = rc/"runtime/clean"
 bash = Path(shutil.which("git")).parents[1]/"bin/bash.exe"
 py = sys.executable
@@ -31,7 +31,7 @@ def setup(name, *args):
 
 def main():
     root.mkdir()
-    shutil.copytree(kit.parents[1]/"pipeline",rc/"runtime/pipeline")
+    shutil.copytree(kit.parents[2]/"pipeline",rc/"pipeline")
     for d in ["tools","engine","tests","v2","vendor","example/soldier"]:
         for p in (kit/d).rglob("*"):
             if p.suffix in (".js",".mjs",".ts",".html",".py",".sh"):

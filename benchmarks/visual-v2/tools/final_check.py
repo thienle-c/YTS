@@ -94,7 +94,7 @@ def seal():
             assert digest(repo/key)==h,key
     for folder in [rc.parent/"rc4",rc.parent/"rc3",base/"baseline/v1.1",base/"baseline/v1.1-rtx3060"]:
         verify(folder)
-    kit=repo/"Stickman Skill/kit"
+    kit=repo/"engine/legacy/kit"
     paths=[*kit.joinpath("v2").rglob("*.mjs"),*kit.joinpath("v2/scene").glob("*.js"),kit/"tools/setup.sh",repo/"pipeline/render.mjs",
            *base.joinpath("tools").glob("final_*.*"),base/"tests/final.test.mjs",base/"tests/final_browser.mjs"]
     artifacts=[p for p in rc.rglob("*") if p.is_file() and "runtime" not in p.parts and ".cache" not in p.parts and "manifest." not in p.name]

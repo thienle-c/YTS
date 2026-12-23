@@ -1,0 +1,20 @@
+{
+  "id": "legacy-napoleon-bunnies",
+  "title": "Napoleon Bunnies",
+  "slug": "napoleon-bunnies",
+  "status": "legacy-publication-unverified",
+  "language": "en",
+  "engine": "episode-local",
+  "fps": 30.0,
+  "preset": null,
+  "voice": "episodes/napoleon-bunnies/voice.mp3",
+  "assets": [
+    "episodes/napoleon-bunnies/web"
+  ],
+  "output": [
+    "episodes/napoleon-bunnies/out/napoleon-bunnies.mp4"
+  ],
+  "sources": [],
+  "production_date": null,
+  "published_url": null
+}

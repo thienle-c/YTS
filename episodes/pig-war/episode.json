@@ -1,0 +1,48 @@
+{
+  "id": "legacy-pig-war",
+  "title": "Pig War",
+  "slug": "pig-war",
+  "status": "legacy-publication-unverified",
+  "language": "en",
+  "engine": "episode-local",
+  "fps": 30.0,
+  "preset": null,
+  "voice": "episodes/pig-war/voice.mp3",
+  "assets": [
+    "episodes/pig-war/web"
+  ],
+  "output": [
+    "episodes/pig-war/out/pig-war.mp4"
+  ],
+  "sources": [
+    "https://www.copyright.gov/help/faq/faq-protect.html",
+    "https://vanban.chinhphu.vn/?docid=219876&orggroupid=1&pageid=27160",
+    "https://support.google.com/youtube/answer/9288567?hl=en",
+    "https://support.google.com/youtube/answer/2802008?hl=en",
+    "https://support.google.com/youtube/answer/2801939?hl=en",
+    "https://support.google.com/youtube/answer/2797466?hl=en",
+    "https://about.fb.com/news/2016/10/input-from-community-and-partners-on-our-community-standards/",
+    "https://about.fb.com/news/2018/04/community-standards-examples/",
+    "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+    "https://transparency.meta.com/policies/community-standards/violent-graphic-content/",
+    "https://transparency.meta.com/policies/community-standards/hateful-conduct/",
+    "https://transparency.meta.com/policies/community-standards/intellectual-property/",
+    "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+    "https://www.nps.gov/sajh/frequently-asked-questions.htm",
+    "https://www.nps.gov/places/lyman-cutlar-homestead.htm",
+    "https://www.nps.gov/places/griffin-bay.htm",
+    "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/66000369_text#page=17",
+    "https://irma.nps.gov/DataStore/FileSource/Get/2186267?filename=Vouri_PigWar.pdf#page=14",
+    "https://www.nps.gov/places/lambert-baynes.htm",
+    "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo21274/pdf/GOVPUB-SI-PURL-gpo21274.pdf#page=65",
+    "https://www.nps.gov/articles/000/the-fort-sumter-garrison-flag.htm",
+    "https://uscode.house.gov/us/usc/119-134/t4/s1/",
+    "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/618260/o25317.pdf#page=20",
+    "https://www.college-of-arms.gov.uk/Newsletter/022.htm",
+    "https://history.army.mil/html/museums/uniforms/survey_uwa.pdf#page=23",
+    "https://www.nps.gov/sajh/learn/kidsyouth/upload/Junior-Ranger-Activity-Book_2010.pdf#page=6",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-71592"
+  ],
+  "production_date": null,
+  "published_url": null
+}

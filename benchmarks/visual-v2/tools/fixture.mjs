@@ -3,7 +3,7 @@ import path from 'node:path'
 import {stripTypeScriptTypes} from 'node:module'
 import {createHash} from 'node:crypto'
 const base=path.resolve(import.meta.dirname,'..')
-const root=path.resolve(base,'../..'),kit=path.join(root,'Stickman Skill/kit')
+const root=path.resolve(base,'../..'),kit=path.join(root,'engine/legacy/kit')
 const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r','')
 const hashes={}
 const sha=b=>createHash('sha256').update(b).digest('hex')

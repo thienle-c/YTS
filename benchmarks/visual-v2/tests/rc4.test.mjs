@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {rig,solve,cycles} from '../../../Stickman Skill/kit/v2/engine-v2/rig/solver.mjs'
-import {options,flags} from '../../../Stickman Skill/kit/v2/engine-v2/profiles/options.mjs'
-import {animate,emotions} from '../../../Stickman Skill/kit/v2/engine-v2/expressions/face.mjs'
-import {orient} from '../../../Stickman Skill/kit/v2/engine-v2/rig/facing.mjs'
+import {rig,solve,cycles} from '../../../engine/legacy/kit/v2/engine-v2/rig/solver.mjs'
+import {options,flags} from '../../../engine/legacy/kit/v2/engine-v2/profiles/options.mjs'
+import {animate,emotions} from '../../../engine/legacy/kit/v2/engine-v2/expressions/face.mjs'
+import {orient} from '../../../engine/legacy/kit/v2/engine-v2/rig/facing.mjs'
 test('legacy and independent overrides',()=>{
  for(const key of flags){
   assert.equal(options()[key],false)
@@ -35,8 +35,8 @@ test('lookAt relative to camera',()=>{
  assert.ok(o.headYaw>0&&o.headPitch>0)
 })
 
-import {sample} from '../../../Stickman Skill/kit/v2/engine-v2/motion/cycles.mjs'
-import {variant} from '../../../Stickman Skill/kit/v2/engine-v2/core/runtime.mjs'
+import {sample} from '../../../engine/legacy/kit/v2/engine-v2/motion/cycles.mjs'
+import {variant} from '../../../engine/legacy/kit/v2/engine-v2/core/runtime.mjs'
 
 test('24 actions are seekable and finite, with a mirrored carry socket',()=>{
  for(const name of cycles){

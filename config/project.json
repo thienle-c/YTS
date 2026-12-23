@@ -8,5 +8,16 @@
       1080,
       1920
     ]
+  },
+  "storage": {
+    "keepSource": true,
+    "keepVoice": true,
+    "keepModels": true,
+    "keepFinalVideo": true,
+    "keepContactSheet": true,
+    "keepQAReport": true,
+    "keepGoldenBaselines": true,
+    "autoCleanupAfterFinalQA": false,
+    "allowManualSafeCleanup": true
   }
 }

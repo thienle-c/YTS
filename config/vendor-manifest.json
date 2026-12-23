@@ -1,0 +1,23 @@
+[
+  {
+    "name": "animation-engine",
+    "upstream": "https://github.com/thienle-c/YTS.git",
+    "commit": "6f317821e63c1afcaac873d3973aebe5cab3b87d",
+    "license": "unverified",
+    "restore": "See vendor/README.md"
+  },
+  {
+    "name": "motion-skills",
+    "upstream": "https://github.com/iart-ai/motion-skills",
+    "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+    "license": "MIT",
+    "restore": "See vendor/README.md"
+  },
+  {
+    "name": "stickman-video-director",
+    "upstream": "https://github.com/doorlessai/stickman-video-director.git",
+    "commit": "fe587eb7ffb79d36af65e1d264fb1878eefe3f0a",
+    "license": "MIT",
+    "restore": "See vendor/README.md"
+  }
+]

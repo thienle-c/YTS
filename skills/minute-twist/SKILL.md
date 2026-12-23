@@ -90,9 +90,9 @@ For generated voice, run the following sequence after joint approval:
 Ask only if the API key/voice ID is missing or timing cannot be resolved.
 
 ### 4.0 Get the kit
-Use the repository root. Legacy kit lives in Stickman Skill/kit, shared tools in pipeline and native renderer in engine/v25.
+Use the repository root. Legacy kit lives in engine/legacy/kit, shared tools in pipeline and native renderer in engine/v25.
 
-Run `bash "Stickman Skill/kit/tools/setup.sh" <new-project-dir>` in Git Bash. Use a fresh directory. Setup copies all Python and Node tools plus `finish.sh`, including `finish_video.py`, `video_qa.py` and `pycaps_frames.py`. It uses vendored three.js and toon.ts. Missing vendors require network access.
+Run `bash "engine/legacy/kit/tools/setup.sh" <new-project-dir>` in Git Bash. Use a fresh directory. Setup copies all Python and Node tools plus `finish.sh`, including `finish_video.py`, `video_qa.py` and `pycaps_frames.py`. It uses vendored three.js and toon.ts. Missing vendors require network access.
 - Use Node 22.6+ with type stripping (tested on Node 24), Git Bash and Python 3.10+ with NumPy, Pillow and imageio-ffmpeg. Use FFmpeg with libx264, AAC, libass, loudnorm, alimiter and ebur128. Setup reuses Node Playwright or installs `playwright-core@1.66.1` from cache or npm. The renderer uses Chromium or local Chrome. Python Playwright is a separate dependency for PyCaps (§4.8). For an offline smoke test in a disposable project, follow `PHASE1_AUDIT.md` at the repository root.
 - If package registries are blocked, git over GitHub usually works. Never disable TLS or route around the proxy.
 - Chromium GPU (Windows + RTX 3060): `render.mjs` now enables hardware WebGL by default (`--ignore-gpu-blocklist --enable-gpu-rasterization --use-angle=d3d11` on Windows). Set `CPU_WEBGL=1` only if you need the SwiftShader CPU fallback.
@@ -218,7 +218,7 @@ $finish = 'E:\Videos\YTS\Stickman Skill\kit\tools\finish_video.py'
 
 V1 vẫn mặc định. Chỉ chọn V2 khi chủ dự án đã duyệt hình ảnh và cho phép dùng cho tập đó. Không dùng kết quả nghiệm thu kỹ thuật thay cho duyệt kịch bản. Giữ nguyên mọi HARD GATE của tập thật. Sau PLAN.md, khai báo 0 ≤ twist_frame ≤ outro_frame < frames30 trong work/phrases.json. HARD GATE 2 bắt buộc dừng sau contact sheet đầu, twist, outro, cuối và các mẫu phủ toàn thời lượng. Chờ duyệt trước khi render toàn bộ.
 
-- Dùng Git Bash chạy `bash "Stickman Skill/kit/tools/setup.sh" new-short v2 balanced` từ gốc repo. Bỏ hai đối số cuối để tạo V1. Với dự án V2, chọn `{"visualEngine":"v2","quality":"quality"}` hoặc balanced trong visual.json UTF-8 không BOM. Đặt visualEngine thành v1 để dùng web/ sau khi đã chuẩn bị story V1 tương ứng. Không tái dùng frame từ engine khác. Bỏ WEB override nếu cần dùng visual.json.
+- Dùng Git Bash chạy `bash "engine/legacy/kit/tools/setup.sh" new-short v2 balanced` từ gốc repo. Bỏ hai đối số cuối để tạo V1. Với dự án V2, chọn `{"visualEngine":"v2","quality":"quality"}` hoặc balanced trong visual.json UTF-8 không BOM. Đặt visualEngine thành v1 để dùng web/ sau khi đã chuẩn bị story V1 tương ứng. Không tái dùng frame từ engine khác. Bỏ WEB override nếu cần dùng visual.json.
 - Scene mẫu độc lập ở web-v2/. Sửa config.js (cast, seed), story.js (actorsAt, camAt, dofAt, worldAt, lightFor), benchmark.js (hình học), presets.js và engine-v2/environment/village.mjs. Thay toàn bộ timeline mẫu 10 × 60 trước khi dùng cho truyện mới. Dùng render.mjs vì server cấp quality.js. Không cần thư mục benchmark khi chạy.
 - Mặc định style B, light B. Hero xanh, Guard đỏ, Villager vàng đất. Trong cast dùng skin, hair, curls, beard, age, headWidth, headHeight, squareJaw, height, build, tunic, pants, belt, boots, bag, cap, helmet, backpack. Dùng variant(outfit,i) với chỉ số ổn định. Không dùng Math.random trong callback frame. Crowd dùng seed riêng, tách pha blink và gaze, kiểm tra mặt nhân vật chính trên 360×640.
 - Ví dụ trong actorsAt dùng `actor(0, 0, 0, {expr:'shocked',from:'deadpan',mix:0.8,lookAt:[1,1.6,0],headPitch:3,bodyYaw:34,mouth:'O'})`. Dùng mouth closed để khép miệng. Chọn action, phase, time theo frame tuyệt đối. motion/cycles.mjs xuất sample(action,f,seed) trả o, pose, x, y và prop cho thư viện. Không cộng dồn tọa độ theo thứ tự render.
@@ -229,12 +229,14 @@ V1 vẫn mặc định. Chỉ chọn V2 khi chủ dự án đã duyệt hình �
 
 Thay hướng dẫn chọn camera trong mục RC4 bằng trường camera của visual.json. V1 tiếp tục mặc định. V2 chỉ dùng sau khi được ngài duyệt cho tập thật. Giữ nguyên kiểm chứng nguồn, duyệt kịch bản, quy chuẩn âm thanh, PyCaps và HARD GATE 2. Bắt buộc trình contact sheet đủ đầu, twist, outro, cuối và chờ duyệt trước khi render toàn bộ tập thật.
 
-- Từ gốc repo dùng Git Bash chạy `bash "Stickman Skill/kit/tools/setup.sh" my-new-project v2 balanced cinematic`. Cấu hình đề xuất là `{"visualEngine":"v2","quality":"balanced","camera":"cinematic"}`. Chọn quality thay balanced để tăng mật độ texture, locked thay cinematic để đối chứng. Khi thiếu visual.json dự án dùng V1. Không dùng WEB để thay đường dẫn V2.
+- Từ gốc repo dùng Git Bash chạy `bash "engine/legacy/kit/tools/setup.sh" my-new-project v2 balanced cinematic`. Cấu hình đề xuất là `{"visualEngine":"v2","quality":"balanced","camera":"cinematic"}`. Chọn quality thay balanced để tăng mật độ texture, locked thay cinematic để đối chứng. Khi thiếu visual.json dự án dùng V1. Không dùng WEB để thay đường dẫn V2.
 - Trước khi thực hiện, đọc [hướng dẫn tạo tập, preset, migration và QA](../../benchmarks/visual-v2/docs/VISUAL_ENGINE_V2.md) và [hạn chế nghiệm thu](../../benchmarks/visual-v2/docs/FINAL_RELEASE_REPORT.md). Scene mẫu 600 frame chạy độc lập trong thư mục mới. Với tương tác hai tay dùng engine-v2/rig/grasp.mjs, worldArms và gripCycle. Đặt lại vị trí bệ, anchor, chất liệu tay và kiểm tra tầm với khi đổi nhân vật hoặc vật cầm.
 - Khi đổi scene, kiểm tra lại camera, thời lượng, seed và các frame khởi tạo ở từng shot. Chưa được coi kết quả pixel giữa các phiên Chrome là đồng nhất tuyệt đối.
 
 ### V2 controlled pilot
 
-Use [the pilot guide](../../benchmarks/visual-v2/docs/PILOT_GUIDE.md) for the standalone multi-location kit and [readiness report](../../benchmarks/visual-v2/docs/PRODUCTION_READINESS_REPORT.md) for limitations. From the repository root run `bash "Stickman Skill/kit/tools/setup.sh" study v2 balanced cinematic dispatch` for a fresh synthetic study only. The sample uses characters B, light B and Three r160. Keep V1 as default. A real episode requires topic selection, explicit approval and both hard gates. Never use benchmark acceptance to bypass the contact sheet.
+Use [the pilot guide](../../benchmarks/visual-v2/docs/PILOT_GUIDE.md) for the standalone multi-location kit and [readiness report](../../benchmarks/visual-v2/docs/PRODUCTION_READINESS_REPORT.md) for limitations. From the repository root run `bash "engine/legacy/kit/tools/setup.sh" study v2 balanced cinematic dispatch` for a fresh synthetic study only. The sample uses characters B, light B and Three r160. Keep V1 as default. A real episode requires topic selection, explicit approval and both hard gates. Never use benchmark acceptance to bypass the contact sheet.
 
 V1 default. V2.5 opt-in uses absolute time i/60. Use episodes/<id>-<slug>, explicit voice approval, HARD GATE 1 and HARD GATE 2 per docs/production/EPISODE_WORKFLOW.md. Never substitute demo footage.
+
+Đọc docs/development/STORAGE_MANAGEMENT.md sau QA. Frame có thể tái tạo chỉ được dọn bằng kế hoạch có kiểm chứng. Không tự duyệt hoặc xóa dữ liệu tập đang làm.

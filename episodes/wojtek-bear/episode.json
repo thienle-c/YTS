@@ -1,0 +1,20 @@
+{
+  "id": "legacy-wojtek-bear",
+  "title": "Wojtek Bear",
+  "slug": "wojtek-bear",
+  "status": "legacy-publication-unverified",
+  "language": "en",
+  "engine": "episode-local",
+  "fps": 30.0,
+  "preset": null,
+  "voice": "episodes/wojtek-bear/voice.mp3",
+  "assets": [
+    "episodes/wojtek-bear/web"
+  ],
+  "output": [
+    "episodes/wojtek-bear/out/wojtek-bear.mp4"
+  ],
+  "sources": [],
+  "production_date": null,
+  "published_url": null
+}

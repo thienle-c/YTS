@@ -1,0 +1,20 @@
+{
+  "id": "legacy-bucket-war",
+  "title": "Bucket War",
+  "slug": "bucket-war",
+  "status": "legacy-publication-unverified",
+  "language": "en",
+  "engine": "episode-local",
+  "fps": 30.0,
+  "preset": null,
+  "voice": "episodes/bucket-war/voice.mp3",
+  "assets": [
+    "episodes/bucket-war/web"
+  ],
+  "output": [
+    "episodes/bucket-war/out/bucket-war.mp4"
+  ],
+  "sources": [],
+  "production_date": null,
+  "published_url": null
+}

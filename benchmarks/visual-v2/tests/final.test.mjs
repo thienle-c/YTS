@@ -1,8 +1,8 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import * as T from '../../../Stickman Skill/kit/vendor/three.module.js'
-import {chain,gripCycle,buildArms,anchors} from '../../../Stickman Skill/kit/v2/engine-v2/rig/grasp.mjs'
-import {rig} from '../../../Stickman Skill/kit/v2/engine-v2/rig/solver.mjs'
+import * as T from '../../../engine/legacy/kit/vendor/three.module.js'
+import {chain,gripCycle,buildArms,anchors} from '../../../engine/legacy/kit/v2/engine-v2/rig/grasp.mjs'
+import {rig} from '../../../engine/legacy/kit/v2/engine-v2/rig/solver.mjs'
 test('elbow length and reach limit',()=>{
  const root=new T.Vector3()
  for(const side of [-1,1]){

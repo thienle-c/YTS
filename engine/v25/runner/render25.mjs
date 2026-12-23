@@ -40,7 +40,7 @@ try{
   if(u.origin!=='http://localhost'||p.includes('..')||!/^([A-Za-z0-9_.-]+\/)*[A-Za-z0-9_.-]*$/.test(p))return r.abort()
   if(!p)return r.fulfill({contentType:'text/html',body:'<script type="importmap">'+JSON.stringify({imports:{three:'/three/build/three.module.js','three/addons/':'/three/examples/jsm/'}})+'</script>'})
   if(p==='favicon.ico')return r.fulfill({status:204})
-  const f=(p==='delivery.glb'||p==='press.glb')?root+'/'+p:p.startsWith('three/')?'node_modules/'+p:p==='grasp.mjs'&&kit!=='web-v25'?kit+'/../../Stickman Skill/kit/v2/engine-v2/rig/grasp.mjs':kit+'/'+p
+  const f=(p==='delivery.glb'||p==='press.glb')?root+'/'+p:p.startsWith('three/')?'node_modules/'+p:p==='grasp.mjs'&&kit!=='web-v25'?kit+'/../../engine/legacy/kit/v2/engine-v2/rig/grasp.mjs':kit+'/'+p
   if(!fs.existsSync(f))return r.abort()
   return r.fulfill({path:f,contentType:p.endsWith('.glb')?'model/gltf-binary':'text/javascript'})
  })

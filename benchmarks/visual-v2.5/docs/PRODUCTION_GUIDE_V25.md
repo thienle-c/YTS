@@ -4,8 +4,8 @@ V1 vẫn mặc định. V2.5 chỉ dùng khi chọn rõ. Git Bash, Node 24, Pyth
 
 ```bash
 export YTS_PYTHON="$PWD/.venv/Scripts/python.exe"
-"$YTS_PYTHON" -m pip install -r 'Stickman Skill/kit/requirements-production.txt'
-bash 'Stickman Skill/kit/tools/setup.sh' study25 v25 balanced cinematic delivery
+"$YTS_PYTHON" -m pip install -r 'engine/legacy/kit/requirements-production.txt'
+bash 'engine/legacy/kit/tools/setup.sh' study25 v25 balanced cinematic delivery
 cd study25
 node render25.mjs test peek story 60 1 balanced cinematic 0 procedural
 ```
