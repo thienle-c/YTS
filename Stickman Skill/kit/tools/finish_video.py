@@ -8,7 +8,7 @@ import time
 from tempfile import TemporaryDirectory
 from pathlib import Path
 
-from video_qa import MAX_TP, TARGET_LUFS, levels, samples, verify
+from video_qa import MAX_TP, TARGET_LUFS, levels, samples, verify, timebase
 
 
 def engine_for(episode: int, override: str | None) -> str:
@@ -25,7 +25,7 @@ def ffmpeg_path() -> str:
         return shutil.which("ffmpeg") or "ffmpeg"
 
 
-def master(ff: list[str], count: int, candidate: Path) -> None:
+def master(ff: list[str], count: int, candidate: Path, fps: int = 30) -> None:
     """Retry from clean mono PCM only, retaining measurements for each attempt."""
     pan = "pan=stereo|c0=c0|c1=c0"
     source = Path("mix_raw.wav")
@@ -37,7 +37,7 @@ def master(ff: list[str], count: int, candidate: Path) -> None:
         filters = (f"{pan},volume={gain}dB,aresample=192000,"
                    f"alimiter=limit={10**(ceiling/20)}:level=false:latency=true,aresample=48000")
         subprocess.run(ff + ["-v", "error", "-i", str(source), "-af", filters,
-                             "-t", str(count/30), "-c:a", "pcm_s24le", "mix.wav"], check=True)
+                             "-t", str(count/fps), "-c:a", "pcm_s24le", "mix.wav"], check=True)
         pcm = levels(ff, Path("mix.wav"))
         subprocess.run(ff + ["-v", "error", "-i", "mix.wav", "-c:a", "aac",
                              "-b:a", "192k", str(candidate)], check=True)
@@ -91,7 +91,10 @@ def main() -> None:
         if not Path(name).is_file():
             parser.error(f"{engine}: missing {name}")
     timing = json.loads(metadata.read_text(encoding="utf-8-sig")) if metadata.exists() else {}
-    if "frames30" in timing:
+    fps = 30
+    if "schema_version" in timing:
+        fps, count = timebase(timing)
+    elif "frames30" in timing:
         count = timing["frames30"]
     elif args.legacy:
         count = len(list(Path("frames").glob("f[0-9][0-9][0-9][0-9].jpg")))
@@ -106,30 +109,30 @@ def main() -> None:
     if not args.legacy:
         words = json.loads(Path("words.json").read_text(encoding="utf-8-sig"))
         if not words or any(not w["w"].strip() or not 0 <= w["s"] < w["e"]
-                            or round(w["s"] * 30) >= count for w in words):
+                            or round(w["s"] * fps) >= count for w in words):
             parser.error(f"{engine}: empty or out-of-range captions in words.json")
     with TemporaryDirectory(prefix="aac-", dir="work") as folder:
         candidate = Path(folder) / "approved.m4a"
-        master(ff, count, candidate)
+        master(ff, count, candidate, fps)
         tmp = target.with_suffix(".partial.mp4")
         cmd = ff + ["-v", "error"]
         if engine == "pycaps":
-            cmd += ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", "30", "-i", "pipe:0"]
+            cmd += ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(fps), "-i", "pipe:0"]
         else:
             if engine == "classic":
                 ass = captions.build_ass(words, "Impact", 100, 400)
                 Path("work/captions.ass").write_text(ass, encoding="utf-8")
-            cmd += ["-framerate", "30", "-i", "frames/f%04d.jpg"]
+            cmd += ["-framerate", str(fps), "-i", "frames/f%04d.jpg"]
         cmd += ["-i", str(candidate), "-map", "0:v:0", "-map", "1:a:0"]
         if engine == "classic" or (args.legacy and Path("work/captions.ass").is_file()):
             cmd += ["-vf", "ass=work/captions.ass"]
-        cmd += ["-t", str(count/30), "-c:v", "libx264", "-threads", "8", "-preset", "slow",
+        cmd += ["-t", str(count/fps), "-c:v", "libx264", "-threads", "8", "-preset", "slow",
                 "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "copy",
                 "-movflags", "+faststart", str(tmp)]
         tick = time.perf_counter()
         if engine == "pycaps":
             with subprocess.Popen(cmd, stdin=subprocess.PIPE) as proc:
-                render(words, count, proc.stdin)
+                render(words, count, proc.stdin, fps)
                 proc.stdin.close()
                 if proc.wait():
                     raise subprocess.CalledProcessError(proc.returncode, cmd)

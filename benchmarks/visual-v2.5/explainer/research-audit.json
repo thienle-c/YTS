@@ -1,0 +1,285 @@
+{
+  "README.md": {
+    "length": 95249,
+    "sha256": "cec5bf76c42a9e8ba3aa105e1e341fd6e55efdd792175d7cbe69211f31387d22",
+    "external": [
+      "doorlessai.github.io",
+      "github.com",
+      "img.shields.io",
+      "openspeaker.ai",
+      "renoise.ai",
+      "skills.sh",
+      "t.me",
+      "telegram.me",
+      "www.youtube.com",
+      "x.com"
+    ]
+  },
+  "LICENSE": {
+    "length": 1101,
+    "sha256": "9bfd90cd031a80c5f09dc32ca79f8a8c94061fcbc88900d48763f2de8f020ca2",
+    "external": []
+  },
+  "package.json": {
+    "length": 1764,
+    "sha256": "ccc0d6b0fccad4a33840a2e2c0d2bc2e3dd215c0c271943209ed08136d400b5a",
+    "external": [
+      "doorlessai.github.io",
+      "github.com"
+    ]
+  },
+  "core/runtime/motion.js": {
+    "length": 7258,
+    "sha256": "fd9baf989219e7a6bf93b5b657b2fe20cd999d1cc05d35fa04e58b332b8a014d",
+    "external": []
+  },
+  "core/runtime/stage.js": {
+    "length": 19832,
+    "sha256": "28160eaefb50307c32d44739407e4790ccd29eff2c02065c6de9335c9bd76260",
+    "external": []
+  },
+  "core/runtime/player.js": {
+    "length": 3696,
+    "sha256": "8c8533ac25db4da2b401faa41a3c0fefcd38fa97570a8f00c5ac6b524b3298e0",
+    "external": []
+  },
+  "core/render/render-video.mjs": {
+    "length": 10581,
+    "sha256": "b51661fe617d63e114e2c398b1b2e062f19d51d57be23e5c5556bec5bf1b056c",
+    "external": []
+  },
+  "core/render/readcheck.mjs": {
+    "length": 6608,
+    "sha256": "2a3a7cb81a52f85aab801783b7e8fea9098b56c642e0d93f9358f91b974f4a9c",
+    "external": []
+  },
+  "core/render/browser.mjs": {
+    "length": 3650,
+    "sha256": "cab3f3e1156a4fbbe7aae3002bc78752bb803676c4f46237cd49d75f97cf75e7",
+    "external": []
+  },
+  "styles/INDEX.md": {
+    "length": 34091,
+    "sha256": "38a8c77ee2a17d81868248b3db82d018f44e072e62d1a0e5ebbfcfdb44d602c0",
+    "external": []
+  },
+  "core/tests/run-all-tests.mjs": {
+    "length": 22731,
+    "sha256": "06126fd00226e67b07976d521379e19d93db4e7022af5d61dd99db19bf03d7bf",
+    "external": [
+      "doorlessai.github.io",
+      "openspeaker.ai",
+      "renoise.ai",
+      "www.youtube.com"
+    ]
+  },
+  "skills/explainer-video/scripts/thumbnail.test.mjs": {
+    "length": 11286,
+    "sha256": "16291f887bea27f7b4ce29152a84234fa942a9758c84a4c8c423fd05838e8951",
+    "external": []
+  },
+  "styles/branch-hardware-3d/STYLE.md": {
+    "length": 5069,
+    "sha256": "e2a532747768b81763f62023bedbebbc8d1b2bc54918db721b8a1a89c0ad852b",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/branch-hardware-3d/style.json": {
+    "length": 1414,
+    "sha256": "5f8fa72e1c8e7d42607fe28a579b5a33b10ef891206ab618b2d054979762dcc4",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/branch-hardware-3d/demo/index.html": {
+    "length": 46898,
+    "sha256": "7033bfc8dc15238599b10a8d18abd855118c9fdd0b71c715f530ebc28f3f9012",
+    "external": []
+  },
+  "styles/aviation-design-chronicle/STYLE.md": {
+    "length": 2085,
+    "sha256": "6a8f1deb23c073740412e8feeec08a94cbf43a3029d6ad81e327a3f4d5302916",
+    "external": []
+  },
+  "styles/aviation-design-chronicle/style.json": {
+    "length": 1447,
+    "sha256": "18282089daa318f7809df74fa62d8642043c2a8a72777987f735d3ad86907ad3",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/aviation-design-chronicle/demo/index.html": {
+    "length": 40633,
+    "sha256": "450568aaeef6efac82653ed133c30f6989d32cddfaa4f9c85dbe70f4044753d8",
+    "external": []
+  },
+  "styles/macro-cycle-clock/STYLE.md": {
+    "length": 4603,
+    "sha256": "1e1e8d2e848d609053186ac064f9beefe6bf31dbeebdacae6beb8837c147780d",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/macro-cycle-clock/style.json": {
+    "length": 2077,
+    "sha256": "65261dcd5372b31a270e35e056449ae7f599b866a7d39d2475408afbd18c3688",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/macro-cycle-clock/demo/index.html": {
+    "length": 27112,
+    "sha256": "508d87d56e5b0c61f401913827d5d14c3d9da95bfeab80657427638d90d927bb",
+    "external": []
+  },
+  "styles/battle-map-tactics/STYLE.md": {
+    "length": 4180,
+    "sha256": "3804bb5acfd643871fd666d8df77bc9660a6538f520348275620c40e9ffc845c",
+    "external": [
+      "erenow.org",
+      "facultystaff.richmond.edu"
+    ]
+  },
+  "styles/battle-map-tactics/style.json": {
+    "length": 1531,
+    "sha256": "018557ed5026ac3be9e63b73081884b28ba1ca1ed59e733731235dd4f3d4b6aa",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/battle-map-tactics/demo/index.html": {
+    "length": 43390,
+    "sha256": "8e547a97f9d63a6ebe11cb343494171c7375f1d176b241bd1861aefc79cbb23f",
+    "external": []
+  },
+  "styles/spotlight-map-flyover/STYLE.md": {
+    "length": 2955,
+    "sha256": "d60222c36e6d95686c1c71704477c4daff5840958fc5f50a79a3d926942c60fc",
+    "external": [
+      "htbyb.com",
+      "www.youtube.com"
+    ]
+  },
+  "styles/spotlight-map-flyover/style.json": {
+    "length": 2021,
+    "sha256": "8014f263e5887cd1acc82b544c5b2e1dc2eacb0d784c0c12281c8ff35d62b3cd",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/spotlight-map-flyover/demo/index.html": {
+    "length": 44846,
+    "sha256": "704f9c7ae5b807394a4bf7b014605c14ec7fa816dac281167cbbe4318f3db2ad",
+    "external": []
+  },
+  "styles/empire-territory-timelapse/STYLE.md": {
+    "length": 2995,
+    "sha256": "c60b0b05036655983620950005d9def11079ada6cc7cad37df0a76c8e1e50bf3",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/empire-territory-timelapse/style.json": {
+    "length": 2037,
+    "sha256": "4dda3c6b3b07fd3882f53d9265099d0f2df17caeac11f3826d1fc1e7c776ec93",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/empire-territory-timelapse/demo/index.html": {
+    "length": 37044,
+    "sha256": "3661e62d0df1e8c27449bb70c676aaf492149ad6daa6f8b1878e1d07d4e6ff5f",
+    "external": []
+  },
+  "styles/rise-fall-map-essay/STYLE.md": {
+    "length": 3896,
+    "sha256": "b14c660c3ecf9c6de3a3f590eed5e9c4d3b9d0e065137d9f2166216f84cf43e5",
+    "external": [
+      "www.archives.gov",
+      "www.naturalearthdata.com",
+      "www.youtube.com"
+    ]
+  },
+  "styles/rise-fall-map-essay/style.json": {
+    "length": 1450,
+    "sha256": "21104462aae935aa42dddb46992afd08c1c3ca5d38ab992eee44d3aea1ea0340",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/rise-fall-map-essay/demo/index.html": {
+    "length": 47664,
+    "sha256": "731b471966abf828b6890627681f0ba4202278c273a44edf639086fd5dc8cf60",
+    "external": []
+  },
+  "styles/vox-halftone/STYLE.md": {
+    "length": 5670,
+    "sha256": "fefd23105e43598cf8c1a1a320897da4a3cf0811d1d96d007794f6104a38983e",
+    "external": [
+      "cloudless.eox.at",
+      "commons.wikimedia.org",
+      "council.vancouver.ca",
+      "creativecommons.org",
+      "eox.at",
+      "github.com",
+      "metropolitics.org",
+      "registry.opendata.aws",
+      "science.nasa.gov",
+      "www.youtube.com"
+    ]
+  },
+  "styles/vox-halftone/style.json": {
+    "length": 1423,
+    "sha256": "a885aa7594a999f5d5ffc87c11f58ffd5a3d445e6ecc1425df70def4a92ff130",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/vox-halftone/demo/index.html": {
+    "length": 1641736,
+    "sha256": "a87622e4b89a0f513b4fcd40291a85239f8035e26c8a8166c19e76ac470564ee",
+    "external": [
+      "cloudless.eox.at"
+    ]
+  },
+  "styles/kento-bento-blueprint/STYLE.md": {
+    "length": 3251,
+    "sha256": "f17df4a6c795e71f986764db71c16bef8f86a8703975cb06d41cc2f5c67bd1f9",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/kento-bento-blueprint/style.json": {
+    "length": 1281,
+    "sha256": "a259a495490a5001580b8210a2c8f09c0787f9dfe0afb7cd0f2df4714c840494",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/kento-bento-blueprint/demo/index.html": {
+    "length": 35486,
+    "sha256": "f22f00355ab7b247934b72900094e1a27618467c2dcb53fa81e12a3766e2b56f",
+    "external": []
+  },
+  "styles/geopolitics-chokepoint/STYLE.md": {
+    "length": 4577,
+    "sha256": "6128a19724b7619e638c38524fe49504b28e9d147671309c89ab3f50fe35aecb",
+    "external": [
+      "www.eia.gov",
+      "www.naturalearthdata.com"
+    ]
+  },
+  "styles/geopolitics-chokepoint/style.json": {
+    "length": 1571,
+    "sha256": "abd987d00301f3dcd3e90a03f9008f6ffbe6b34d837f6cde8962600a71a73c0d",
+    "external": [
+      "www.youtube.com"
+    ]
+  },
+  "styles/geopolitics-chokepoint/demo/index.html": {
+    "length": 120515,
+    "sha256": "36956fbe5a9a3c9f38b71dd7a074593a756dbd8439e98c0d739e66d1adb7192f",
+    "external": []
+  }
+}

@@ -54,12 +54,12 @@ def glyphs(words: list[dict]) -> dict[str, list[Image.Image]]:
     return cache
 
 
-def bounce(age: int, length: int) -> float:
+def bounce(age: int, length: int, fps: int = FPS) -> float:
     """Ease through a small compression, peak and rest on sampled frames."""
     if length < 3:
         return 1.04 if age == 0 else 1
-    u = min(1, age / min(6, length - 1))
-    peak = 0.333333333333 if length >= 6 else 0.45
+    u = min(1, age / min(.2*fps, length - 1))
+    peak = 0.333333333333 if length >= .2*fps else 0.45
     if u < peak:
         return 0.96 + 0.14 * math.sin(math.pi * u / (2 * peak))
     return 1 + 0.10 * ((1 + math.cos(math.pi * (u - peak) / (1 - peak))) / 2)
@@ -82,7 +82,7 @@ def wrap(group: list[dict]) -> list[list[dict]]:
     return rows
 
 
-def caption_groups(words: list[dict]) -> list[tuple[int, int, list[list[dict]]]]:
+def caption_groups(words: list[dict], fps: int = FPS) -> list[tuple[int, int, list[list[dict]]]]:
     """Keep classic phrase boundaries, limiting each PyCaps block to two rows."""
     blocks = []
     for group in group_words(words):
@@ -90,20 +90,20 @@ def caption_groups(words: list[dict]) -> list[tuple[int, int, list[list[dict]]]]
         blocks.extend(rows[i:i + 2] for i in range(0, len(rows), 2))
     groups = []
     for i, rows in enumerate(blocks):
-        start = round(rows[0][0]["s"] * FPS)
-        stop = round((rows[-1][-1]["e"] + .18) * FPS)
+        start = round(rows[0][0]["s"] * fps)
+        stop = round((rows[-1][-1]["e"] + .18) * fps)
         if i + 1 < len(blocks):
-            stop = min(stop, round(blocks[i+1][0][0]["s"] * FPS))
+            stop = min(stop, round(blocks[i+1][0][0]["s"] * fps))
         groups.append((start, stop, rows))
     return groups
 
 
 def draw_caption(frame: Image.Image, f: int, end: int, rows: list[list[dict]],
-                 cache: dict[str, list[Image.Image]]) -> list[tuple[int, int, int, int]]:
+                 cache: dict[str, list[Image.Image]], fps: int = FPS) -> list[tuple[int, int, int, int]]:
     """Center visible ink per row. Budget both glyph states at maximum bounce."""
     words = [w for row in rows for w in row]
-    starts = [round(w["s"] * FPS) for w in words]
-    starts.append(min(end, round(words[-1]["e"] * FPS) + 1))
+    starts = [round(w["s"] * fps) for w in words]
+    starts.append(min(end, round(words[-1]["e"] * fps) + 1))
     index = 0
     boxes = []
     for r, row in enumerate(rows):
@@ -118,7 +118,7 @@ def draw_caption(frame: Image.Image, f: int, end: int, rows: list[list[dict]],
         for pair, width in zip(pairs, widths):
             first, last = starts[index:index + 2]
             active = first <= f < last
-            scale = bounce(f - first, last - first) if active else 1.
+            scale = bounce(f - first, last - first, fps) if active else 1.
             bitmap = pair[int(active)]
             size = tuple(max(1, round(d * factor * scale)) for d in bitmap.size)
             tile = bitmap.resize(size, Image.Resampling.LANCZOS)
@@ -143,11 +143,11 @@ def draw_caption(frame: Image.Image, f: int, end: int, rows: list[list[dict]],
     return boxes
 
 
-def render(words: list[dict], count: int, pipe: BinaryIO) -> None:
+def render(words: list[dict], count: int, pipe: BinaryIO, fps: int = FPS) -> None:
     """Composite the active caption block onto each clean source frame."""
     if version("pycaps") != "0.3.0":
         raise RuntimeError("Expected francozanardi/pycaps 0.3.0")
-    groups = caption_groups(words)
+    groups = caption_groups(words, fps)
     if not any(0 <= begin < min(end, count) for begin, end, _ in groups):
         raise ValueError("PyCaps: no visible caption frames")
     try:
@@ -163,7 +163,7 @@ def render(words: list[dict], count: int, pipe: BinaryIO) -> None:
         for begin, end, rows in groups:
             if begin <= f < end:
                 original = frame.copy() if begin not in verified else None
-                if not draw_caption(frame, f, end, rows, cache):
+                if not draw_caption(frame, f, end, rows, cache, fps):
                     raise RuntimeError(f"PyCaps: empty caption at frame {f}")
                 if original is not None:
                     if not ImageChops.difference(frame, original).getbbox():

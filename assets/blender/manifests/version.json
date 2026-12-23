@@ -1,0 +1,6 @@
+{
+ "version":"4.5.3",
+ "url":"https://download.blender.org/release/Blender4.5/blender-4.5.3-windows-x64.zip",
+ "checksum":"https://download.blender.org/release/Blender4.5/blender-4.5.3.sha256",
+ "exeSha256":"bd9d0d31051b9c54c7651ae65d97bb3cd443624ea8e0691497df591b34805510"
+}

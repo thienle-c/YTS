@@ -7,9 +7,9 @@ engine="${2:-v1}"
 quality="${3:-balanced}"
 camera="${4:-cinematic}"
 scene="${5:-sample}"
-case "$scene:$engine" in sample:*|dispatch:v2) ;; *) echo "Expected sample or dispatch (V2)" >&2; exit 2;; esac
+case "$scene:$engine" in sample:*|delivery:v25|dispatch:v2) ;; *) echo "Expected sample, dispatch (V2), delivery (V2.5)" >&2; exit 2;; esac
 case "$camera" in cinematic|locked) ;; *) echo "Expected cinematic|locked" >&2; exit 2;; esac
-case "$engine:$quality" in v1:balanced|v1:quality|v2:balanced|v2:quality) ;; *) echo "Expected v1|v2 and balanced|quality" >&2; exit 2;; esac
+case "$engine:$quality" in v25:preview|v25:balanced|v25:quality|v1:balanced|v2:balanced|v2:quality) ;; *) echo "Expected v1|v2|v25 and a supported quality" >&2; exit 2;; esac
 if [ -e "$P/web-v2" ] || [ -e "$P/visual.json" ]; then echo "Use a new project" >&2; exit 1; fi
 if [ -e "$P/finish.sh" ] || [ -e "$P/web/story.js" ] || [ -e "$P/finish_video.py" ]; then
   echo "Use a new project directory. Existing project: $P" >&2
@@ -48,5 +48,17 @@ if [ "$engine" = v2 ]; then
     cp "$KIT"/example/dispatch/*.js "$P/web-v2/"
   fi
   printf '{"visualEngine":"v2","quality":"%s","camera":"%s"}\n' "$quality" "$camera" > "$P/visual.json"
+fi
+if [ "$engine" = v25 ]; then
+  mkdir -p "$P/web-v25" "$P/tools"
+  cp -R "$KIT/v25/explainer" "$P/web-v25/"
+  cp "$KIT"/v25/*.mjs "$P/web-v25/"
+  cp "$KIT/v2/engine-v2/rig/grasp.mjs" "$P/web-v25/"
+  cp "$KIT"/v25/runner/* "$P/tools/"
+  cp "$KIT/v25/runner/render25.mjs" "$P/"
+  npm install --prefix "$P" --prefer-offline --no-audit --no-fund --no-save playwright-core@1.66.1 three@0.160.0
+  printf '{"visualEngine":"v25","quality":"%s","camera":"%s","fps":60}\n' "$quality" "$camera" > "$P/visual.json"
+  echo "V2.5: use render25.mjs and a new run ID"
+  exit 0
 fi
 echo "ready: $P   (after editing cast code run: cat web/toonbase.js web/roman.js > web/toon.js)"

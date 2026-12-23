@@ -25,6 +25,34 @@ def levels(ff: list[str], source: Path, filters: str = "") -> dict[str, float]:
     return metrics
 
 
+def timebase(timing: dict) -> tuple[int, int]:
+    """Resolve native metadata. Legacy markers remain in 30 Hz units."""
+    if timing.get("schema_version", 1) == 1:
+        return 30, timing["frames30"]
+    if timing.get("schema_version") != 2:
+        raise ValueError("unsupported timing schema")
+    fps = timing["fps"]
+    count = timing["frame_count"]
+    if type(fps) is not int or fps not in (24, 30, 60) or type(count) is not int or count <= 0:
+        raise ValueError("invalid fps or frame_count")
+    if timing.get("timebase") != f"1/{fps}" or abs(count/fps-timing["duration_seconds"]) > 1e-7:
+        raise ValueError("duration/timebase mismatch")
+    return fps, count
+
+
+def convert_legacy(data: dict, fps: int) -> dict:
+    """Express legacy cuts in native frames without touching word times."""
+    seconds = data["frames30"]/30
+    result = dict(data, schema_version=2, fps=fps, frame_count=round(seconds*fps),
+                  duration_seconds=seconds, timebase=f"1/{fps}")
+    for key in ("twist_frame", "outro_frame"):
+        if key in data:
+            result[key] = round(data[key]*fps/30)
+    timebase(result)
+    samples(result["frame_count"], result)
+    return result
+
+
 def samples(count: int, timing: dict) -> dict:
     """Prefer explicit zero-based story markers over last-phrase estimates."""
     if type(count) is not int or count <= 0:
@@ -34,13 +62,14 @@ def samples(count: int, timing: dict) -> dict:
             raise ValueError(f"Expected integer 0 <= {key} < frames30")
     last = count - 1
     phrases = timing.get("phrases") or []
-    speech = timing.get("speech_duration", count / 30 - timing.get("outro_pad", 1))
+    fps = timebase(timing)[0] if "schema_version" in timing else 30
+    speech = timing.get("speech_duration", count / fps - timing.get("outro_pad", 1))
     if phrases and "speech_duration" not in timing:
         speech = max(speech, phrases[-1].get("e", phrases[-1]["s"]))
-    outro = timing.get("outro_frame", max(0, min(last, round(speech * 30))))
+    outro = timing.get("outro_frame", max(0, min(last, round(speech * fps))))
     if "outro_frame" not in timing:
         outro = max(outro, timing.get("twist_frame", 0))
-    estimate = round(phrases[-1]["s"] * 30) if phrases else round(outro * .9)
+    estimate = round(phrases[-1]["s"] * fps) if phrases else round(outro * .9)
     twist = timing.get("twist_frame", max(0, min(outro, estimate)))
     if not (isinstance(twist, int) and isinstance(outro, int) and 0 <= twist <= outro <= last):
         raise ValueError("Expected 0 <= twist_frame <= outro_frame < frames30")
@@ -56,6 +85,7 @@ def samples(count: int, timing: dict) -> dict:
 def verify(ff: list[str], video: Path, count: int, timing: dict) -> None:
     """Check decoded timestamps, picture and mastered AAC, then create a sheet."""
     # Separate passes prevent concurrent FFmpeg filter logs corrupting timestamps.
+    fps = timebase(timing)[0] if "schema_version" in timing else 30
     base = ff + ["-copyts", "-i", str(video)]
     video_pass = subprocess.run(base + [
         "-map", "0:v:0", "-vf", "showinfo=checksum=0,freezedetect=n=0.0005:d=0.4,blackdetect=d=0",
@@ -71,17 +101,17 @@ def verify(ff: list[str], video: Path, count: int, timing: dict) -> None:
     pts = re.findall(r"Parsed_showinfo_\d+ @ [^]]+\]\s+n:\s*\d+.*?pts_time:\s*(\S+).*? s:(\d+x\d+)", log)
     audio = re.findall(r"Parsed_ashowinfo_\d+ @ [^]]+\].*?pts_time:(\S+).*?rate:(\d+) nb_samples:(\d+)", log)
     errors = []
-    if len(pts) != count or any(size != "1080x1920" or abs(float(ts)-i/30) > .001
+    if len(pts) != count or any(size != "1080x1920" or abs(float(ts)-i/fps) > .001
                                 for i, (ts, size) in enumerate(pts)):
         errors.append(f"frames/resolution/PTS ({len(pts)}/{count})")
     cursor = 0.
     for ts, rate, length in audio:
-        if abs(float(ts) - cursor) > 1/30:
+        if abs(float(ts) - cursor) > 1/fps:
             errors.append("AV sync discontinuity")
             break
         cursor = float(ts) + int(length)/int(rate)
-    if not audio or abs(cursor - count/30) > 1/30:
-        errors.append(f"AV sync ({cursor:.4f}s vs {count/30:.4f}s)")
+    if not audio or abs(cursor - count/fps) > 1/fps:
+        errors.append(f"AV sync ({cursor:.4f}s vs {count/fps:.4f}s)")
     for marker in ("black_start", "freeze_start"):
         if marker in log:
             errors.append(marker)
@@ -106,7 +136,7 @@ def verify(ff: list[str], video: Path, count: int, timing: dict) -> None:
 if __name__ == "__main__":
     # Validate a new plan before rendering any stills.
     metadata = json.loads(Path("work/phrases.json").read_text(encoding="utf-8-sig"))
-    plan = samples(metadata["frames30"], metadata)
+    plan = samples(timebase(metadata)[1], metadata)
     if plan["estimated"]:
         raise SystemExit(f"New plan requires explicit markers: {plan['estimated']}")
     print(",".join(map(str, plan["frames"])))
