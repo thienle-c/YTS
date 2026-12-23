@@ -62,7 +62,7 @@ def assemble() -> None:
         with Image.open(clip/f'frames/f{i:04}.jpg') as im:
             sheet.paste(im.resize((270,480)),(270*(j%4),480*(j//4)))
     sheet.save(output/'press.jpg',quality=95)
-    subprocess.run([sys.executable,repo/'Stickman Skill/kit/tools/finish_video.py','impossible_press',
+    subprocess.run([sys.executable,repo/'pipeline/finish_video.py','impossible_press',
                     '--episode','7'],cwd=film,check=True)
 
 

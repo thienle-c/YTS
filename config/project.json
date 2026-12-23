@@ -1,0 +1,12 @@
+{
+  "default": {
+    "engine": "v1",
+    "fps": 30,
+    "preset": "balanced",
+    "camera": "cinematic",
+    "resolution": [
+      1080,
+      1920
+    ]
+  }
+}

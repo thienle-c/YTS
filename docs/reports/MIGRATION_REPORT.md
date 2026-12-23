@@ -1,0 +1,4 @@
+# Phase 2.6
+Trước đây Stickman Skill chứa SKILL.md, kit/v25 và kit/tools, test_pycaps.py ở root. Sau chuyển xem docs/architecture/PROJECT_STRUCTURE.md. Đồ thị tham chiếu 432 file và dry run trước git mv, 34 file kiểm SHA tức thời sau di chuyển. Chi tiết local .cache/maintenance/migration-manifest.json và dependency-graph.json. Snapshot ngoài repo YTS-backup-53aada4-20261223 gồm 1.496 mục đã đọc lại. Xem docs/development/GIT_WORKFLOW.md.
+
+Không thay đổi tập cũ. Bảy thư mục có master và một biến thể. Người dùng xác nhận đã đăng bốn video, chưa đối chiếu URL nên giữ ID legacy, tiêu đề theo slug. Không suy ra thứ tự. Không phát hiện thiếu source pipeline do ignore ngoài runtime sinh lại. Các file benchmark local trong báo cáo trước có thể không tồn tại trên máy mới. Không đổi hash lịch sử khi source thay đổi.

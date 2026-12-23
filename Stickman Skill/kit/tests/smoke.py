@@ -6,7 +6,7 @@ import subprocess
 import sys
 import shutil
 
-TOOLS = Path(__file__).resolve().parents[1] / "tools"
+TOOLS = Path(__file__).resolve().parents[3] / "pipeline"
 sys.path.insert(0, str(Path.cwd()))
 import finish_video as finish
 import pycaps_frames as caps

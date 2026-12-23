@@ -63,7 +63,7 @@ def load_env(extra_dirs: list[Path] | None = None) -> None:
     candidates.extend([
         Path.cwd(),
         Path(__file__).resolve().parent,
-        Path(__file__).resolve().parents[2],  # Stickman Skill root
+        next((p for p in Path(__file__).resolve().parents if (p/"config/project.json").is_file()), Path.cwd()),
     ])
     seen: set[Path] = set()
     for d in candidates:

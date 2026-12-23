@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys
 import json
-sys.path.insert(0,str(Path('../../Stickman Skill/kit/tools').resolve()))
+sys.path.insert(0,str(Path('../../pipeline').resolve()))
 import video_qa as qa
 import pycaps_frames as c
 from PIL import Image

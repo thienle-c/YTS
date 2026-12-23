@@ -1,0 +1,2 @@
+# Ranh giới
+engine/v25 chứa module theo thời gian và runner, dùng grasp.mjs từ kit V2. pipeline chứa các file ngang cấp do Python và setup cần import tương đối. Stickman Skill/kit giữ engine V1/V2, example và vendor do build cũ đọc trực tiếp. setup.sh chép công cụ từ pipeline. Không di chuyển venv, dependencies, portable hoặc media. config/project.json chỉ định mặc định, episode.json ghi lựa chọn riêng.

@@ -31,6 +31,7 @@ def setup(name, *args):
 
 def main():
     root.mkdir()
+    shutil.copytree(kit.parents[1]/"pipeline",rc/"runtime/pipeline")
     for d in ["tools","engine","tests","v2","vendor","example/soldier"]:
         for p in (kit/d).rglob("*"):
             if p.suffix in (".js",".mjs",".ts",".html",".py",".sh"):

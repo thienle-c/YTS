@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 from pycaps import CssSubtitleRenderer
 from pycaps.common import Line, Segment, Word, ElementState as State
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "bucket-war"
 OUT = ROOT / "out" / "test_pycaps_10s.mp4"
 FPS = 30

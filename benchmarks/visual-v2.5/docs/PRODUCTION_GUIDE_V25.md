@@ -23,7 +23,7 @@ $py=(Resolve-Path ../../.venv/Scripts/python.exe).Path
 $env:YTS_PYTHON=$py
 npm.cmd ci --no-audit --no-fund
 New-Item -ItemType Directory -Path "runs/$run"
-node --input-type=module -e "import {models} from '../../Stickman Skill/kit/v25/models.mjs';import fs from 'node:fs';fs.writeFileSync('runs/$run/models.json',JSON.stringify(models()))"
+node --input-type=module -e "import {models} from '../../engine/v25/models.mjs';import fs from 'node:fs';fs.writeFileSync('runs/$run/models.json',JSON.stringify(models()))"
 & 'runs/r01/blender-4.5.3-windows-x64/blender.exe' --background --factory-startup --python-exit-code 1 --python tools/blender/generate_assets.py -- "runs/$run"
 node --test test.mjs ../visual-v2/tests/*.test.mjs
 & $py regress.py $run

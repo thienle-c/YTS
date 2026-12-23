@@ -14,8 +14,8 @@ if run.resolve().parent!=base/'runs':
 files=[p for p in base.iterdir() if p.is_file() and p.suffix in {'.md','.py','.mjs','.json','.ps1'}]
 files.extend((base/'docs').glob('*.md'))
 files.extend((base/'tools/blender').glob('*.py'))
-files.extend(p for p in (kit/'v25').rglob('*') if p.is_file() and p.suffix in {'.mjs','.py','.ps1'})
-files.extend(kit/'tools'/n for n in ['setup.sh','finish_video.py','pycaps_frames.py','video_qa.py'])
+files.extend(p for p in (repo/'engine/v25').rglob('*') if p.is_file() and p.suffix in {'.mjs','.py','.ps1'})
+files.extend((kit/'tools' if n=='setup.sh' else repo/'pipeline')/n for n in ['setup.sh','finish_video.py','pycaps_frames.py','video_qa.py'])
 files.extend(run.glob('*.json'))
 files.extend(run/n for n in ['delivery.glb','delivery.blend','delivery/words.json','delivery/work/PLAN.md','profile/gpu.json'])
 files.extend((run/'f419').glob('*'))

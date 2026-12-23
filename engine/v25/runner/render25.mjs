@@ -18,7 +18,7 @@ if(!Number.isFinite(count)||count<=0||!['locked','cinematic'].includes(camera)||
 const explain=mode.startsWith('ex-')
 const root=(explain&&!local?'explainer/runs/':'runs/')+run,out=root+'/'+label
 fs.mkdirSync(root,{recursive:true});fs.mkdirSync(out);fs.mkdirSync(out+'/frames')
-const kit=local?'web-v25':'../../Stickman Skill/kit/v25'
+const kit=local?'web-v25':'../../engine/v25'
 const tools=kit==='web-v25'?'tools':'../visual-v2/tools'
 const py=process.env.YTS_PYTHON||(local?'python':'../../.venv/Scripts/python.exe')
 const gpu=JSON.parse(execFileSync(py,[tools+'/list_adapters.py'])).find(g=>g.name.includes('RTX 3060 Laptop GPU'))
@@ -40,7 +40,7 @@ try{
   if(u.origin!=='http://localhost'||p.includes('..')||!/^([A-Za-z0-9_.-]+\/)*[A-Za-z0-9_.-]*$/.test(p))return r.abort()
   if(!p)return r.fulfill({contentType:'text/html',body:'<script type="importmap">'+JSON.stringify({imports:{three:'/three/build/three.module.js','three/addons/':'/three/examples/jsm/'}})+'</script>'})
   if(p==='favicon.ico')return r.fulfill({status:204})
-  const f=(p==='delivery.glb'||p==='press.glb')?root+'/'+p:p.startsWith('three/')?'node_modules/'+p:p==='grasp.mjs'&&kit!=='web-v25'?kit+'/../v2/engine-v2/rig/grasp.mjs':kit+'/'+p
+  const f=(p==='delivery.glb'||p==='press.glb')?root+'/'+p:p.startsWith('three/')?'node_modules/'+p:p==='grasp.mjs'&&kit!=='web-v25'?kit+'/../../Stickman Skill/kit/v2/engine-v2/rig/grasp.mjs':kit+'/'+p
   if(!fs.existsSync(f))return r.abort()
   return r.fulfill({path:f,contentType:p.endsWith('.glb')?'model/gltf-binary':'text/javascript'})
  })

@@ -2,7 +2,7 @@
 param([Parameter(Mandatory)][ValidatePattern('^[A-Za-z0-9_-]+$')][string]$Run)
 $ErrorActionPreference = 'Stop'
 $py=(Resolve-Path '../../.venv/Scripts/python.exe').Path
-$finish=(Resolve-Path '../../Stickman Skill/kit/tools/finish_video.py').Path
+$finish=(Resolve-Path '../../pipeline/finish_video.py').Path
 $dest="explainer/runs/$Run"
 $before="runs/$Run"
 if ((Test-Path $dest) -or (Test-Path $before)) {throw 'Use a fresh run ID'}

@@ -3,6 +3,8 @@
 # Needs: node >= 22.6 (type stripping), python3 + numpy, ffmpeg, git, Playwright Chromium (npx playwright install chromium if missing).
 set -e
 KIT="$(cd "$(dirname "$0")/.." && pwd)"; P="${1:?project dir}"
+PIPE="$KIT/../../pipeline"
+V25="$KIT/../../engine/v25"
 engine="${2:-v1}"
 quality="${3:-balanced}"
 camera="${4:-cinematic}"
@@ -20,9 +22,9 @@ cp "$KIT"/engine/*.js "$KIT"/engine/index.html "$P/web/"
 cp "$KIT"/example/soldier/story.js "$P/web/story.js"        # starting point: rewrite for the new story
 cp "$KIT"/example/soldier/audio.py "$P/audio.py"            # starting point: rewrite the cue table
 for tool in finish.sh finish_video.py pycaps_frames.py video_qa.py captions.py mix.py render.mjs; do
-  [ -f "$KIT/tools/$tool" ] || { echo "Missing kit/tools/$tool" >&2; exit 1; }
+  [ -f "$PIPE/$tool" ] || { echo "Missing kit/tools/$tool" >&2; exit 1; }
 done
-cp "$KIT"/tools/*.mjs "$KIT"/tools/*.py "$KIT/tools/finish.sh" "$P/"
+cp "$PIPE"/*.mjs "$PIPE"/*.py "$PIPE/finish.sh" "$P/"
 # three.js r160 (module build). Use vendored copy first, then npm, then sparse git clone.
 if [ ! -f "$P/web/lib/three.module.js" ]; then
   if [ -f "$KIT/vendor/three.module.js" ]; then
@@ -51,11 +53,11 @@ if [ "$engine" = v2 ]; then
 fi
 if [ "$engine" = v25 ]; then
   mkdir -p "$P/web-v25" "$P/tools"
-  cp -R "$KIT/v25/explainer" "$P/web-v25/"
-  cp "$KIT"/v25/*.mjs "$P/web-v25/"
+  cp -R "$V25/explainer" "$P/web-v25/"
+  cp "$V25"/*.mjs "$P/web-v25/"
   cp "$KIT/v2/engine-v2/rig/grasp.mjs" "$P/web-v25/"
-  cp "$KIT"/v25/runner/* "$P/tools/"
-  cp "$KIT/v25/runner/render25.mjs" "$P/"
+  cp "$V25"/runner/* "$P/tools/"
+  cp "$V25/runner/render25.mjs" "$P/"
   npm install --prefix "$P" --prefer-offline --no-audit --no-fund --no-save playwright-core@1.66.1 three@0.160.0
   printf '{"visualEngine":"v25","quality":"%s","camera":"%s","fps":60}\n' "$quality" "$camera" > "$P/visual.json"
   echo "V2.5: use render25.mjs and a new run ID"

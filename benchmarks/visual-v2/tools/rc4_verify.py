@@ -102,7 +102,7 @@ def check(root,prior):
              determinism=stats,versions=prior["versions"],lighting="engine-v2/lighting/card.mjs"))
 
 
-tools={p.relative_to(repo).as_posix():digest(p) for p in [*sorted((base/"tools").glob("rc4_*.*")),*sorted((repo/"Stickman Skill/kit/v2").rglob("*.mjs")),*sorted((repo/"Stickman Skill/kit/v2/scene").glob("*.js")),*sorted((base/"tests").glob("rc4*.mjs")),*(repo/"Stickman Skill/kit"/p for p in ("tools/setup.sh","tools/render.mjs","tests/smoke.py","tests/smoke_v2.py"))]}
+tools={p.relative_to(repo).as_posix():digest(p) for p in [*sorted((base/"tools").glob("rc4_*.*")),*sorted((repo/"Stickman Skill/kit/v2").rglob("*.mjs")),*sorted((repo/"Stickman Skill/kit/v2/scene").glob("*.js")),*sorted((base/"tests").glob("rc4*.mjs")),repo/"pipeline/render.mjs",*(repo/"Stickman Skill/kit"/p for p in ("tools/setup.sh","tests/smoke.py","tests/smoke_v2.py"))]}
 if __name__=="__main__":
     if not __debug__:
         raise RuntimeError("Run without -O")

@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {actions,graph,beat,stride,laneOffset,bypass,pose,simulate} from '../../Stickman Skill/kit/v25/motion.mjs'
-import {models} from '../../Stickman Skill/kit/v25/models.mjs'
-import {throwTrack,transfer} from '../../Stickman Skill/kit/v25/constraints.mjs'
+import {actions,graph,beat,stride,laneOffset,bypass,pose,simulate} from '../../engine/v25/motion.mjs'
+import {models} from '../../engine/v25/models.mjs'
+import {throwTrack,transfer} from '../../engine/v25/constraints.mjs'
 test('absolute time and independent 120 Hz checkpoints',()=>{
  const a=simulate(),b=simulate()
  for(const rate of [24,30,60])for(let j=0;j<30*rate;j++){

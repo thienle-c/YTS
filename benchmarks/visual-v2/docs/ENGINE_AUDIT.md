@@ -2,7 +2,7 @@
 
 Phạm vi là mã hiện hành và ảnh tĩnh 2.0. IMPLEMENTED nghĩa là có triển khai trong mã dẫn chiếu. PARTIAL chỉ ra phần có và phần thiếu. MISSING giới hạn trong đường vẽ khảo sát. NOT VERIFIED dành cho kết luận chưa có phép đo. F là chỉ số frame từ 0 trong baseline/v1.1/stills. Không suy ra độ mượt từ ảnh tĩnh.
 
-Quy ước đường dẫn từ gốc kho. E = Stickman Skill/kit/engine, V = Stickman Skill/kit/vendor, S = Stickman Skill/kit/example/soldier, T = Stickman Skill/kit/tools, B = benchmarks/visual-v2. M = E/main.js, R = E/roman.js, P = E/paint.js, A = E/motion.js, U = V/toon.ts. Số sau tên file là dòng.
+Quy ước đường dẫn từ gốc kho. E = Stickman Skill/kit/engine, V = Stickman Skill/kit/vendor, S = Stickman Skill/kit/example/soldier, T = pipeline, B = benchmarks/visual-v2. M = E/main.js, R = E/roman.js, P = E/paint.js, A = E/motion.js, U = V/toon.ts. Số sau tên file là dòng.
 
 ## A · Nhân vật
 

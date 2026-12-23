@@ -10,7 +10,7 @@ import shutil
 import numpy as np
 from imageio_ffmpeg import get_ffmpeg_exe
 
-kit=Path('../../Stickman Skill/kit/tools').resolve()
+kit=Path('../../pipeline').resolve()
 sys.path.insert(0,str(kit))
 from video_qa import samples
 from finish_video import master

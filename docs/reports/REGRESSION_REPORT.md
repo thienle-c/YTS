@@ -1,0 +1,7 @@
+# Hồi quy Phase 2.6
+PASS trên Windows x64. git fsck, diff --cached --check, kiểm cú pháp Python, Bash và PowerShell, Node 39/39, test_time.py. Đã thử doctor, cleanup dry-run, list, tạo mới, chặn trùng và chặn render chưa duyệt. Checkout sạch bằng git checkout-index trong đường dẫn Unicode có khoảng trắng, gọi test từ ngoài checkout, setup Git Bash và Chrome RTX xuất 60 frame procedural ở 60 Hz. Dùng dependency Python có sẵn và npm cache, không giả định máy trắng.
+
+- m26 kiểm story 30 Hz và 48/48 so sánh RGBA, SHA, state của ex-press 60 Hz sau Blender background build và GLTFLoader. Kiểm nhân vật và camera trong mẫu.
+- m26 lỗi cp do glob cũ, sửa cả nhánh V25. m26b phát hiện script thoại đổi giữa setup và test. m26c chạy lại từ đầu PASS legacy, install2 và install25, gồm PyCaps, ASS, encode, âm thanh, thiếu frame, freeze, QA và metadata. Lỗi in cp1252 sau tạo thư mục sửa bằng UTF-8 và in đường dẫn tương đối, kiểm lại tại đường dẫn Unicode.
+- So trước và sau 83.696 file, gồm 340 MP4, 14 voice.mp3 và toàn bộ thư mục tập ngoại trừ credential, không sai hash. Manifest artifact r01, e01, press03 lần lượt 112, 68 và 72 mục khớp. Không tái render tập cũ. Báo cáo chi tiết ở .cache/maintenance/protected.json. V2 Quality F419 là lỗi cũ chưa xử lý. Không thay ngưỡng QA.
+- Không thử dịch vụ trả phí, xuất bản, sản xuất trọn tập mới hay tải sạch mọi phụ thuộc. CLI preview/render đòi adapter do tác giả từng tập viết sau duyệt, chưa có adapter tập 5. Không có xác minh độc lập bốn URL đã đăng.

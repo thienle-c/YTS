@@ -70,7 +70,7 @@ def main():
         raise FileExistsError("Use a fresh checkout and empty pilot runtime")
     out.mkdir(exist_ok=True)
     if not kit.exists():
-        run(base.parents[1],"archive","git","archive","-o",str(root/"source.zip"),report["source"],"--","Stickman Skill/kit")
+        run(base.parents[1],"archive","git","archive","-o",str(root/"source.zip"),report["source"],"--","Stickman Skill/kit","pipeline","engine")
         with zipfile.ZipFile(root/"source.zip") as z:z.extractall(root/"source")
     project=root/"dispatch"
     if not project.exists():run(root,"setup",bash,"source/Stickman Skill/kit/tools/setup.sh","dispatch","v2","balanced","cinematic","dispatch")

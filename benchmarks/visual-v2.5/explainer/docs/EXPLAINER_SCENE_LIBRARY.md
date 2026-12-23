@@ -1,6 +1,6 @@
 # Thư viện cảnh tùy chọn
 
-[Xem 12 cảnh, mỗi cảnh tua nhanh còn 1 giây](../runs/e01/final/library.mp4) · [Sheet](../runs/e01/final/scenes.jpg) · [Dữ liệu mẫu](../../../../Stickman%20Skill/kit/v25/explainer/scenes.mjs)
+[Xem 12 cảnh, mỗi cảnh tua nhanh còn 1 giây](../runs/e01/final/library.mp4) · [Sheet](../runs/e01/final/scenes.jpg) · [Dữ liệu mẫu](../../../../engine/v25/explainer/scenes.mjs)
 
 Mã ex-N chọn dòng N. Render riêng dùng thời lượng gốc trong cột giây. Mỗi cấu hình nhận nội dung data, seed 1307 mặc định, durationSeconds, camera.zoom hoặc fov, palette và safeZone. Dùng config(type,data,{seed,durationSeconds,camera,colors,safeZone}) rồi truyền spec cho create trong stage.mjs cùng mode khớp loại. CLI dùng library mặc định. Mỗi lần sample tạo lại RNG theo seed. sceneWindow điều khiển vào và ra của nhãn, thêm chuyển màn cho vector. close giải phóng tài nguyên, không cần giữ state ở frame trước.
 

@@ -4,10 +4,10 @@
 
 | Quyết định | Nguồn → kit/v25/explainer | SHA-256 của byte gốc |
 |---|---|---|
-| REUSED | LICENSE → [LICENSE](../../../../Stickman%20Skill/kit/v25/explainer/LICENSE) nguyên văn | 9bfd90cd031a80c5f09dc32ca79f8a8c94061fcbc88900d48763f2de8f020ca2 |
+| REUSED | LICENSE → [LICENSE](../../../../engine/v25/explainer/LICENSE) nguyên văn | 9bfd90cd031a80c5f09dc32ca79f8a8c94061fcbc88900d48763f2de8f020ca2 |
 | REUSED | core/runtime/motion.js → vendor.mjs, chỉ đổi đuôi, không dependency | fd9baf989219e7a6bf93b5b657b2fe20cd999d1cc05d35fa04e58b332b8a014d |
 
-[Manifest máy đọc được](../../../../Stickman%20Skill/kit/v25/explainer/upstream.json). Khi phân phối lại giữ LICENSE cùng module. Không nhập template, logo, ảnh minh họa, texture, dữ liệu địa hình, giọng, nhạc hoặc font upstream. Phông Arial và Georgia do Windows cung cấp, không đóng gói file font. Quyền phân phối lại font và tài sản bên ngoài **NOT VERIFIED**, loại khỏi gói. Màu, nét, họa tiết và sơ đồ vẽ bằng code. Máy dùng GLB riêng từ Blender của r01, WAV tổng hợp và cue nội bộ giữ nguyên.
+[Manifest máy đọc được](../../../../engine/v25/explainer/upstream.json). Khi phân phối lại giữ LICENSE cùng module. Không nhập template, logo, ảnh minh họa, texture, dữ liệu địa hình, giọng, nhạc hoặc font upstream. Phông Arial và Georgia do Windows cung cấp, không đóng gói file font. Quyền phân phối lại font và tài sản bên ngoài **NOT VERIFIED**, loại khỏi gói. Màu, nét, họa tiết và sơ đồ vẽ bằng code. Máy dùng GLB riêng từ Blender của r01, WAV tổng hợp và cue nội bộ giữ nguyên.
 
 ## Audit runtime
 

@@ -1,1 +1,1 @@
-import '../../Stickman Skill/kit/v25/runner/render25.mjs'
+import '../../engine/v25/runner/render25.mjs'

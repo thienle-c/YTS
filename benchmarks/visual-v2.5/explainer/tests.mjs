@@ -2,9 +2,9 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import {createHash} from 'node:crypto'
-import {library,types} from '../../../Stickman Skill/kit/v25/explainer/scenes.mjs'
-import {sample,bridge,driven,secondary} from '../../../Stickman Skill/kit/v25/explainer/timeline.mjs'
-import {inspect,domBox,contrast,overlap} from '../../../Stickman Skill/kit/v25/explainer/layout.mjs'
+import {library,types} from '../../../engine/v25/explainer/scenes.mjs'
+import {sample,bridge,driven,secondary} from '../../../engine/v25/explainer/timeline.mjs'
+import {inspect,domBox,contrast,overlap} from '../../../engine/v25/explainer/layout.mjs'
 
 for(const [i,c] of library.entries())test(c.type,()=>{
  assert.equal(c.type,types[i])
@@ -49,7 +49,7 @@ test('DOM coordinates and layout rejection',()=>{
  ['caption','caption-object','contrast','edge','mobile','object','object-edge','text'])
 })
 test('MIT and pinned bytes',()=>{
- const read=f=>fs.readFileSync(new URL('../../../Stickman Skill/kit/v25/explainer/'+f,import.meta.url))
+ const read=f=>fs.readFileSync(new URL('../../../engine/v25/explainer/'+f,import.meta.url))
  for(const f of JSON.parse(read('upstream.json')).files)assert.equal(createHash('sha256').update(read(f.local)).digest('hex'),f.sha256)
  assert.match(read('LICENSE').toString(),/Crazy Mei/)
 })
